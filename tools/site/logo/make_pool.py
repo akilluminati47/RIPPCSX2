@@ -54,25 +54,46 @@ for t in np.linspace(0, 1, 40, endpoint=False):
 seen = Polygon(edge)
 
 feet = unary_union([translate(Polygon(p['rings'][0]), *cam['offsets'][p['name']]) for p in shapes])
-# 11/08 (the user: "its pool isnt round enough under it, keep it from clipping"): a round pool, the smallest circle that holds
-# every block's foot with room to spare, its edge only gently wavy, and wholly inside the square: the emblem keeps the icon's size
-from shapely import minimum_bounding_circle
-circ = minimum_bounding_circle(feet.buffer(0.12))  # the most the square allows: x 27..493 of 512
-cx, cy = circ.centroid.x, circ.centroid.y
-r0 = math.sqrt(circ.area / math.pi)
-waves = [(rnd.uniform(0.4, 1.0), rnd.uniform(0, 6.28), k) for k in (3, 5, 7, 11)]
+# 11/08 (the user: "keep it from clipping", then "the first example was best pool"): the first render's pool, its outline as it
+# was (emblem_blood.py's blob: 6.3 x 6.0 strips, wobble 0.28, seed 7), turned so its lobes reach into the square's open corners
+# and as large as fits 16 px inside the square. Wherever an inward lobe would leave a foot dry, the blood fills in under it.
+# The emblem keeps the icon's size and place.
 inside = seen.buffer(-0.02)
-pts = []
-for i in range(360):
-    th = 2 * math.pi * i / 360
-    wob = 0.06 * sum(w * math.sin(k * th + p) for w, p, k in waves) / len(waves)
-    rr = r0 * (1.0 + max(0.0, wob))  # the wave only adds: every foot stays in the blood
-    while rr > r0 and not inside.contains(Point(cx + rr * math.cos(th), cy + rr * math.sin(th))):
-        rr -= 0.01  # never past the margin: the wave gives way there
-    pts.append((cx + rr * math.cos(th), cy + rr * math.sin(th)))
-pool = Polygon(pts).buffer(0.08, quad_segs=12).buffer(-0.08, quad_segs=12)
+wet = feet.buffer(0.12)
+
+
+def blob(scale, rot, cx=-0.1, cy=0.1, rx=6.3, ry=6.0, wobble=0.28, n=256, seed=7):
+    r_ = random.Random(seed)
+    k = [(r_.uniform(0.5, 1.0) * wobble, r_.uniform(0, 6.28), f) for f in (3, 4, 5, 7, 9, 13)]
+    out = []
+    for i in range(n):
+        t = 2 * math.pi * i / n
+        r = 1 + sum(w * math.sin(f * t + p) for w, p, f in k) / len(k)
+        out.append((cx + scale * rx * r * math.cos(t + rot), cy + scale * ry * r * math.sin(t + rot)))
+    return Polygon(out).buffer(0)
+
+
+def fits(scale, rot):
+    return inside.contains(blob(scale, rot).union(wet))
+
+
+best = (0.0, 0.0)
+for deg in range(0, 360, 3):
+    rot = math.radians(deg)
+    lo, hi = 0.5, 1.3
+    if not fits(lo, rot):
+        continue
+    for _ in range(18):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if fits(mid, rot) else (lo, mid)
+    if lo > best[0]:
+        best = (lo, rot)
+scale, rot = best
+pool = blob(scale, rot).union(wet).buffer(0.18, quad_segs=12).buffer(-0.18, quad_segs=12)
+if not inside.contains(pool):
+    pool = pool.intersection(inside)
+print('first pool at %.3f of its size, turned %.0f degrees' % (scale, math.degrees(rot)))
 assert pool.contains(feet), 'a foot outside the blood'
-assert inside.contains(pool), 'the round pool does not fit the square: the circle itself clips'
 drops = []
 for i in range(400):
     if len(drops) >= 26:
