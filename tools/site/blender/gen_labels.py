@@ -39,7 +39,12 @@ def fit(line, f, width=None, height=None):
     x = 0.0
     placed = []
     for r in runs:
-        if r in ('[PS]', '[PS2]', '[MG]'):
+        if r == '[WM]':
+            hb = f.getbbox('H')
+            w = 1.12 * (hb[3] - hb[1]) / MARKS['wm_ps2']['h']
+            placed.append((r, x, w))
+            x += w
+        elif r in ('[PS]', '[PS2]', '[MG]'):
             w = {'[PS]': 1.5, '[PS2]': 3.3, '[MG]': 7.2}[r] * h * 0.62
             placed.append((r, x, w))
             x += w
@@ -50,7 +55,9 @@ def fit(line, f, width=None, height=None):
     im = Image.new('L', (int(x) + 4, h + 4), 0)
     d = ImageDraw.Draw(im)
     for r, px, w in placed:
-        if r == '[MG]':
+        if r == '[WM]':
+            im.paste(255, (int(px), 0), outline('wm_ps2', w, h + 4, asc))
+        elif r == '[MG]':
             im.paste(255, (int(px), 0), outline('magicgate', w, h + 4, asc))
         elif r == '[PS2]':
             im.paste(255, (int(px), 0), outline('ps2_lines', w, h + 4, asc))
@@ -197,20 +204,37 @@ def rating():
 
 
 def seal():
-    """The clear warranty seal across the seam at the left of the back: 60 x 12.6 mm, reading upwards. English, French and Spanish, as it is printed."""
-    w, h = 60 * MM, int(12.6 * MM)
-    im = Image.new('RGB', (w, h), (24, 25, 28))
+    """The clear warranty seal down the left end of the back, reading upwards: 57 x 12.8 mm on back_full.jpg. Oblique
+    semi-condensed capitals 1.15 mm tall, slanted about 12 degrees (Bahnschrift SemiCondensed, sheared, matches each line's
+    width to within 5%), PlayStation(R)2 set in the same type, the lines about 2 mm apart, the ink faint on a sticker a
+    shade lighter than the case."""
+    L, Wd = 57.0, 12.8
+    w, h = int(L * MM), int(Wd * MM)
+    im = Image.new('RGB', (w, h), (37, 38, 42))
     d = ImageDraw.Draw(im)
-    d.rounded_rectangle([3, 3, w - 4, h - 4], radius=int(0.9 * MM), outline=(40, 41, 46), width=3)
-    low = (92, 95, 106)
-    y = 0.75 * MM
-    for line, width, face, size in (('WARRANTY SEAL', 0.3, 'ariali.ttf', 1.35), ('WARRANTY VOID IF THIS SEAL ON THE PlayStation 2 CONSOLE IS REMOVED.', 0.8, 'ariali.ttf', 1.35),
-                                    ('CACHET DE GARANTIE', 0.34, 'ariali.ttf', 1.35), ('LA GARANTIE N\u2019EST PAS VALABLE SI CE CACHET SUR LA CONSOLE PlayStation 2 A \u00c9T\u00c9 ENLEV\u00c9.', 0.96, 'ariali.ttf', 1.35),
-                                    ('ETIQUETA DE GARANTIA', 0.36, 'ariali.ttf', 1.35), ('LA GARANTIA NO ES VALIDA SI ESTA ETIQUETA EN LA CONSOLA PlayStation 2 ES REMOVIDA.', 0.96, 'ariali.ttf', 1.35)):
-        mask, asc = fit(line, font(face, size * MM), width * (w - 1.6 * MM))
-        im.paste(low, (int(0.8 * MM), int(y)), mask)
-        y += 1.9 * MM
-    im.save(OUT / 'rating_side.jpg', quality=90, subsampling=0)
+    d.rounded_rectangle([3, 3, w - 4, h - 4], radius=int(0.9 * MM), outline=(50, 51, 56), width=3)
+    ink = (92, 94, 102)
+    f = ImageFont.truetype(FONTS + 'bahnschrift.ttf', 100)
+    f.set_variation_by_name('SemiLight SemiCondensed')
+    hb = f.getbbox('H')
+    f = ImageFont.truetype(FONTS + 'bahnschrift.ttf', max(6, int(round(100 * 1.15 * MM / (hb[3] - hb[1])))))
+    f.set_variation_by_name('SemiLight SemiCondensed')
+    cap_top = f.getbbox('H')[1]
+    slant = 0.21  # tan 12 degrees
+    ps = 'PlayStation\u00ae2'
+    # (line, its capitals' top in mm from the reading-top edge, its width in mm), all read off the photo
+    for line, top, width in (('WARRANTY SEAL', 0.38, 9.7),
+                             ('WARRANTY VOID IF THIS SEAL ON THE %s CONSOLE IS REMOVED.' % ps, 2.11, 44.9),
+                             ('CACHET DE GARANTIE', 4.18, 11.7),
+                             ('LA GARANTIE N\u2019EST PAS VALABLE SI CE CACHET SUR LA CONSOLE %s \u00c0 \u00c9T\u00c9 ENLEV\u00c9.' % ps, 6.10, 54.0),
+                             ('ETIQUETA DE GARANT\u00cdA', 8.12, 13.3),
+                             ('LA GARANT\u00cdA NO ES V\u00c1LIDA SI ESTA ETIQUETA EN LA CONSOLA %s ES REMOVIDA.' % ps, 10.09, 53.3)):
+        mask, asc = fit(line, f, width * MM)
+        # lean it: the tops of the letters move right, the baseline stays put
+        extra = int(slant * asc) + 2
+        mask = mask.transform((mask.width + extra, mask.height), Image.AFFINE, (1, slant, -slant * asc, 0, 1, 0), Image.BICUBIC)
+        im.paste(ink, (int(1.4 * MM), int(top * MM - cap_top)), mask)
+    im.save(OUT / 'rating_side.jpg', quality=92, subsampling=0)
 
 
 def serial():

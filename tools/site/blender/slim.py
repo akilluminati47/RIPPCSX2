@@ -4,7 +4,7 @@
 import math
 from mathutils import Matrix
 from ps2kit import Part, mat, plane
-from fat import stadium, rrect, ps2_logo, ps_badge, controller_port, usb_a
+from fat import stadium, rrect, ps2_logo, ps_badge, controller_port, usb_a, mark
 
 W, D, H = 230, 152, 28
 LID_Z = 26.5               # the lid's edge at the front: a thin lip
@@ -67,6 +67,13 @@ def materials(tex):
         ps_yel=mat('ps_yellow', '#f2b400', rough=0.3),
         ps_blu=mat('ps_blue', '#1f6fc4', rough=0.3),
         ps_grn=mat('ps_green', '#1fa24a', rough=0.3),
+        # pressed into the stipple: a smooth floor that catches more light than the lid, a lit lip and a shadow
+        press_floor=mat('slim_press_floor', '#36373c', rough=0.42),
+        press_lip=mat('slim_press_lip', '#6a6c74', rough=0.4),
+        press_shade=mat('slim_press_shade', '#000000', rough=0.9, spec=0.0),
+        # moulded print on the back, standing proud in the body's own black
+        raised=mat('slim_raised', '#1a1b1d', rough=0.45),
+        door_lip=mat('slim_door_lip', '#5c5e65', rough=0.35),
         board=mat('board_slim', tex=tex + 'board_slim.jpg', rough=0.45),
         pcb=mat('pcb_teal', '#16705f', rough=0.45),
         chip=mat('chip_black', '#141416', rough=0.42),
@@ -110,17 +117,24 @@ def build(col, tex):
     for x0_, x1_ in WINDOWS:
         lid.box(x0_, x1_, D - 0.02, D + 0.02, PL_T[0], 27.4, m['dark'])
     # SONY, read from the front, at the back left; the logos at the front right, glossy print that catches the light
-    top = lambda x, y: plane((x, y, H + 0.01), (1, 0, 0), (0, 1, 0))
-    lid.text('SONY', 'georgiab.ttf', 6.6, plane((7, D - 9.0, H + 0.01), (1, 0, 0), (0, 1, 0)), m['ink'], depth=0.02, stretch=1.35)
-    lid.text('PlayStation', 'segoeuib.ttf', 2.4, top(153.5, 7.0), m['tone'])
-    lid.text('DVD', 'arialbd.ttf', 5.0, top(170, 7.4), m['tone'], stretch=1.25)
-    lid.text('VIDEO', 'arialbd.ttf', 1.7, top(170.6, 5.4), m['tone'], stretch=1.2)
-    lid.box(188, 198, 6.6, 11.4, H, H + 0.03, m['tone'])
-    lid.text('COMPACT', 'arialbd.ttf', 1.3, top(188, 5.1), m['tone'])
-    lid.text('DVD', 'arialbd.ttf', 5.6, top(200.5, 7.2), m['tone'], stretch=1.25)
-    lid.text('ROM', 'arialbd.ttf', 1.7, top(202.4, 5.3), m['tone'], stretch=1.2)
-    lid.text('DVD', 'arialbd.ttf', 5.6, top(213.5, 7.2), m['tone'], stretch=1.25)
-    lid.text('R', 'arialbd.ttf', 1.7, top(217.4, 5.3), m['tone'], stretch=1.2)
+    # all of it pressed into the stipple, as on the fat: the Sony logotype at the back left, and along the front right the five
+    # disc logos the fat carries, the same marks at the same sizes, placed against the PS badge (x 162.2) and RESET (x 207) in
+    # the front-left photo: COMPACT disc, Dolby Digital, dts over its band, DVD VIDEO, DVD-ROM
+    def pressed(name, width, x, y):
+        at = lambda dx, dy, z: plane((x + dx, y + dy, H + z), (1, 0, 0), (0, 1, 0))
+        mark(lid, name, width, at(-0.07, -0.08, 0.006), m['press_lip'], 0.01)
+        mark(lid, name, width, at(0.1, 0.11, 0.010), m['press_shade'], 0.01)
+        mark(lid, name, width, at(0, 0, 0.016), m['press_floor'], 0.01)
+    pressed('sony', 19.8, 17.0, 145.0)
+    pressed('cd_word', 15.0, 160.5, 7.5)
+    pressed('dolby', 17.8, 177.0, 6.5)
+    pressed('dts', 11.2, 192.2, 8.5)
+    lid.box(186.53, 197.73, 4.02, 5.62, H + 0.002, H + 0.012, m['press_lip'])
+    lid.box(186.7, 197.9, 4.21, 5.81, H + 0.003, H + 0.015, m['press_shade'])
+    lid.box(186.6, 197.8, 4.1, 5.7, H + 0.004, H + 0.021, m['press_floor'])
+    lid.text('DIGITAL OUT', 'arialbd.ttf', 1.1, plane((192.2, 4.5, H + 0.03), (1, 0, 0), (0, 1, 0)), m['body'], align='CENTER', depth=0.01, stretch=1.2)
+    pressed('dvd_video', 10.5, 205.3, 7.8)
+    pressed('dvd_rom', 10.2, 218.4, 8.8)
     parts.append(lid)
 
     # ---------------------------------------------------- the band
@@ -175,17 +189,23 @@ def build(col, tex):
     shell.box(BAND[1], W, D, D + 0.02, 25.4, 25.9, m['dark'])
     # print on the rail: the eject triangle, RESET and the power mark
     ry = RAIL_F - 0.02
-    ej = plane((111, ry, 20.4), (1, 0, 0), (0, 0, 1))
-    shell.poly([(-1.1, 0), (1.1, 0), (1.1, 0.14), (-1.1, 0.14)], ej, m['blueglow'], depth=0.02)
-    shell.poly([(-1.1, 0), (-0.9, 0), (0.08, 1.3), (-0.08, 1.45)], ej, m['blueglow'], depth=0.02)
-    shell.poly([(1.1, 0), (0.9, 0), (-0.08, 1.3), (0.08, 1.45)], ej, m['blueglow'], depth=0.02)
+    # the eject mark is the fat's: a triangle's two rising sides and its base, and a bar under it, here at 0.8 of its size to fit the 3.2 mm rail
+    ej = plane((111, ry, 20.25), (1, 0, 0), (0, 0, 1))
+    k = 0.8
+    sc = lambda pts: [(x * k, y * k) for x, y in pts]
+    shell.poly(sc([(-1.8, -0.1), (1.8, -0.1), (1.8, 0.15), (-1.8, 0.15)]), ej, m['blueglow'], depth=0.02)
+    shell.poly(sc([(-1.8, -0.1), (-1.5, -0.1), (0.13, 2.0), (-0.13, 2.2)]), ej, m['blueglow'], depth=0.02)
+    shell.poly(sc([(1.8, -0.1), (1.5, -0.1), (-0.13, 2.0), (0.13, 2.2)]), ej, m['blueglow'], depth=0.02)
+    shell.poly(sc([(-1.6, -0.8), (1.6, -0.8), (1.6, -0.5), (-1.6, -0.5)]), ej, m['blueglow'], depth=0.02)
     shell.text('RESET', 'arial.ttf', 1.9, plane((207, ry, 20.6), (1, 0, 0), (0, 0, 1)), m['label'], align='CENTER')
     shell.text('I /', 'arial.ttf', 2.0, plane((216.6, ry, 20.6), (1, 0, 0), (0, 0, 1)), m['tealglow'], align='CENTER')
-    shell.ring((219.4, ry, 21.3), 'y', 0.6, 0.85, 0.02, m['tealglow'], n=16)
+    # the power mark is the fat's too: a ring and the bar through its top, here at 0.45 of its size
+    shell.ring((219.4, ry, 20.9), 'y', 0.72, 0.86, 0.02, m['tealglow'], n=24)
+    shell.box(219.34, 219.46, ry - 0.02, ry + 0.02, 20.9, 21.94, m['tealglow'])
     # on the bottom plate: the MagicGate mark across the ports' gap, and the port numbers
-    shell.text('MAGICGATE', 'georgiab.ttf', 2.7, plane((50, RAIL_F - 0.03, 14.6), (1, 0, 0), (0, 0, 1)), m['magic'], align='CENTER', depth=0.02, stretch=1.08)
-    shell.text('1', 'arial.ttf', 2.3, plane((25.3, ry, 14.7), (1, 0, 0), (0, 0, 1)), m['label'], align='CENTER')
-    shell.text('2', 'arial.ttf', 2.3, plane((74.7, ry, 14.7), (1, 0, 0), (0, 0, 1)), m['label'], align='CENTER')
+    mark(shell, 'magicgate', 18.6, plane((47.3, RAIL_F - 0.03, 15.4), (1, 0, 0), (0, 0, 1)), m['white'], 0.02)
+    shell.text('1', 'arial.ttf', 2.3, plane((22.6, ry, 14.7), (1, 0, 0), (0, 0, 1)), m['white'], align='CENTER')
+    shell.text('2', 'arial.ttf', 2.3, plane((71.3, ry, 14.7), (1, 0, 0), (0, 0, 1)), m['white'], align='CENTER')
     parts.append(shell)
 
     # ---------------------------------------------------- the card doors
@@ -195,7 +215,9 @@ def build(col, tex):
         doors.box(c[0] + 0.2, c[1] - 0.2, 0.28, 0.32, 24.6, 25.2, m['dark'])
         doors.box(c[0], c[1], 0.3, 5, 19.4, 21.1, m['dark'])
         doors.box(c[0], c[1], 0.3, 5, 18.7, 19.4, m['edge'])
-        doors.text('MEMORY CARD', 'arialbd.ttf', 4.0, plane(((c[0] + c[1]) / 2, 0.26, 21.4), (1, 0, 0), (0, 0, 1)), m['door'], align='CENTER')
+        mid = (c[0] + c[1]) / 2
+        doors.text('MEMORY CARD', 'arial.ttf', 4.4, plane((mid + 0.05, 0.27, 21.32), (1, 0, 0), (0, 0, 1)), m['door_lip'], align='CENTER', depth=0.01)
+        doors.text('MEMORY CARD', 'arial.ttf', 4.4, plane((mid, 0.25, 21.42), (1, 0, 0), (0, 0, 1)), m['door'], align='CENTER', depth=0.01)
     parts.append(doors)
 
     # ---------------------------------------------------- the PS badge on the rail
@@ -271,12 +293,23 @@ def build(col, tex):
     base.cyl((206, D, 9.4), 'y', 1.1, 0.05, m['dark'], n=12, smooth=False)
     base.cyl((6, D, 10.2), 'y', 1.1, 0.05, m['dark'], n=12, smooth=False)
     # the print under the ports, read from behind
-    back = lambda x, z: plane((x, D + 0.02, z), (-1, 0, 0), (0, 0, 1))
-    base.text('NETWORK', 'arial.ttf', 3.2, back(82.4, 7.2), m['print_dim'], align='CENTER', depth=0.01)
-    base.text('DIGITAL OUT', 'arial.ttf', 3.0, back(62.5, 7.4), m['print_dim'], align='CENTER', depth=0.01)
-    base.text('(OPTICAL)', 'arial.ttf', 3.0, back(62.5, 4.4), m['print_dim'], align='CENTER', depth=0.01)
-    base.text('AV MULTI OUT', 'arial.ttf', 3.5, back(39, 7.6), m['print_dim'], align='CENTER', depth=0.01)
-    base.text('DC IN 8.5V', 'arial.ttf', 2.8, back(15, 6.6), m['print_dim'], align='CENTER', depth=0.01)
+    back = lambda x, z: plane((x, D + 0.14, z), (-1, 0, 0), (0, 0, 1))
+    def raised(body, x, z, stretch=0.72):
+        base.text(body, 'arial.ttf', 5.85, back(x, z), m['raised'], align='CENTER', depth=0.28, bevel=0.07, stretch=stretch)
+    raised('NETWORK', 82.4, 6.9)
+    raised('DIGITAL OUT', 62.5, 6.9)
+    raised('(OPTICAL)', 62.5, 2.9)
+    raised('AV MULTI OUT', 39, 6.6)
+    # DC IN 8.5V sits over its jack in smaller capitals, and the polarity mark under it, minus, C, plus, as the back-right photo has them
+    base.text('DC IN 8.5V', 'arial.ttf', 4.0, back(14.6, 19.8), m['raised'], align='CENTER', depth=0.28, bevel=0.07, stretch=0.72)
+    for cx, plus in ((19.2, False), (10.0, True)):
+        base.ring((cx, D, 6.0), 'y', 0.95, 1.25, 0.28, m['raised'], n=24)
+        base.box(cx - 0.6, cx + 0.6, D, D + 0.28, 5.88, 6.12, m['raised'])
+        if plus:
+            base.box(cx - 0.12, cx + 0.12, D, D + 0.28, 5.4, 6.6, m['raised'])
+    base.box(16.2, 17.9, D, D + 0.28, 5.88, 6.12, m['raised'])
+    base.box(11.3, 13.0, D, D + 0.28, 5.88, 6.12, m['raised'])
+    base.text('C', 'arial.ttf', 3.2, back(14.6, 5.2), m['raised'], align='CENTER', depth=0.28, bevel=0.06)
     # the seam along the left end
     base.box(-0.015, 0.2, 6, D, 12.7, 13.4, m['dark'])
     # the stand's two slots on the left end
@@ -294,10 +327,8 @@ def build(col, tex):
     for a, b in (USB1, USB2):
         usb_a(ctrl, a, b, USB_Z[0], USB_Z[1], y0 - 0.02, m, shell=m['usbshell'])
     # the USB trident between them, in line art
-    us = plane((123.9, y0 - 0.03, 2.6), (1, 0, 0), (0, 0, 1))
-    ctrl.poly([(-0.25, 0), (0.25, 0), (0.25, 5), (-0.25, 5)], us, m['portrim'], depth=0)
-    ctrl.poly([(-1.6, 2.6), (-1.2, 2.6), (0, 1.0), (0, 1.5)], us, m['portrim'], depth=0)
-    ctrl.poly([(1.6, 3.6), (1.2, 3.6), (0, 2.1), (0, 1.6)], us, m['portrim'], depth=0)
+    # the fat's USB trident, its own outline, pointing up between the two sockets
+    mark(ctrl, 'usb', 4.8, plane((124.4, y0 - 0.03, 5.85), (0, 0, 1), (-1, 0, 0)), m['label'])
     # the IR window: glossy, lit along its left and bottom edges, a small mark in its corner
     ctrl.box(200.6, 207.8, y0 - 0.5, y0 + 0.4, 2.7, 9.3, m['irwin'], bevel=0.3)
     ctrl.box(200.8, 207.6, y0 - 0.52, y0 - 0.4, 2.7, 3.0, m['irrim'])

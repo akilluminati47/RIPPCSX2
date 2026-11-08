@@ -106,7 +106,7 @@ def materials(tex):
         rating=mat('rear_rating', tex=tex + 'rating.jpg', rough=0.3),
         serial=mat('rear_serial', tex=tex + 'serial.jpg', rough=0.5),
         foot=mat('fat_foot', '#232326', rough=0.52),
-        raise_top=mat('fat_raise_top', '#1c1d20', rough=0.62),
+        raise_top=mat('fat_raise_top', '#222224', rough=0.55),
         raise_lit=mat('fat_raise_lit', '#3d3f46', rough=0.45),
         raise_shade=mat('fat_raise_shade', '#030304', rough=0.9, spec=0.0),
         net_screw=mat('net_screw', '#44464c', rough=0.24, metal=0.75),
@@ -282,9 +282,15 @@ def rear_mark(p, name, width, x, z, y, m, style, squash=1.0):
     style(p, draw, m)
 
 
-def rear_text(p, body, size, x, z, y, m, style=raised, font='arial.ttf', **kw):
+def rear_text(p, body, size, x, z, y, m, style=raised, font='arial.ttf', align='CENTER', **kw):
+    if style is raised:
+        # moulded print on the back stands proud as real relief, in the case's own black, its edges bevelled so the lights pick
+        # them out the way the photo's do: 0.28 mm, measured against the lettering's shadow edge on back_full.jpg
+        p.text(body, font, size, plane((x, y + 0.14, z), (-1, 0, 0), (0, 0, 1)), m['raise_top'], align=align, depth=0.28, bevel=0.07, **kw)
+        return
+
     def draw(dx, dz, dy, material):
-        p.text(body, font, size, plane((x + dx, y + dy, z + dz), (-1, 0, 0), (0, 0, 1)), material, align='CENTER', depth=0.012, **kw)
+        p.text(body, font, size, plane((x + dx, y + dy, z + dz), (-1, 0, 0), (0, 0, 1)), material, align=align, depth=0.012, **kw)
     style(p, draw, m)
 
 
@@ -497,10 +503,14 @@ def build(col, tex):
         at = plane((294.2, -0.12, z), (0, 0, -1), (1, 0, 0)) @ Matrix.Diagonal((1, across, 1, 1))
         mark(lid, 'sony_' + letter, length, at, m['sony_hi'], 0.24)
     # the plug side's words are moulded, standing proud, the case's own black: as big as a photo has them (AV MULTI OUT nearly its port's width)
-    rear_text(lid, 'MAIN', 2.6, 12.6, 62.9, D + 0.03, m)
-    rear_text(lid, 'POWER', 2.6, 12.6, 59.9, D + 0.03, m)
-    rear_text(lid, 'AC IN', 2.6, 12.6, 49.4, D + 0.03, m)
-    rear_text(lid, '~', 3.4, 12.6, 46.2, D + 0.03, m)
+    rear_text(lid, 'MAIN', 4.0, 23.4, 63.6, D, m, align='LEFT')
+    rear_text(lid, 'POWER', 4.0, 23.4, 60.3, D, m, align='LEFT')
+    # the AC mark over AC IN: a wave 4.6 mm across, moulded like the words
+    import math
+    wave_top = [(-23.1 + 4.6 * i / 24, 48.0 + 0.55 * math.sin(2 * math.pi * i / 24) + 0.22) for i in range(25)]
+    wave_bot = [(u, v - 0.44) for u, v in reversed(wave_top)]
+    lid.curve([wave_top + wave_bot], 1.0, plane((0, D + 0.14, 0), (-1, 0, 0), (0, 0, 1)), m['raise_top'], 0.28, bevel=0.07)
+    rear_text(lid, 'AC IN', 4.0, 23.4, 44.4, D, m, align='LEFT')
     lid.text('1', 'arialbd.ttf', 3.9, plane((41, -0.02, 66.2), (1, 0, 0), (0, 0, 1)), m['label'], align='CENTER')
     lid.text('2', 'arialbd.ttf', 3.9, plane((93, -0.02, 66.2), (1, 0, 0), (0, 0, 1)), m['label'], align='CENTER')
     mark(lid, 'magicgate', 19.0, plane((66.5, -0.02, 67.35), (1, 0, 0), (0, 0, 1)), m['label'])
@@ -515,7 +525,7 @@ def build(col, tex):
     rear.quad_on(plane((274.35, D + 0.03, 40.7), (-1, 0, 0), (0, 0, 1)), 119.93, 31.75, m['rating'])
     rear.quad_on(plane((202.5, D + 0.05, 58.8), (-1, 0, 0), (0, 0, 1)), 47.7, 11.2, m['serial'])
     # the column of print down the left end of the back, reading upwards
-    rear.quad_on(plane((1.4, D + 0.03, 3), (0, 0, 1), (1, 0, 0)), 60, 12.6, m['rating_side'])
+    rear.quad_on(plane((1.3, D + 0.03, 2.1), (0, 0, 1), (1, 0, 0)), 57, 12.8, m['rating_side'])
     rear.cyl((284, D, 58), 'y', 1.7, 0.06, m['dark'], n=14, smooth=False)
     for x0, x1, z0, z1 in ((7.1, 7.5, 61, PLATES[0][0]), (134, 134.6, 41.3, PLATES[0][0])):
         rear.box(x0, x1, D, D + 0.02, z0, z1, m['dark'])
@@ -636,9 +646,10 @@ def build(col, tex):
     framed(50.4, 61.3, 10.9, 22.3)
     base.box(53.2, 58.5, D + 0.2, D + 0.23, 13.6, 19.6, m['fin'])
     rearprint = lambda x, z: plane((x, D + 0.02, z), (-1, 0, 0), (0, 0, 1))
-    rear_text(base, 'DIGITAL OUT', 2.9, 55.8, 26.6, D + 0.01, m)
-    rear_text(base, '(OPTICAL)', 2.9, 55.8, 23.9, D + 0.01, m)
-    rear_text(base, 'AV MULTI OUT', 2.9, 26.5, 21.0, D + 0.01, m, stretch=1.1)
+    # condensed over the narrow optical port, full width over the AV port, as moulded
+    rear_text(base, 'DIGITAL OUT', 4.0, 55.0, 27.0, D, m, stretch=0.78)
+    rear_text(base, '(OPTICAL)', 4.0, 55.1, 24.0, D, m, stretch=0.8)
+    rear_text(base, 'AV MULTI OUT', 4.0, 26.55, 23.5, D, m, stretch=1.05)
     base.cyl((42.3, D, 26.3), 'y', 1.3, 0.2, m['dark'], n=12)
     # the rubber feet on the left side, the lower two here
     for y in (30.3, 168.9):
@@ -658,11 +669,14 @@ def build(col, tex):
     usb_a(usb, 10.6, 24, 20.5, 26.4, LOW_Y - 0.45, m)
     usb_a(usb, 30.5, 37.5, 19.5, 25.2, LOW_Y - 0.45, m, depth=4.0, tongue=False)
     # its print is two symbols: the USB trident, pointing up, and the i.LINK mark under its socket
-    mark(usb, 'usb', 5.8, plane((27.4, LOW_Y - 0.53, 17.6), (0, 0, 1), (-1, 0, 0)), m['usb_print'])
-    ilink = plane((36.0, LOW_Y - 0.53, 16.5), (1, 0, 0), (0, 0, 1))
-    usb.cyl((36.0, LOW_Y - 0.53, 18.0), 'y', 0.58, 0.02, m['usb_print'], n=20)
-    usb.poly(rrect(0, -0.5, 1.5, 2.3, 0.42), ilink, m['usb_print'], depth=0.02)
-    usb.cyl((36.95, LOW_Y - 0.53, 15.75), 'y', 0.42, 0.02, m['usb_print'], n=16)
+    # measured on fl_full.jpg against the i.LINK socket (7 mm, about 30.7 px/mm at 3x): the trident 6.1 mm tall at (27.7, 17.8); the i.LINK
+    # mark a dot 0.87 mm across over a 1.5 x 2.9 mm stem, and a small circle set into a notch at the stem's foot on the right, a thin gap round it
+    mark(usb, 'usb', 6.1, plane((27.7, LOW_Y - 0.53, 17.8), (0, 0, 1), (-1, 0, 0)), m['usb_print'])
+    ilink = plane((36.04, LOW_Y - 0.53, 15.04), (1, 0, 0), (0, 0, 1))
+    usb.cyl((36.04, LOW_Y - 0.53, 17.5), 'y', 0.435, 0.02, m['usb_print'], n=20)
+    usb.poly(rrect(0, 0, 1.5, 2.9, 0.36), ilink, m['usb_print'], depth=0.02)
+    usb.cyl((37.24, LOW_Y - 0.54, 14.18), 'y', 0.68, 0.02, m['blue'], n=24)  # the notch, in the panel's blue
+    usb.cyl((37.24, LOW_Y - 0.55, 14.18), 'y', 0.46, 0.02, m['usb_print'], n=20)
     usb.box(9, 42, LOW_Y + 2, LOW_Y + 26, 5, 6.4, m['pcb'])
     parts.append(usb)
 

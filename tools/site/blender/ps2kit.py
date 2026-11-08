@@ -231,7 +231,7 @@ class Part:
         bpy.data.curves.remove(cu)
         return self
 
-    def text(self, body, font, size, plane, m, align='LEFT', depth=0.03, stretch=1.0, spacing=1.0):
+    def text(self, body, font, size, plane, m, align='LEFT', depth=0.03, stretch=1.0, spacing=1.0, bevel=0.0):
         """Text as real geometry on a plane, so it stays sharp and needs no texture."""
         cu = bpy.data.curves.new('t', 'FONT')
         cu.body = body
@@ -239,7 +239,11 @@ class Part:
         cu.size = size
         cu.align_x = align
         cu.space_character = spacing
-        cu.extrude = depth / 2
+        cu.extrude = max(0.0, depth / 2 - bevel)
+        if bevel:
+            cu.bevel_depth = bevel
+            cu.bevel_resolution = 1
+            cu.offset = -bevel
         cu.resolution_u = 3
         ob = bpy.data.objects.new('t', cu)
         bpy.context.scene.collection.objects.link(ob)
