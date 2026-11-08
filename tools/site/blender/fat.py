@@ -416,6 +416,27 @@ def mark(p, name, width, at, m, depth=0.02):
     p.curve(MARKS[name]['loops'], width, at, m, depth)
 
 
+def lid_row(p, m, mat, pressed, items, x0, gap, base, band, word, text_mat):
+    """The disc and sound logos across a lid's front: left to right from x0, `gap` mm apart, every one standing on the line `base` mm
+    in from the front edge. The dts mark sits on its DIGITAL OUT band, `band` mm tall; `mat` names the pressed materials."""
+    x = x0
+    for name, width in items:
+        h = width * MARKS[name]['h']
+        y0 = base + (band + 0.2 if name == 'dts' else 0.0)
+        pressed(name, width, x + width / 2, y0 + h / 2)
+        if name == 'dts':
+            lip, shade, floor = (m[mat + '_lip'], m[mat + '_shade'], m[mat + '_floor']) if mat == 'lid' else (m['press_lip'], m['press_shade'], m['press_floor'])
+            p.box(x - 0.07, x + width - 0.07, base - 0.08, base + band - 0.08, H_TOP[0] + 0.002, H_TOP[0] + 0.012, lip)
+            p.box(x + 0.1, x + width + 0.1, base + 0.11, base + band + 0.11, H_TOP[0] + 0.003, H_TOP[0] + 0.015, shade)
+            p.box(x, x + width, base, base + band, H_TOP[0] + 0.004, H_TOP[0] + 0.021, floor)
+            p.text('DIGITAL OUT', 'arialbd.ttf', word, plane((x + width / 2, base + band * 0.3, H_TOP[0] + 0.03), (1, 0, 0), (0, 1, 0)),
+                   text_mat, align='CENTER', depth=0.01, stretch=1.2)
+        x += width + gap
+
+
+H_TOP = [None]  # the lid's top, set by each model before it lays out its row
+
+
 def build(col, tex):
     m = materials(tex)
     parts = []
@@ -439,20 +460,17 @@ def build(col, tex):
     mark(lid, 'wm_ps2', 62.8, word(0, 0, 0.016), m['lid_floor'], 0.01)
     # the disc and sound logos along the front right, pressed into the lid as the word is: their own outlines, each placed by solving the
     # lid's perspective in a photo of an SCPH-30001. The step is shallower than the word's, so the walls are narrower
+    H_TOP[0] = H
     def pressed(name, width, x, y):
         at = lambda dx, dy, z: plane((x + dx, y + dy, H + z), (1, 0, 0), (0, 1, 0))
         mark(lid, name, width, at(-0.07, -0.08, 0.006), m['lid_lip'], 0.01)
         mark(lid, name, width, at(0.1, 0.11, 0.010), m['lid_shade'], 0.01)
         mark(lid, name, width, at(0, 0, 0.016), m['lid_floor'], 0.01)
-    pressed('cd_word', 15.0, 222.9, 8.9)
-    pressed('dolby', 17.8, 241.8, 7.9)
-    pressed('dts', 11.2, 258.0, 9.9)
-    lid.box(252.33, 263.53, 5.42, 7.02, H + 0.002, H + 0.012, m['lid_lip'])
-    lid.box(252.5, 263.7, 5.61, 7.21, H + 0.003, H + 0.015, m['lid_shade'])
-    lid.box(252.4, 263.6, 5.5, 7.1, H + 0.004, H + 0.021, m['lid_floor'])
-    lid.text('DIGITAL OUT', 'arialbd.ttf', 1.1, plane((258.0, 5.9, H + 0.03), (1, 0, 0), (0, 1, 0)), m['case'], align='CENTER', depth=0.01, stretch=1.2)
-    pressed('dvd_video', 10.5, 272.0, 9.2)
-    pressed('dvd_rom', 10.2, 286.3, 10.2)
+    # 11/08 (the user's photo of an SCPH-30001's lid, straight down): the five stand on one line 6 mm in from the front edge, the
+    # gaps between them even; the row starts 21% and ends 85% of the way from the PS2 mark's right end (x 183) to the lid's right
+    # end, and the DVD marks are wider than the dts mark, as the photo has them. Each mark's height is its own (marks.py's h)
+    lid_row(lid, m, 'lid', pressed, (('cd_word', 15.4), ('dolby', 17.1), ('dts', 10.9), ('dvd_video', 12.4), ('dvd_rom', 12.0)),
+            x0=207.9, gap=2.0, base=6.0, band=1.6, word=1.1, text_mat=m['case'])
     # the fins round the right end, front to back (the front rows are laid out below)
     for z0, z1 in PLATES[1:]:
         lid.box(W - FIN_SIDE, W, 0, D, z0, z1, m['fin'], bevel=0.42, seg=2)

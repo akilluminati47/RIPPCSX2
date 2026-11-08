@@ -4,7 +4,7 @@
 import math
 from mathutils import Matrix
 from ps2kit import Part, mat, plane
-from fat import stadium, rrect, ps2_logo, ps_badge, controller_port, usb_a, mark
+from fat import stadium, rrect, ps2_logo, ps_badge, controller_port, usb_a, mark, lid_row, H_TOP
 
 W, D, H = 230, 152, 28
 LID_Z = 26.5               # the lid's edge at the front: a thin lip
@@ -126,15 +126,11 @@ def build(col, tex):
         mark(lid, name, width, at(0.1, 0.11, 0.010), m['press_shade'], 0.01)
         mark(lid, name, width, at(0, 0, 0.016), m['press_floor'], 0.01)
     pressed('sony', 19.8, 17.0, 145.0)
-    pressed('cd_word', 15.0, 160.5, 7.5)
-    pressed('dolby', 17.8, 177.0, 6.5)
-    pressed('dts', 11.2, 192.2, 8.5)
-    lid.box(186.53, 197.73, 4.02, 5.62, H + 0.002, H + 0.012, m['press_lip'])
-    lid.box(186.7, 197.9, 4.21, 5.81, H + 0.003, H + 0.015, m['press_shade'])
-    lid.box(186.6, 197.8, 4.1, 5.7, H + 0.004, H + 0.021, m['press_floor'])
-    lid.text('DIGITAL OUT', 'arialbd.ttf', 1.1, plane((192.2, 4.5, H + 0.03), (1, 0, 0), (0, 1, 0)), m['body'], align='CENTER', depth=0.01, stretch=1.2)
-    pressed('dvd_video', 10.5, 205.3, 7.8)
-    pressed('dvd_rom', 10.2, 218.4, 8.8)
+    # 11/08 (the user's photo of an SCPH-70001): one line 4.5 mm in from the front edge, even gaps, the row from x 153 to 8.3 mm short
+    # of the right end, the marks at 0.9 of the fat's (the photo's row is 69 mm to the fat's 76)
+    H_TOP[0] = H
+    lid_row(lid, m, 'press', pressed, (('cd_word', 13.9), ('dolby', 15.4), ('dts', 9.8), ('dvd_video', 11.2), ('dvd_rom', 10.8)),
+            x0=153.0, gap=1.9, base=4.5, band=1.4, word=1.0, text_mat=m['body'])
     parts.append(lid)
 
     # ---------------------------------------------------- the band
