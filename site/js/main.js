@@ -244,7 +244,10 @@ function showConsole(kind) {
 }
 
 // ---- the camera ----
-const view = { swayT: 0, panel: 0, first: true, yaw: -0.55, pitch: 0.36, ty: -0.55, tp: 0.36, dist: 3, dragging: false, H: 1, W: 1, top: 0, bot: 0, shake: 0, cy: 0.1, lastDrag: -10 };
+const view = { swayT: 0, panel: 0, first: true, first2: true, yaw: -0.55, pitch: 0.36, ty: -0.55, tp: 0.36, dist: 3, dragging: false, H: 1, W: 1, top: 0, bot: 0, shake: 0, cy: 0.1, lastDrag: -10, pinnedAt: 0 };
+// the camera's own look point and zoom, each eased slowly toward what it should be (see placeCamera); userZoom is the wheel's
+const focus = { c: new THREE.Vector3(0, 0.1, 0), zoom: 1, userZoom: 1, userZoomT: 1, peek: 0, peekAt: new THREE.Vector3(), stillSince: 0, px: 0, py: 0, inside: false };
+const tmpV2 = new THREE.Vector3(), tmpV3 = new THREE.Vector3(), tmpBox = new THREE.Box3();
 
 function layout() {
   const W = innerWidth, H = innerHeight;
@@ -285,7 +288,7 @@ function placeCamera(dt) {
   const want = (Math.max((h / (2 * tan)) * (view.H / availH), (w / (2 * tan * camera.aspect)) * (view.W / availW)) * (1.1 - 0.12 * k) + 0.2 * (1 - k)) * blast;
   view.dist = view.first ? want : view.dist + (want - view.dist) * Math.min(1, dt * 3.5);
   view.first = false;
-  if (!view.dragging && sceneT - view.lastDrag > 4) {
+  if (!view.dragging && sceneT - view.lastDrag > 4 && !(state.mode === 'apart' && state.pinned)) {
     view.pitch += (view.tp - view.pitch) * Math.min(1, dt * 0.7);
     if (Math.abs(view.yaw) < 3.3) view.yaw += (view.ty - view.yaw) * Math.min(1, dt * 0.5);
   }
@@ -294,8 +297,28 @@ function placeCamera(dt) {
   const yaw = view.yaw + sway;
   const midY = THREE.MathUtils.lerp((c.spec.h * SCALE) / 2, ((a.min.y + a.max.y) / 2) * SCALE, k);
   view.cy += (midY - view.cy) * Math.min(1, dt * 3);
-  camera.position.set(Math.sin(yaw) * Math.cos(view.pitch) * view.dist, view.cy + Math.sin(view.pitch) * view.dist, Math.cos(yaw) * Math.cos(view.pitch) * view.dist);
-  camera.lookAt(0, view.cy, 0);
+  // where the camera looks and how close it is: the whole console; a part clicked in the teardown, zoomed and panned to slowly; or,
+  // with the console whole, a slow peek toward what the pointer rests on, that eases back out as soon as the pointer moves
+  const at = tmpV2.set(0, view.cy, 0);
+  let zoom = 1;
+  const p = state.mode === 'apart' ? state.pinned : null;
+  if (p) {
+    const box = p.node ? tmpBox.setFromObject(p.node) : tmpBox.setFromCenterAndSize(c.biosOrb.getWorldPosition(new THREE.Vector3()), new THREE.Vector3(0.02, 0.02, 0.02));
+    box.getCenter(at);
+    const r = Math.max(0.012, box.getSize(tmpV3).length() / 2);
+    zoom = THREE.MathUtils.clamp((r * 1.45) / (tan * Math.min(1, camera.aspect)) / view.dist, 0.16, 1);
+  } else if (focus.peek > 0.001) {
+    at.lerp(focus.peekAt, 0.55 * focus.peek);
+    zoom = 1 - 0.24 * focus.peek;
+  }
+  const slowly = 1 - Math.exp(-dt * (reduced ? 6 : 1.3));
+  focus.c.lerp(at, view.first2 ? 1 : slowly);
+  focus.zoom += (zoom - focus.zoom) * slowly;
+  focus.userZoom += (focus.userZoomT - focus.userZoom) * (1 - Math.exp(-dt * 1.8));
+  view.first2 = false;
+  const dist = view.dist * focus.zoom * focus.userZoom;
+  camera.position.set(focus.c.x + Math.sin(yaw) * Math.cos(view.pitch) * dist, focus.c.y + Math.sin(view.pitch) * dist, focus.c.z + Math.cos(yaw) * Math.cos(view.pitch) * dist);
+  camera.lookAt(focus.c);
   if (view.shake > 0.001 && !reduced) {
     camera.position.x += Math.sin(sceneT * 61) * view.shake * 0.05;
     camera.position.y += Math.sin(sceneT * 47 + 1.3) * view.shake * 0.04;
@@ -498,29 +521,38 @@ function updateReadout() {
     }
     return;
   }
-  if (state.mode === 'apart') { setReadout(`<b>${coarse ? 'Tap' : 'Point at'} a part</b> to see what it has to do with RIPPCSX2.`); return; }
+  if (state.mode === 'apart') { setReadout(coarse ? '<b>Tap a part</b> to see what it has to do with RIPPCSX2, and to look at it closely.' : '<b>Point at a part</b> to see what it has to do with RIPPCSX2. Click it to look at it closely.'); return; }
   if (state.mode === 'blown') { setReadout('<b>Boom.</b> The other console is on its way.'); return; }
   if (sceneT - lineAt > 6.5) { lineAt = sceneT; lineI = (lineI + 1) % LINES.length; }
   setReadout(LINES[lineI]);
 }
 
-function light(part, on) {
-  if (!part) return;
-  for (const { m, em, ei } of part.mats) {
-    if (!em) continue;
-    if (on && em.getHex() === 0) { m.emissive.setRGB(0.06, 0.12, 0.32); m.emissiveIntensity = 1; } else { m.emissive.copy(em); m.emissiveIntensity = ei; }
+// The blue a part takes under the pointer comes on over half a second and goes the same way. A part clicked to look at lets its blue
+// go again over a few seconds while the camera closes in, so what you study is its own surface, not paint over it.
+const GLOW = new THREE.Color(0.06, 0.12, 0.32);
+function glowWanted(p) {
+  if (state.mode !== 'apart') return 0;
+  if (p === state.pinned) return THREE.MathUtils.clamp(0.75 - (sceneT - view.pinnedAt - 0.5) * 0.3, 0, 0.75);
+  return p === state.hover ? 0.75 : 0;
+}
+function updateGlow(dt) {
+  for (const p of cur().parts) {
+    const want = glowWanted(p), g = p.glow || 0;
+    if (want === g) continue;
+    const ng = Math.abs(want - g) < 0.004 ? want : g + (want - g) * Math.min(1, dt * (want > g ? 2.4 : 1.4));
+    p.glow = ng;
+    for (const { m, em, ei } of p.mats) {
+      if (!em || em.getHex() !== 0) continue;
+      if (ng > 0) { m.emissive.copy(GLOW).multiplyScalar(ng); m.emissiveIntensity = 1; } else { m.emissive.copy(em); m.emissiveIntensity = ei; }
+    }
   }
 }
 function setHover(p) {
-  if (state.hover === p) return;
-  if (state.hover !== state.pinned) light(state.hover, false);
   state.hover = p;
-  if (p && state.mode === 'apart') light(p, true);
 }
 function setPinned(p) {
-  if (state.pinned && state.pinned !== p) light(state.pinned, false);
+  if (p && p !== state.pinned) view.pinnedAt = sceneT;
   state.pinned = p;
-  if (p) light(p, true);
 }
 
 // ---- the pointer: a press that does not move is a shot, a drag turns the console ----
@@ -546,13 +578,42 @@ function aimAt(p) {
     pendingAt = performance.now();
   }
 }
+// the peek: the pointer resting on the whole console (or held still in the middle of a drag, or a finger held down) leans the camera
+// in toward that spot, slowly; any movement lets it ease back out
+function updatePeek(dt) {
+  let want = 0;
+  if (state.mode === 'whole' && !reduced && focus.inside && sceneT - focus.stillSince > 0.6) {
+    if (focus.peek < 0.002) { // it starts: aim at the spot under the pointer now
+      const h = under({ clientX: focus.px, clientY: focus.py });
+      if (h) focus.peekAt.copy(h.point); else focus.inside = false;
+    }
+    want = focus.inside ? 1 : 0;
+  }
+  focus.peek += (want - focus.peek) * Math.min(1, dt * (want > focus.peek ? 0.45 : 2.2));
+  if (want === 0 && focus.peek < 0.002) focus.peek = 0;
+}
+function pointerAt(e) {
+  if (Math.hypot(e.clientX - focus.px, e.clientY - focus.py) > 3) focus.stillSince = sceneT;
+  focus.px = e.clientX;
+  focus.py = e.clientY;
+  focus.inside = true;
+}
+canvas.addEventListener('wheel', (e) => {
+  e.preventDefault();
+  focus.userZoomT = THREE.MathUtils.clamp(focus.userZoomT * Math.exp(e.deltaY * 0.0011), 0.4, 1.35);
+}, { passive: false });
+
 let down = null;
 canvas.addEventListener('pointerdown', (e) => {
   boom.unlock();
-  down = { x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY, moved: false };
+  down = { x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY, moved: false, peeked: false };
+  focus.stillSince = sceneT;
+  pointerAt(e);
   canvas.setPointerCapture(e.pointerId);
 });
 canvas.addEventListener('pointermove', (e) => {
+  pointerAt(e);
+  if (down && focus.peek > 0.05) down.peeked = true;
   if (down) {
     const dx = e.clientX - down.x, dy = e.clientY - down.y;
     if (Math.hypot(e.clientX - down.sx, e.clientY - down.sy) > 9) { down.moved = true; view.dragging = true; }
@@ -570,13 +631,15 @@ canvas.addEventListener('pointermove', (e) => {
   }
 });
 canvas.addEventListener('pointerup', (e) => {
-  if (down && !down.moved) {
+  // a press held still long enough to peek was a look, not a shot
+  if (down && !down.moved && !down.peeked && focus.peek < 0.05) {
     const h = under(e);
     if (state.mode === 'apart') {
       const p = h ? h.object.userData.part : null;
       setPinned(p === state.pinned ? null : p);
     } else if (h) blow(h.point.clone());
   }
+  if (e.pointerType !== 'mouse') focus.inside = false; // a finger lifted is not resting anywhere
   down = null;
   if (view.dragging) {
     view.dragging = false;
@@ -586,7 +649,7 @@ canvas.addEventListener('pointerup', (e) => {
   }
 });
 canvas.addEventListener('pointercancel', () => { down = null; view.dragging = false; });
-canvas.addEventListener('pointerleave', () => { pending = undefined; setHover(null); });
+canvas.addEventListener('pointerleave', () => { pending = undefined; setHover(null); focus.inside = false; });
 
 $('boom').onclick = () => {
   const s = cur().spec;
@@ -696,7 +759,7 @@ $('copy').onclick = async () => {
 // ---- go ----
 setMute();
 layout();
-$('hint').textContent = coarse ? 'Tap the console. Drag to turn it.' : 'Click the console. Drag to turn it.';
+$('hint').textContent = coarse ? 'Tap the console. Drag to turn it, hold still to look closer.' : 'Click the console. Drag to turn it, scroll to zoom, rest the pointer to look closer.';
 setReadout(LINES[0]);
 
 const loader = new GLTFLoader();
@@ -721,6 +784,8 @@ function frame(now) {
   sceneT += dt;
   updateConsole(dt);
   updateReadout();
+  updateGlow(dt);
+  updatePeek(dt);
   fx.update(dt);
   placeCamera(dt);
   if (q.level && !reduced && Math.floor(sceneT * 12) !== Math.floor((sceneT - dt) * 12)) backdrop.pose(14 + sceneT * 0.5);
@@ -736,4 +801,5 @@ function frame(now) {
     slow = 0; slowN = 0;
   }
 }
-window.__rippcsx2 = { st, blow, consoles, state, view, showConsole, camera, scene };
+window.__rippcsx2 = { st, blow, consoles, state, view, focus, showConsole, camera, scene, setPinned };
+

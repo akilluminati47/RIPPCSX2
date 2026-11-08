@@ -109,7 +109,8 @@ def materials(tex):
         raise_top=mat('fat_raise_top', '#222224', rough=0.55),
         raise_lit=mat('fat_raise_lit', '#3d3f46', rough=0.45),
         raise_shade=mat('fat_raise_shade', '#030304', rough=0.9, spec=0.0),
-        net_screw=mat('net_screw', '#44464c', rough=0.24, metal=0.75),
+        net_screw=mat('net_screw', '#625c4c', rough=0.3, metal=0.8),
+        net_slot=mat('net_slot', '#141311', rough=0.75),
         net_well=mat('net_well', '#26272b', rough=0.6),
         jack_shell=mat('net_jack_shell', '#3a3b3e', rough=0.6),
         conn=mat('hdd_conn_shell', tex=tex + 'conn_shell.jpg', rough=0.55),
@@ -315,61 +316,111 @@ def network_adapter(m):
     net.box(X0 + 0.8, X1 - 0.8, D + 0.1, F - 3.2, Z(690) + 0.3, Z(845) - 0.3, m['dark'])
     for a, b in ((690, 722), (755, 785), (815, 845)):
         net.box(X0, X1, D + 0.1, F - 0.4, Z(a), Z(b), m['fin'], bevel=0.24)
-    # the thumbscrews: a dark seat, a domed metal head, a slot across it
-    for ix in (180, 1622):
-        cx, cz = X(ix), Z(197)
-        net.cyl((cx, F, cz), 'y', 5.4, 0.03, m['dark'], n=36)
-        net.cyl((cx, F, cz), 'y', 4.5, 0.55, m['net_screw'], n=36, bevel=0.3)
-        net.box(cx - 3.9, cx + 3.9, F + 0.5, F + 0.58, cz - 0.42, cz + 0.42, m['dark'])
-    net.cyl((X(560), F, Z(193)), 'y', 1.0, 0.03, m['dark'], n=16)
+    # 11/08: the face's details from the user's straight-on photo of one (RIPPCSX2-refs/netadapter-hdd-front.png, 1247 x 730). That photo
+    # is stretched upright: its plate spans 9.15 px/mm across and 11.65 px/mm up, which the jacks confirm (an RJ45 opening 12.4 x 8.4 mm).
+    # P turns its pixels into the face's x and z. What the angled photo above does not show well (the Hdd mark, the port marks, the
+    # jacks' stepped mouths, the screws' wide slots) comes from it.
+    import math
 
-    # its print, pressed in
-    rear_mark(net, 'wm_ps2', 26.5, X(830, 272), Z(272), F + 0.02, m, sunk)
-    rear_mark(net, 'ps2_lines', 53.4, X(890, 389), Z(389), F + 0.02, m, sunk, squash=0.78)
-    rear_mark(net, 'sony', 23.3, X(1470, 630), Z(630), F + 0.02, m, sunk)
+    def P(px, py):
+        return 271.2 - (px - 15) / 9.15, 62.8 - (py - 25) / 11.646
+
+    # the thumbscrews: a dark counterbore, a domed head of worn nickel, and a wide slot across it at the angle each was left at. They sit
+    # on the bay's tab holes, measured from the bay itself, so a screw always meets its hole.
+    for cx, cz, turn in ((261.2, 23.0, 22), (145.2, 22.0, -8)):
+        net.cyl((cx, F, cz), 'y', 5.6, 0.03, m['dark'], n=40)
+        net.cyl((cx, F, cz), 'y', 4.85, 0.9, m['net_screw'], n=40, bevel=0.45)
+        a = math.radians(turn)
+        ca, sa = math.cos(a), math.sin(a)
+        def slot(half_w, half_l, y, material):
+            pts = [(-half_l, -half_w), (half_l, -half_w), (half_l, half_w), (-half_l, half_w)]
+            pts = [(-(cx + u * ca - v * sa), cz + u * sa + v * ca) for u, v in pts]
+            net.poly(pts, plane((0, y, 0), (-1, 0, 0), (0, 0, 1)), material, depth=0)
+        slot(1.05, 4.3, F + 0.905, m['net_slot'])
+        lip = [(u, v) for u, v in ((-4.0, 0.72), (4.0, 0.72), (4.0, 0.98), (-4.0, 0.98))]
+        net.poly([(-(cx + u * ca - v * sa), cz + u * sa + v * ca) for u, v in lip], plane((0, F + 0.91, 0), (-1, 0, 0), (0, 0, 1)), m['net_screw'], depth=0)
+    # the little hole below the jacks
+    hx, hz = P(880, 508)
+    net.cyl((hx, F, hz), 'y', 0.55, 0.03, m['dark'], n=16)
+
+    def flat(dx, dy, dz):
+        return plane((dx, F + 0.02 + dy, dz), (-1, 0, 0), (0, 0, 1))
+
+    def uv(pts):
+        out = []
+        for px, py in pts:
+            x, z = P(px, py)
+            out.append((-x, z))
+        return out
+
+    # its print, pressed in: SONY, the PS mark and PlayStation 2 as measured on the photo
+    sx, sz = P(169.4, 82.5)
+    rear_mark(net, 'sony', 22.5, sx, sz, F + 0.02, m, sunk)
+    wx, wz = P(673.8, 430.8)
+    rear_mark(net, 'wm_ps2', 25.6, wx, wz, F + 0.02, m, sunk)
+    px_, pz_ = P(468.0, 431.9)
 
     def ps(dx, dz, dy, material):
-        at = plane((X(1115, 272) + dx, F + 0.02 + dy, Z(272) + dz), (-1, 0, 0), (0, 0, 1))
+        at = plane((px_ + dx, F + 0.02 + dy, pz_ + dz), (-1, 0, 0), (0, 0, 1))
         for outlines in ps_mark.COLOURS.values():
-            net.curve(outlines, 8.2, at, material, 0.012)
+            net.curve(outlines, 8.4, at, material, 0.012)
     sunk(net, ps, m)
-    rear_text(net, 'NETWORK', 1.7, J(305), Z(642), F + 0.02, m, style=sunk, stretch=1.35)
-    rear_text(net, 'LINE', 1.7, J(480), Z(642), F + 0.02, m, style=sunk, stretch=1.35)
 
-    # the jacks in their window, and over each a little mark
-    net.box(J(222), J(590), F - 0.02, F + 0.02, Z(462), Z(582), m['dark'])
-    net.box(J(232), J(580), F + 0.02, F + 0.03, Z(470), Z(576), m['net_well'])
-    # each jack as the slim's RJ45 is drawn: a dark frame round the stepped opening (the latch slot on top, as the photo has it),
-    # a grey shell rim just inside it, the black inside, and gold contacts at the standard 1.02 mm pitch, with a line of light on the lip
-    def ring(xa, xb, za, zb, xc, xd, zc, t, y0, y1, mat):
-        # the outline of the wide part (xa..xb, za..zb) with the narrow slot (xc..xd, zb..zc) on top, t wide; t > 0 outside, t < 0 inside
-        o, i = (t, 0) if t > 0 else (0, -t)
-        net.box(xa - o, xb + o, y0, y1, za - o, za + i, mat)                       # bottom
-        net.box(xa - o, xa + i, y0, y1, za - o, zb + o, mat)                       # left of the wide part
-        net.box(xb - i, xb + o, y0, y1, za - o, zb + o, mat)                       # right of the wide part
-        net.box(xa - o, xc + i, y0, y1, zb - i, zb + o, mat)                       # its shoulders
-        net.box(xd - i, xb + o, y0, y1, zb - i, zb + o, mat)
-        net.box(xc - o, xc + i, y0, y1, zb - i, zc + o, mat)                       # the slot's sides and top
-        net.box(xd - i, xd + o, y0, y1, zb - i, zc + o, mat)
-        net.box(xc - o, xd + o, y0, y1, zc - i, zc + o, mat)
+    # Hdd: the hard drive's own mark, drawn in the PS2 logo's single lines. H, then two d's, each 15.6 mm wide and 6.8 tall, 2.1 apart
+    top, mid, bot = 278.8, 318.9, 358.9
+    HDD = [
+        [(386.7, top), (386.7, bot)], [(386.7, mid), (529.2, mid)], [(529.2, top), (529.2, bot)],
+        [(691.7, top), (691.7, bot)], [(691.7, mid), (549.2, mid), (549.2, bot), (691.7, bot)],
+        [(854.2, top), (854.2, bot)], [(854.2, mid), (710.8, mid), (710.8, bot), (854.2, bot)],
+    ]
 
-    for x0, x1, pins in ((245, 398, 8), (432, 562, 4)):
-        xa, xb = sorted((J(x0), J(x1)))
-        xc, xd = sorted((J(x0 + 34), J(x1 - 34)))
-        za, zb, zc = Z(478), Z(540), Z(575)
-        net.box(xa, xb, F + 0.03, F + 0.04, za, zb, m['conn_mouth'])
-        net.box(xc, xd, F + 0.03, F + 0.04, zb - 0.01, zc, m['conn_mouth'])
-        ring(xa, xb, za, zb, xc, xd, zc, 0.38, F + 0.04, F + 0.055, m['dark'])
-        ring(xa, xb, za, zb, xc, xd, zc, -0.28, F + 0.04, F + 0.05, m['jack_shell'])
-        net.box(xa + 0.3, xb - 0.3, F + 0.05, F + 0.06, za - 0.5, za - 0.38, m['edge_hi2'])
-        mid = (xa + xb) / 2
+    def hdd(dx, dz, dy, material):
+        for path in HDD:
+            net.stroke(uv(path), 0.34, flat(dx, dy, dz), material, depth=0.012)
+    sunk(net, hdd, m)
+
+    # LINE and NETWORK over the jacks, in a wide bold sans, each with its mark: a modular plug's outline, and a network's tree
+    for body, cxp, width in (('LINE', 893.3, 5.8), ('NETWORK', 1022.5, 14.75)):
+        x, z = P(cxp, 78.3)
+        rear_text(net, body, 2.26, x, z, F + 0.02, m, style=sunk, font='arialbd.ttf', stretch=width / (3.81 if body == 'LINE' else 8.6))
+    LINE_MARK = [[(882.7, 119.3), (882.7, 103.3), (890.0, 103.3), (890.0, 96.7), (901.7, 96.7), (901.7, 103.3), (909.3, 103.3), (909.3, 119.3)]]
+
+    def box_path(x0, y0, x1, y1):
+        return [(x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0)]
+    NET_MARK = [box_path(1016.5, 95.5, 1029.0, 101.5), [(1022.7, 101.5), (1022.7, 106.6)], [(1011.0, 106.6), (1032.5, 106.6)],
+                [(1011.0, 106.6), (1011.0, 112.0)], [(1032.5, 106.6), (1032.5, 112.0)],
+                box_path(1006.5, 112.0, 1016.0, 119.0), box_path(1027.5, 112.0, 1037.5, 119.0)]
+
+    def marks(dx, dz, dy, material):
+        for path in LINE_MARK + NET_MARK:
+            net.stroke(uv(path), 0.26, flat(dx, dy, dz), material, depth=0.012)
+    sunk(net, marks, m)
+
+    # the jacks: a window cut in the face, edged in black, the grey jack housing inside it, and in that two stepped mouths (the latch's
+    # notch on top, three tiers as the photo has them) with the contacts' slits along the bottom: four for LINE, eight for NETWORK
+    wx0, wz1 = P(830.0, 132.7)
+    wx1, wz0 = P(1088.3, 246.7)
+    xa, xb = sorted((wx0, wx1))
+    net.box(xa, xb, F - 0.02, F + 0.02, wz0, wz1, m['dark'])
+    net.box(xa + 0.45, xb - 0.45, F + 0.02, F + 0.03, wz0 + 0.45, wz1 - 0.45, m['jack_shell'])
+    MOUTHS = (
+        ((875.0, 916.7, 139.3, 150.0), (862.7, 926.7, 150.0, 170.0), (848.3, 941.7, 170.0, 236.7), 4),
+        ((1002.7, 1042.7, 139.3, 150.0), (993.3, 1053.3, 150.0, 168.3), (966.7, 1080.0, 168.3, 236.7), 8),
+    )
+    for *tiers, pins in MOUTHS:
+        for x0p, x1p, y0p, y1p in tiers:
+            (u0, v1), (u1, v0) = P(x0p, y0p), P(x1p, y1p)
+            ua, ub = sorted((u0, u1))
+            net.box(ua, ub, F + 0.03, F + 0.04, v0, v1 + 0.01, m['conn_mouth'])
+        # the light along the housing's edge under each mouth
+        (u0, _), (u1, zb_) = P(tiers[2][0], tiers[2][3]), P(tiers[2][1], tiers[2][3])
+        ua, ub = sorted((u0, u1))
+        net.box(ua + 0.2, ub - 0.2, F + 0.04, F + 0.05, zb_ - 0.16, zb_ - 0.04, m['edge_hi2'])
+        mid_x = (ua + ub) / 2
+        pitch = 1.02 if pins == 8 else 1.27
         for i in range(pins):
-            px = mid + (i - (pins - 1) / 2) * 1.02
-            net.box(px - 0.14, px + 0.14, F + 0.05, F + 0.065, za + (zb - za) * 0.28, zb - 0.4, m['conn_pin'])
-    for ix in (296, 310, 324):
-        net.box(J(ix - 5), J(ix + 5), F + 0.02, F + 0.03, Z(596), Z(604), m['lid_shade'])
-    net.box(J(468), J(500), F + 0.02, F + 0.03, Z(596), Z(612), m['lid_shade'])
-    net.box(J(473), J(495), F + 0.03, F + 0.04, Z(598), Z(610), m['case'])
+            px = mid_x + (i - (pins - 1) / 2) * pitch
+            net.box(px - 0.14, px + 0.14, F + 0.04, F + 0.055, zb_ + 0.35, zb_ + 2.6, m['conn_pin'])
     return net
 
 
