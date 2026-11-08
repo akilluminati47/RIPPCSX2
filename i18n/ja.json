@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "非公式のファンプロジェクトです。PlayStation、PS1、PS2、PlayStation ロゴ、PS2 ロゴは Sony Interactive Entertainment の商標です。このプロジェクトは Sony と提携しておらず、Sony の承認も受けていません。"
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **画面を奪わずにテスト：** [`ripps2-lab/`](ripps2-lab/README.md) はラボ用インストールを説明しています（`install-lab.ps1` がビルドをポータブルフォルダーに置き、カード、設定、録画を保持）。RIPPS2 リポジトリの `tools/dev/ps2bg.ps1` は、ステップのリスト（ボタン、待機、スクリーンショット、録画）を隠しデスクトップで実行し、ユーザーが見たり止めたり引き継いだりできるタスクバーパネルを出します。"

@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Neoficiální fanouškovský projekt. PlayStation, PS1, PS2, logo PlayStation a logo PS2 jsou ochranné známky společnosti Sony Interactive Entertainment. Tento projekt není spojen se Sony ani jí podporován."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Testujte, aniž byste brali obrazovku:** [`ripps2-lab/`](ripps2-lab/README.md) popisuje laboratorní instalaci (`install-lab.ps1` dá build do přenosné složky a ponechá její karty, nastavení a nahrávky), a `tools/dev/ps2bg.ps1` z repozitáře RIPPS2 spouští seznamy kroků (tlačítka, čekání, snímky, nahrávky) na skryté ploše s panelem na hlavním panelu, který může uživatel sledovat, zastavit nebo převzít."

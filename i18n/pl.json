@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Nieoficjalny projekt fanowski. PlayStation, PS1, PS2, logo PlayStation i logo PS2 są znakami towarowymi Sony Interactive Entertainment. Ten projekt nie jest powiązany z Sony ani przez nią popierany."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Testuj, nie zabierając ekranu:** [`ripps2-lab/`](ripps2-lab/README.md) opisuje instalację laboratoryjną (`install-lab.ps1` wrzuca kompilację do przenośnego folderu i zachowuje jej karty, ustawienia i nagrania), a `tools/dev/ps2bg.ps1` z repozytorium RIPPS2 wykonuje listy kroków (przyciski, oczekiwania, zrzuty, nagrania) na ukrytym pulpicie z panelem na pasku zadań, który użytkownik może oglądać, zatrzymać lub przejąć."

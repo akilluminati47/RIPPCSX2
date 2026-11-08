@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Neslužbeni projekt obožavatelja. PlayStation, PS1, PS2, logo PlayStation i logo PS2 zaštitni su znakovi tvrtke Sony Interactive Entertainment. Ovaj projekt nije povezan sa Sonyjem niti ga Sony podržava."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Testirajte bez otimanja zaslona:** [`ripps2-lab/`](ripps2-lab/README.md) opisuje laboratorijsku instalaciju (`install-lab.ps1` stavlja build u prijenosnu mapu i čuva njegove kartice, postavke i snimke), a `tools/dev/ps2bg.ps1` iz RIPPS2 repozitorija izvodi popise koraka (tipke, čekanja, snimke zaslona, snimanja) na skrivenoj radnoj površini s pločom na programskoj traci koju korisnik može gledati, zaustaviti ili preuzeti."

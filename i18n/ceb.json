@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Usa ka dili opisyal nga proyekto sa mga fan. Ang PlayStation, PS1, PS2, ang PlayStation logo, ug ang PS2 logo mga trademark sa Sony Interactive Entertainment. Dili konektado sa Sony kining proyekto ug wala usab kini gi-endorso sa Sony."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Pag-test nga dili moilog sa screen:** gihulagway sa [`ripps2-lab/`](ripps2-lab/README.md) ang lab install (ang `install-lab.ps1` mobutang og build sa portable folder ug motipig sa mga card, setting ug recording niini), ug ang `tools/dev/ps2bg.ps1` sa RIPPS2 repo modagan sa mga listahan sa lakang (button, paghulat, screenshot, recording) sa tinago nga desktop, uban ang taskbar panel nga mahimong tan-awon, hunongon o kuhaon sa user."

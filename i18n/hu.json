@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Nem hivatalos rajongói projekt. A PlayStation, a PS1, a PS2, a PlayStation-logó és a PS2-logó a Sony Interactive Entertainment védjegyei. Ez a projekt nem áll kapcsolatban a Sonyval, és a Sony nem támogatja."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Tesztelj a képernyő elvétele nélkül:** a [`ripps2-lab/`](ripps2-lab/README.md) egy labortelepítést ír le (az `install-lab.ps1` hordozható mappába tesz egy buildet, és megtartja a kártyáit, beállításait és felvételeit), a RIPPS2 tároló `tools/dev/ps2bg.ps1` szkriptje pedig lépéslistákat (gombok, várakozások, képernyőképek, felvételek) futtat egy rejtett asztalon, egy tálcapanellel, amelyet a felhasználó nézhet, leállíthat vagy átvehet."

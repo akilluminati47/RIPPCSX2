@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Resmî olmayan bir hayran projesi. PlayStation, PS1, PS2, PlayStation logosu ve PS2 logosu Sony Interactive Entertainment'ın ticari markalarıdır. Bu projenin Sony ile bağlantısı yoktur ve Sony tarafından onaylanmamıştır."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Ekranı çalmadan test edin:** [`ripps2-lab/`](ripps2-lab/README.md) bir laboratuvar kurulumunu anlatır (`install-lab.ps1` bir derlemeyi taşınabilir bir klasöre koyar ve kartlarını, ayarlarını ve kayıtlarını tutar), RIPPS2 deposundaki `tools/dev/ps2bg.ps1` de adım listelerini (tuşlar, beklemeler, ekran görüntüleri, kayıtlar) gizli bir masaüstünde, kullanıcının izleyebileceği, durdurabileceği ya da devralabileceği bir görev çubuğu paneliyle çalıştırır."

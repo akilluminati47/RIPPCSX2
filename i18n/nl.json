@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Onofficieel fanproject. PlayStation, PS1, PS2, het PlayStation-logo en het PS2-logo zijn handelsmerken van Sony Interactive Entertainment. Dit project is niet verbonden aan en niet goedgekeurd door Sony."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Test zonder het scherm in te pikken:** [`ripps2-lab/`](ripps2-lab/README.md) beschrijft een labinstallatie (`install-lab.ps1` zet een build in een draagbare map en houdt de kaarten, instellingen en opnames bij), en `tools/dev/ps2bg.ps1` uit de RIPPS2-repo draait stappenlijsten (knoppen, wachttijden, schermafbeeldingen, opnames) op een verborgen bureaublad met een taakbalkpaneel dat de gebruiker kan bekijken, stoppen of overnemen."

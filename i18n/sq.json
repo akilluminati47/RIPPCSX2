@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Projekt jozyrtar i fansave. PlayStation, PS1, PS2, logoja e PlayStation dhe logoja e PS2 janë marka tregtare të Sony Interactive Entertainment. Ky projekt nuk është i lidhur me Sony dhe nuk miratohet prej saj."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Testo pa vjedhur ekranin:** [`ripps2-lab/`](ripps2-lab/README.md) përshkruan një instalim laboratori (`install-lab.ps1` vendos një build në një dosje të lëvizshme dhe ruan kartat, cilësimet dhe regjistrimet e tij), dhe `tools/dev/ps2bg.ps1` i depos së RIPPS2 ekzekuton lista hapash (butona, pritje, pamje ekrani, regjistrime) në një desktop të fshehur me një panel në shiritin e detyrave që përdoruesi mund ta shohë, ta ndalë ose ta marrë në dorë."

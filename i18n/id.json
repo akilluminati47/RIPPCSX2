@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Proyek penggemar tidak resmi. PlayStation, PS1, PS2, logo PlayStation, dan logo PS2 adalah merek dagang Sony Interactive Entertainment. Proyek ini tidak berafiliasi dengan Sony dan tidak didukung olehnya."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Uji tanpa merebut layar:** [`ripps2-lab/`](ripps2-lab/README.md) menjelaskan instalasi lab (`install-lab.ps1` menaruh build di folder portabel dan menyimpan kartu, pengaturan, serta rekamannya), dan `tools/dev/ps2bg.ps1` di repo RIPPS2 menjalankan daftar langkah (tombol, jeda, screenshot, rekaman) di desktop tersembunyi dengan panel taskbar yang bisa ditonton, dihentikan, atau diambil alih oleh pengguna."

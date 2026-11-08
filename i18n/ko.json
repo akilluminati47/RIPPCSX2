@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "비공식 팬 프로젝트입니다. PlayStation, PS1, PS2, PlayStation 로고, PS2 로고는 Sony Interactive Entertainment의 상표입니다. 이 프로젝트는 Sony와 제휴하거나 Sony의 승인을 받지 않았습니다."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **화면을 빼앗지 않고 테스트:** [`ripps2-lab/`](ripps2-lab/README.md)은 랩 설치를 설명합니다(`install-lab.ps1`이 빌드를 포터블 폴더에 넣고 카드, 설정, 녹화를 보관). RIPPS2 저장소의 `tools/dev/ps2bg.ps1`은 단계 목록(버튼, 대기, 스크린샷, 녹화)을 숨겨진 데스크톱에서 실행하며, 사용자가 지켜보거나 멈추거나 넘겨받을 수 있는 작업 표시줄 패널을 띄웁니다."

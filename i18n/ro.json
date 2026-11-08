@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Proiect neoficial al fanilor. PlayStation, PS1, PS2, logoul PlayStation și logoul PS2 sunt mărci comerciale ale Sony Interactive Entertainment. Acest proiect nu este afiliat cu Sony și nici aprobat de Sony."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Testează fără să furi ecranul:** [`ripps2-lab/`](ripps2-lab/README.md) descrie o instalare de laborator (`install-lab.ps1` pune un build într-un folder portabil și îi păstrează cardurile, setările și înregistrările), iar `tools/dev/ps2bg.ps1` din depozitul RIPPS2 rulează liste de pași (butoane, așteptări, capturi, înregistrări) pe un desktop ascuns, cu un panou în bara de activități pe care utilizatorul îl poate urmări, opri sau prelua."

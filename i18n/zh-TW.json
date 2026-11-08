@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "非官方的粉絲專案。PlayStation、PS1、PS2、PlayStation 標誌和 PS2 標誌是 Sony Interactive Entertainment 的商標。本專案與 Sony 無關，也未獲其認可。"
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **測試時不搶螢幕：** [`ripps2-lab/`](ripps2-lab/README.md) 說明實驗室安裝（`install-lab.ps1` 把組建放進可攜資料夾，並保留它的記憶卡、設定與錄影），RIPPS2 儲存庫的 `tools/dev/ps2bg.ps1` 在隱藏桌面上執行步驟清單（按鍵、等待、截圖、錄影），並附一個工作列面板，使用者可以觀看、停止或接手。"

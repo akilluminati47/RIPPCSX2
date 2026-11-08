@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Một dự án không chính thức của người hâm mộ. PlayStation, PS1, PS2, logo PlayStation và logo PS2 là nhãn hiệu của Sony Interactive Entertainment. Dự án này không liên kết với Sony và không được Sony xác nhận."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Thử nghiệm mà không chiếm màn hình:** [`ripps2-lab/`](ripps2-lab/README.md) mô tả bản cài phòng thử nghiệm (`install-lab.ps1` đặt một bản build vào thư mục di động và giữ thẻ nhớ, cài đặt và video của nó), còn `tools/dev/ps2bg.ps1` trong kho RIPPS2 chạy danh sách bước (nút, chờ, ảnh chụp, video) trên một màn hình ẩn, kèm một bảng trên thanh tác vụ mà người dùng có thể xem, dừng hoặc tiếp quản."

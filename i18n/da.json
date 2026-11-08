@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Uofficielt fanprojekt. PlayStation, PS1, PS2, PlayStation-logoet og PS2-logoet er varemærker tilhørende Sony Interactive Entertainment. Dette projekt er hverken tilknyttet eller godkendt af Sony."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Test uden at stjæle skærmen:** [`ripps2-lab/`](ripps2-lab/README.md) beskriver en laboratorieinstallation (`install-lab.ps1` lægger et build i en flytbar mappe og beholder dens kort, indstillinger og optagelser), og RIPPS2-repoets `tools/dev/ps2bg.ps1` kører trinlister (knapper, ventetider, skærmbilleder, optagelser) på et skjult skrivebord med et proceslinjepanel, som brugeren kan se, stoppe eller overtage."

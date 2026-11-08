@@ -175,6 +175,10 @@
     "en": "b44db6b4399f",
     "t": "# RIPPCSX2"
   },
+  "b4547f8c71ce": {
+    "en": "b4547f8c71ce",
+    "t": "Isang hindi opisyal na proyekto ng mga tagahanga. Ang PlayStation, PS1, PS2, ang PlayStation logo, at ang PS2 logo ay mga trademark ng Sony Interactive Entertainment. Hindi kaugnay ng Sony ang proyektong ito at hindi rin ito inendorso ng Sony."
+  },
   "bb83e0e75436": {
     "en": "bb83e0e75436",
     "t": "5. **Mag-test nang hindi inaagaw ang screen:** inilalarawan ng [`ripps2-lab/`](ripps2-lab/README.md) ang lab install (inilalagay ng `install-lab.ps1` ang isang build sa portable folder at iniingatan ang mga card, setting at recording nito), at pinapatakbo ng `tools/dev/ps2bg.ps1` sa RIPPS2 repo ang mga listahan ng hakbang (button, paghihintay, screenshot, recording) sa nakatagong desktop, may taskbar panel na maaaring panoorin, ihinto o kunin ng user."
