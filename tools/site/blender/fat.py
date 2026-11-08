@@ -111,6 +111,7 @@ def materials(tex):
         raise_shade=mat('fat_raise_shade', '#030304', rough=0.9, spec=0.0),
         net_screw=mat('net_screw', '#44464c', rough=0.24, metal=0.75),
         net_well=mat('net_well', '#26272b', rough=0.6),
+        jack_shell=mat('net_jack_shell', '#3a3b3e', rough=0.6),
         conn=mat('hdd_conn_shell', tex=tex + 'conn_shell.jpg', rough=0.55),
         conn_rim=mat('hdd_conn_rim', '#dcd2c0', rough=0.3, metal=0.5),
         conn_mouth=mat('hdd_conn_mouth', '#050506', rough=0.7),
@@ -310,7 +311,8 @@ def network_adapter(m):
     net.box(159.5, 197.0, D - 2, D + 0.1, 35.8, 40.2, m['block'])
     # the block and its bars
     net.box(X0, X1, D + 0.1, F, Z(20), Z(690), m['case'], bevel=0.5)
-    net.box(X0 + 0.8, X1 - 0.8, D + 0.1, F - 3.2, Z(690), Z(845), m['dark'])
+    # the dark behind the bars stops inside the first and the last, so no face of it lies on a bar's (it flickered along the top edge)
+    net.box(X0 + 0.8, X1 - 0.8, D + 0.1, F - 3.2, Z(690) + 0.3, Z(845) - 0.3, m['dark'])
     for a, b in ((690, 722), (755, 785), (815, 845)):
         net.box(X0, X1, D + 0.1, F - 0.4, Z(a), Z(b), m['fin'], bevel=0.24)
     # the thumbscrews: a dark seat, a domed metal head, a slot across it
@@ -337,13 +339,33 @@ def network_adapter(m):
     # the jacks in their window, and over each a little mark
     net.box(J(222), J(590), F - 0.02, F + 0.02, Z(462), Z(582), m['dark'])
     net.box(J(232), J(580), F + 0.02, F + 0.03, Z(470), Z(576), m['net_well'])
+    # each jack as the slim's RJ45 is drawn: a dark frame round the stepped opening (the latch slot on top, as the photo has it),
+    # a grey shell rim just inside it, the black inside, and gold contacts at the standard 1.02 mm pitch, with a line of light on the lip
+    def ring(xa, xb, za, zb, xc, xd, zc, t, y0, y1, mat):
+        # the outline of the wide part (xa..xb, za..zb) with the narrow slot (xc..xd, zb..zc) on top, t wide; t > 0 outside, t < 0 inside
+        o, i = (t, 0) if t > 0 else (0, -t)
+        net.box(xa - o, xb + o, y0, y1, za - o, za + i, mat)                       # bottom
+        net.box(xa - o, xa + i, y0, y1, za - o, zb + o, mat)                       # left of the wide part
+        net.box(xb - i, xb + o, y0, y1, za - o, zb + o, mat)                       # right of the wide part
+        net.box(xa - o, xc + i, y0, y1, zb - i, zb + o, mat)                       # its shoulders
+        net.box(xd - i, xb + o, y0, y1, zb - i, zb + o, mat)
+        net.box(xc - o, xc + i, y0, y1, zb - i, zc + o, mat)                       # the slot's sides and top
+        net.box(xd - i, xd + o, y0, y1, zb - i, zc + o, mat)
+        net.box(xc - o, xd + o, y0, y1, zc - i, zc + o, mat)
+
     for x0, x1, pins in ((245, 398, 8), (432, 562, 4)):
-        net.box(J(x0), J(x1), F + 0.03, F + 0.04, Z(478), Z(540), m['conn_mouth'])
-        net.box(J(x0 + 34), J(x1 - 34), F + 0.03, F + 0.04, Z(540), Z(575), m['conn_mouth'])
-        mid = (x0 + x1) / 2
+        xa, xb = sorted((J(x0), J(x1)))
+        xc, xd = sorted((J(x0 + 34), J(x1 - 34)))
+        za, zb, zc = Z(478), Z(540), Z(575)
+        net.box(xa, xb, F + 0.03, F + 0.04, za, zb, m['conn_mouth'])
+        net.box(xc, xd, F + 0.03, F + 0.04, zb - 0.01, zc, m['conn_mouth'])
+        ring(xa, xb, za, zb, xc, xd, zc, 0.38, F + 0.04, F + 0.055, m['dark'])
+        ring(xa, xb, za, zb, xc, xd, zc, -0.28, F + 0.04, F + 0.05, m['jack_shell'])
+        net.box(xa + 0.3, xb - 0.3, F + 0.05, F + 0.06, za - 0.5, za - 0.38, m['edge_hi2'])
+        mid = (xa + xb) / 2
         for i in range(pins):
-            px = mid + (i - (pins - 1) / 2) * 11
-            net.box(J(px - 3), J(px + 3), F + 0.04, F + 0.05, Z(492), Z(568), m['conn_pin'])
+            px = mid + (i - (pins - 1) / 2) * 1.02
+            net.box(px - 0.14, px + 0.14, F + 0.05, F + 0.065, za + (zb - za) * 0.28, zb - 0.4, m['conn_pin'])
     for ix in (296, 310, 324):
         net.box(J(ix - 5), J(ix + 5), F + 0.02, F + 0.03, Z(596), Z(604), m['lid_shade'])
     net.box(J(468), J(500), F + 0.02, F + 0.03, Z(596), Z(612), m['lid_shade'])

@@ -152,22 +152,29 @@ def build(col, tex):
 
     # ---------------------------------------------------- the middle and bottom plates, and the front's rails
     shell = Part('shell', (0, 0, 90), 'The top half\'s plates. They wrap the front and the right end; at the back they stop at the band, where the ports begin.')
-    def rail(x0, x1, z0, z1, lights=True, foot=0.5):
-        shell.box(x0, x1, RAIL_F, RAIL_Y, z0, z1, m['edge'], bevel=0.25, seg=2)
+    def rail(x0, x1, z0, z1, lights=True, foot=0.5, p=None):
+        p = p or shell
+        p.box(x0, x1, RAIL_F, RAIL_Y, z0, z1, m['edge'], bevel=0.25, seg=2)
         if lights:
             # each plate shows two lines of light, the thick one on its rounded top edge and a second at its foot
-            shell.box(x0 + 0.15, x1 - 0.15, RAIL_F - 0.015, RAIL_F + 0.3, z1 - 1.2, z1 - 0.2, m['edge_hi'])
-            shell.box(x0 + 0.15, x1 - 0.15, RAIL_F - 0.015, RAIL_F + 0.3, z0 + 0.1, z0 + 0.1 + foot, m['edge_hi2'])
+            p.box(x0 + 0.15, x1 - 0.15, RAIL_F - 0.015, RAIL_F + 0.3, z1 - 1.2, z1 - 0.2, m['edge_hi'])
+            p.box(x0 + 0.15, x1 - 0.15, RAIL_F - 0.015, RAIL_F + 0.3, z0 + 0.1, z0 + 0.1 + foot, m['edge_hi2'])
         # no shadows in a web render: the slit's floor and roof are dark themselves
-        shell.box(x0, x1, RAIL_F + 0.4, RAIL_Y, z1 - 0.01, z1 + 0.02, m['dark'])
-        shell.box(x0, x1, RAIL_F + 0.4, RAIL_Y, z0 - 0.02, z0 + 0.01, m['dark'])
+        p.box(x0, x1, RAIL_F + 0.4, RAIL_Y, z1 - 0.01, z1 + 0.02, m['dark'])
+        p.box(x0, x1, RAIL_F + 0.4, RAIL_Y, z0 - 0.02, z0 + 0.01, m['dark'])
+    # the two keys in the middle plate are pieces of their own on a flex, as on the fat: the lid's open button (101.4 to 122.6, measured
+    # against controller port 2 in the front-left photo) and reset with power (203.7 to 224.6)
+    btn = Part('buttons', (40, -150, 55), 'The open button for the disc lid, and reset, on their own flex. Exit an ELF, power off from a menu, or reset the VM with the same result as this button.')
     # the middle plate along the front: the card doors take its left half, the buttons its right end
     rail(0, DOOR1[0], *PL_M)
     rail(DOOR1[1], DOOR2[0], *PL_M)
     rail(DOOR2[1], 101, *PL_M)
-    rail(101.4, 157.2, *PL_M)
+    rail(101.4, 122.6, *PL_M, p=btn)
+    rail(123.0, 157.2, *PL_M)
     rail(167.2, 203.3, *PL_M)
-    rail(203.7, 224.6, *PL_M, lights=False)
+    rail(203.7, 224.6, *PL_M, lights=False, p=btn)
+    for a, b in ((101.4, 122.6), (203.7, 224.6)):
+        btn.box(a + 1, b - 1, RAIL_Y, RAIL_Y + 0.25, PL_M[0] + 0.6, PL_M[1] - 0.6, m['flex'])
     rail(225, W, *PL_M)
     # the bottom plate runs the whole width
     rail(0, W, *PL_B, foot=1.0)
@@ -193,16 +200,17 @@ def build(col, tex):
     ej = plane((111, ry, 20.25), (1, 0, 0), (0, 0, 1))
     k = 0.8
     sc = lambda pts: [(x * k, y * k) for x, y in pts]
-    shell.poly(sc([(-1.8, -0.1), (1.8, -0.1), (1.8, 0.15), (-1.8, 0.15)]), ej, m['blueglow'], depth=0.02)
-    shell.poly(sc([(-1.8, -0.1), (-1.5, -0.1), (0.13, 2.0), (-0.13, 2.2)]), ej, m['blueglow'], depth=0.02)
-    shell.poly(sc([(1.8, -0.1), (1.5, -0.1), (-0.13, 2.0), (0.13, 2.2)]), ej, m['blueglow'], depth=0.02)
-    shell.poly(sc([(-1.6, -0.8), (1.6, -0.8), (1.6, -0.5), (-1.6, -0.5)]), ej, m['blueglow'], depth=0.02)
-    shell.text('RESET', 'arial.ttf', 1.9, plane((207, ry, 20.6), (1, 0, 0), (0, 0, 1)), m['label'], align='CENTER')
-    shell.text('I /', 'arial.ttf', 2.0, plane((216.6, ry, 20.6), (1, 0, 0), (0, 0, 1)), m['tealglow'], align='CENTER')
+    btn.poly(sc([(-1.8, -0.1), (1.8, -0.1), (1.8, 0.15), (-1.8, 0.15)]), ej, m['blueglow'], depth=0.02)
+    btn.poly(sc([(-1.8, -0.1), (-1.5, -0.1), (0.13, 2.0), (-0.13, 2.2)]), ej, m['blueglow'], depth=0.02)
+    btn.poly(sc([(1.8, -0.1), (1.5, -0.1), (-0.13, 2.0), (0.13, 2.2)]), ej, m['blueglow'], depth=0.02)
+    btn.poly(sc([(-1.6, -0.8), (1.6, -0.8), (1.6, -0.5), (-1.6, -0.5)]), ej, m['blueglow'], depth=0.02)
+    btn.text('RESET', 'arial.ttf', 1.9, plane((207, ry, 20.6), (1, 0, 0), (0, 0, 1)), m['label'], align='CENTER')
+    btn.text('I /', 'arial.ttf', 2.0, plane((216.6, ry, 20.6), (1, 0, 0), (0, 0, 1)), m['tealglow'], align='CENTER')
     # the power mark is the fat's too: a ring and the bar through its top, here at 0.45 of its size
-    shell.ring((219.4, ry, 20.9), 'y', 0.72, 0.86, 0.02, m['tealglow'], n=24)
-    shell.box(219.34, 219.46, ry - 0.02, ry + 0.02, 20.9, 21.94, m['tealglow'])
+    btn.ring((219.4, ry, 20.9), 'y', 0.72, 0.86, 0.02, m['tealglow'], n=24)
+    btn.box(219.34, 219.46, ry - 0.02, ry + 0.02, 20.9, 21.94, m['tealglow'])
     # on the bottom plate: the MagicGate mark across the ports' gap, and the port numbers
+    parts.append(btn)
     mark(shell, 'magicgate', 18.6, plane((47.3, RAIL_F - 0.03, 15.4), (1, 0, 0), (0, 0, 1)), m['white'], 0.02)
     shell.text('1', 'arial.ttf', 2.3, plane((22.6, ry, 14.7), (1, 0, 0), (0, 0, 1)), m['white'], align='CENTER')
     shell.text('2', 'arial.ttf', 2.3, plane((71.3, ry, 14.7), (1, 0, 0), (0, 0, 1)), m['white'], align='CENTER')

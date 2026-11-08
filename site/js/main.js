@@ -126,7 +126,11 @@ const NAMES = {
   expansion_bay: 'The expansion bay', isolation_sheet: 'The insulating sheet', band: 'The band', shell: 'The top plates', card_doors: 'The memory card slots', badge: 'The PlayStation badge', rear_ports: 'The rear ports',
   top_plate: 'The top plate', bottom_plate: 'The bottom plate', battery: 'The clock battery', bios: 'The BIOS', network_adapter: 'The network adapter',
 };
-const BIOS_CAPTION = 'The BIOS. A ROM on the main board holding the EE and IOP kernels, the browser and the rom0: drivers. RIPPCSX2 runs your own dump, so the region, ROMVER and every step from power on to a game are the real ones. The orb sits on the Toshiba chip beside the IOP, which looks to be it on this board; on the slim it only marks the board.';
+// the ROM versions each US model shipped with, as MAME lists the dumps (ps2sony.cpp)
+const BIOS_CAPTION = {
+  fat: "The BIOS: one ROM on the main board with the EE and IOP kernels, the console's menu and its drivers. The fat shipped with ROM 1.10 or 1.20 (SCPH-30001, 2000), 1.50 (30001 and 35001), 1.60 (30001 R and 39001), then 1.70 or 1.90 (SCPH-50001). RIPPCSX2 runs your own dump, so every step from power on is the real one.",
+  slim: "The BIOS: one ROM on the main board with the EE and IOP kernels, the console's menu and its drivers. The slim shipped with ROM 2.00 (SCPH-70001, 2004), 2.20 (75001, 77001 and 79001), then 2.30 (SCPH-90001). RIPPCSX2 runs your own dump, so every step from power on is the real one.",
+};
 const BIOS_ORB = { fat: [60, 50, 40], slim: [120, 112, 13] };
 const consoles = {};
 const rig = new THREE.Group();
@@ -185,7 +189,7 @@ function prepare(kind, gltf) {
     biosOrb = new THREE.Mesh(new THREE.SphereGeometry(0.0056, 20, 14), new THREE.MeshBasicMaterial({ color: 0x7fc4ff, toneMapped: false, depthTest: false, transparent: true, opacity: 0.92 }));
     biosOrb.renderOrder = 10; // the board sits under the rest of the stack: drawn through it
     biosOrb.position.set(x / 1000, z / 1000, -y / 1000).sub(board.home);
-    biosOrb.userData.part = { name: 'bios', caption: BIOS_CAPTION, mats: [], lift: 0 };
+    biosOrb.userData.part = { name: 'bios', caption: BIOS_CAPTION[kind], mats: [], lift: 0 };
     biosOrb.visible = false;
     board.node.add(biosOrb);
   }
