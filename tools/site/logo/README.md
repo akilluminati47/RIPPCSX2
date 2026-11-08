@@ -9,7 +9,8 @@ Blender 5.1, Cycles. Run from this folder.
    perspective at 0.91, and with each piece nudged up to 0.11 of a strip, 0.93 (`cam_fit_joint.json`: azimuth 236.0,
    elevation 50.1, roll -10.2, 25.6 strips away, a 67.8 mm lens on a 36 mm sensor, blocks 0.72 of a strip tall).
 3. `sample_colors.py . <png>`: each piece's top and side colour through that camera (`colors.json`, from the icon).
-4. `make_pool.py .`: the pool in the blocks' floor, cut to what the camera sees, 14 px in from the square's edge.
+4. `make_pool.py .`: a round pool in the blocks' floor: the smallest circle holding every foot, its edge gently wavy outward,
+   all of it and every drop at least 16 px in from the square's edge (at 512). The emblem keeps the icon's size and place.
 5. `blender -b --python logo_stock.py -- <out.png> 1024 192`. With `check` it renders the blocks alone, flat, to lay
    over the icon's mask (0.928 against the fit's 0.930). `top_lift.json` lifts each top in its own hue until it
    measures as the icon's, within 5 levels.

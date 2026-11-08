@@ -41,7 +41,7 @@ def project(x, y):
     return 256 + f * (q @ R) / z, 256 - f * (q @ U) / z
 
 
-MARGIN = 14  # px in from the square's edge
+MARGIN = 16  # px in from the square's edge (at 512): nothing of the blood reaches it
 edge = []
 for t in np.linspace(0, 1, 40, endpoint=False):
     edge.append(floor_point(MARGIN + t * (512 - 2 * MARGIN), MARGIN))
@@ -54,27 +54,25 @@ for t in np.linspace(0, 1, 40, endpoint=False):
 seen = Polygon(edge)
 
 feet = unary_union([translate(Polygon(p['rings'][0]), *cam['offsets'][p['name']]) for p in shapes])
-# grown, with lobes: a wobbly radius added to the footprint's buffer, sampled round its centre
-base = feet.buffer(0.85, quad_segs=16)
-cx, cy = base.centroid.x, base.centroid.y
-waves = [(rnd.uniform(0.25, 0.6), rnd.uniform(0, 6.28), k) for k in (2, 3, 5, 7, 11)]
+# 11/08 (the user: "its pool isnt round enough under it, keep it from clipping"): a round pool, the smallest circle that holds
+# every block's foot with room to spare, its edge only gently wavy, and wholly inside the square: the emblem keeps the icon's size
+from shapely import minimum_bounding_circle
+circ = minimum_bounding_circle(feet.buffer(0.12))  # the most the square allows: x 27..493 of 512
+cx, cy = circ.centroid.x, circ.centroid.y
+r0 = math.sqrt(circ.area / math.pi)
+waves = [(rnd.uniform(0.4, 1.0), rnd.uniform(0, 6.28), k) for k in (3, 5, 7, 11)]
+inside = seen.buffer(-0.02)
 pts = []
 for i in range(360):
     th = 2 * math.pi * i / 360
-    ray_far = (cx + 30 * math.cos(th), cy + 30 * math.sin(th))
-    from shapely.geometry import LineString
-    hit = LineString([(cx, cy), ray_far]).intersection(base.exterior)
-    if hit.is_empty:
-        continue
-    hx, hy = (hit.coords[0] if hit.geom_type == 'Point' else max(hit.geoms, key=lambda g: (g.x - cx) ** 2 + (g.y - cy) ** 2).coords[0])
-    grow = sum(w * math.sin(k * th + p) for w, p, k in waves) / len(waves) * 1.6
-    rr = math.hypot(hx - cx, hy - cy) + max(-0.35, grow)
+    wob = 0.06 * sum(w * math.sin(k * th + p) for w, p, k in waves) / len(waves)
+    rr = r0 * (1.0 + max(0.0, wob))  # the wave only adds: every foot stays in the blood
+    while rr > r0 and not inside.contains(Point(cx + rr * math.cos(th), cy + rr * math.sin(th))):
+        rr -= 0.01  # never past the margin: the wave gives way there
     pts.append((cx + rr * math.cos(th), cy + rr * math.sin(th)))
-pool = Polygon(pts).buffer(0.25, quad_segs=12).buffer(-0.25, quad_segs=12).intersection(seen.buffer(-0.05))
-pool = pool.buffer(0.3, quad_segs=12).buffer(-0.3, quad_segs=12)
-if pool.geom_type != 'Polygon':
-    pool = max(pool.geoms, key=lambda g: g.area)
-
+pool = Polygon(pts).buffer(0.08, quad_segs=12).buffer(-0.08, quad_segs=12)
+assert pool.contains(feet), 'a foot outside the blood'
+assert inside.contains(pool), 'the round pool does not fit the square: the circle itself clips'
 drops = []
 for i in range(400):
     if len(drops) >= 26:
@@ -83,7 +81,7 @@ for i in range(400):
     rad = rnd.uniform(0.05, 0.2)
     c = Point(x, y).buffer(rad, quad_segs=10)
     gap = pool.distance(c)
-    if not seen.buffer(-0.1).contains(c) or gap < 0.12 or gap > 1.6 or any(c.distance(o) < 0.15 for o in drops):
+    if not seen.buffer(-0.12).contains(c) or gap < 0.12 or gap > 1.2 or any(c.distance(o) < 0.15 for o in drops):
         continue
     drops.append(c)
 
