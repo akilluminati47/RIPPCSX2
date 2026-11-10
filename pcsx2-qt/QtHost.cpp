@@ -2482,6 +2482,12 @@ int main(int argc, char* argv[])
 
 	PCSX2MainApplication app(argc, argv);
 
+#ifndef __APPLE__
+	// RIPPCSX2: every window and dialog carries the fork's mark, also those that never set an icon themselves.
+	// (macOS keeps the bundle's .icns in the Dock.) Needs proper testing on Linux.
+	QApplication::setWindowIcon(QtHost::GetAppIcon());
+#endif
+
 	QtHost::InitializeClipboard();
 
 #ifndef _WIN32
