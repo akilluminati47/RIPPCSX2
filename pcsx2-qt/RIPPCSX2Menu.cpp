@@ -62,8 +62,8 @@
 
 namespace
 {
-	constexpr const char* SITE_URL = "https://akilluminati47.github.io/RIPPCSX2/";
-	constexpr const char* REPO_URL = "https://github.com/akilluminati47/RIPPCSX2";
+	constexpr const char* SITE_URL = "https://rippcsx2.pages.dev/";
+	constexpr const char* REPO_URL = "https://gitlab.com/akilluminati247/RIPPCSX2";
 	constexpr const char* LOG_NAME = "emulog.txt";
 
 	// OPL's compatibility modes, with what each one does (RiptOPL's include/iosupport.h and its hints).

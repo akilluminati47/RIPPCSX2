@@ -1,6 +1,6 @@
 # RIPPCSX2's website
 
-**[akilluminati47.github.io/RIPPCSX2](https://rippcsx2.pages.dev/)**: a PS2 you can take apart or blow up, and everything about RIPPCSX2 in its Info panel. A cousin of [BIBLE's site](https://bible-ps2.pages.dev/): the same sky, floor, towers and fire, with real models in place of the TVs. Blow up the fat and you get the slim, and back.
+**[rippcsx2.pages.dev](https://rippcsx2.pages.dev/)**: a PS2 you can take apart or blow up, and everything about RIPPCSX2 in its Info panel. A cousin of [BIBLE's site](https://bible-ps2.pages.dev/): the same sky, floor, towers and fire, with real models in place of the TVs. Blow up the fat and you get the slim, and back.
 
 It is a plain static site: no build step, no trackers, no accounts, nothing from another server. To try it on your PC:
 
