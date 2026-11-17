@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 nebo 11, x64, procesor s AVX2. Rozbalte ho kamkoli, spusťte `pcsx2-qtx64-avx2.exe` a nasměrujte ho na vlastní výpis BIOS. Zip obsahuje prázdný `portable.txt` vedle exe, takže RIPPCSX2 drží všechna nastavení a soubory ve vlastní složce: již nainstalované PCSX2 si ponechá svá nastavení, nedotčená. Vydání vždy obsahuje nejnovější build ([jeho stránka](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); klipy níže jsou v [docs/videos](docs/videos)."
+    "t": "Windows 10 nebo 11, x64, procesor s AVX2. Rozbalte ho kamkoli, spusťte `pcsx2-qtx64-avx2.exe` a nasměrujte ho na vlastní výpis BIOS. Zip obsahuje prázdný `portable.txt` vedle exe, takže RIPPCSX2 drží všechna nastavení a soubory ve vlastní složce: již nainstalované PCSX2 si ponechá svá nastavení, nedotčená. Vydání vždy obsahuje nejnovější build ([jeho stránka](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); klipy níže jsou v [docs/videos](docs/videos)."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2 je PCSX2 v2.9.96 se změnami, které vývojář homebrew pro PS2 potřebuje, aby viděl skutečný výsledek: HD video režimy zobrazené, nahrávané a snímané tak, jak je ukazuje HD televize, a hardwarový datový breakpoint EE, aby menu ve hře a nástroje video režimů, které se napojují na registry GS (GSM z Open PS2 Loader, menu ve hře RIPPS2), fungovaly jako na konzoli. Všechno ostatní je čisté PCSX2. Vznikl jako testovací laboratoř front endu [RIPPS2](https://github.com/akilluminati47/RIPPS2) a je určen každému, kdo tvoří homebrew, motivy nebo nástroje pro PS2."
+    "t": "RIPPCSX2 je PCSX2 v2.9.96 se změnami, které vývojář homebrew pro PS2 potřebuje, aby viděl skutečný výsledek: HD video režimy zobrazené, nahrávané a snímané tak, jak je ukazuje HD televize, a hardwarový datový breakpoint EE, aby menu ve hře a nástroje video režimů, které se napojují na registry GS (GSM z Open PS2 Loader, menu ve hře RIPPS2), fungovaly jako na konzoli. Všechno ostatní je čisté PCSX2. Vznikl jako testovací laboratoř front endu [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) a je určen každému, kdo tvoří homebrew, motivy nebo nástroje pro PS2."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Tento repozitář je napsaný tak, aby agent mohl uživatele nastavit jen z odkazu. Dejte svému asistentovi `https://github.com/akilluminati47/RIPPCSX2` a požádejte ho o instalaci RIPPCSX2; vše, co potřebuje, je tady:"
+    "t": "Tento repozitář je napsaný tak, aby agent mohl uživatele nastavit jen z odkazu. Dejte svému asistentovi `https://gitlab.com/akilluminati247/RIPPCSX2` a požádejte ho o instalaci RIPPCSX2; vše, co potřebuje, je tady:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Stáhněte build:** `RIPPCSX2-windows-x64-avx2.zip` z průběžného vydání ([přímý odkaz](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip), nebo `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Rozbalte ho do vlastní složky; jeho `portable.txt` už leží vedle exe, takže nikdy nesáhne na nastavení nainstalovaného PCSX2."
+    "t": "1. **Stáhněte build:** `RIPPCSX2-windows-x64-avx2.zip` z průběžného vydání ([přímý odkaz](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip), nebo `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Rozbalte ho do vlastní složky; jeho `portable.txt` už leží vedle exe, takže nikdy nesáhne na nastavení nainstalovaného PCSX2."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**Nesouvisí s týmem PCSX2.** GPL-3.0 jako PCSX2. Problémy s RIPPCSX2 hlaste u RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), nikdy u PCSX2. Následuje vlastní README PCSX2."
+    "t": "**Nesouvisí s týmem PCSX2.** GPL-3.0 jako PCSX2. Problémy s RIPPCSX2 hlaste u RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), nikdy u PCSX2. Následuje vlastní README PCSX2."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [Stáhnout RIPPCSX2 (zip pro Windows)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [Stáhnout RIPPCSX2 (zip pro Windows)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Podívejte se na web](https://akilluminati47.github.io/RIPPCSX2/)**: rozeberte PS2 nebo ji vyhoďte do povětří, a vše o RIPPCSX2 najdete v panelu Info."
+    "t": "**[Podívejte se na web](https://rippcsx2.pages.dev/)**: rozeberte PS2 nebo ji vyhoďte do povětří, a vše o RIPPCSX2 najdete v panelu Info."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [Stáhnout RIPPCSX2 (Linux AppImage)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [Stáhnout RIPPCSX2 (Linux AppImage)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

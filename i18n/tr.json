@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 veya 11, x64, AVX2 destekli bir işlemci. İstediğiniz yere açın, `pcsx2-qtx64-avx2.exe` dosyasını başlatın ve kendi BIOS dökümünüzü gösterin. Zip, exe’nin yanında boş bir `portable.txt` taşır, bu yüzden RIPPCSX2 tüm ayarlarını ve dosyalarını kendi klasöründe tutar: zaten kurulu bir PCSX2 kendi ayarlarını korur, el değmeden. Sürüm her zaman en yeni derlemeyi içerir ([sayfası](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); aşağıdaki klipler [docs/videos](docs/videos) içinde."
+    "t": "Windows 10 veya 11, x64, AVX2 destekli bir işlemci. İstediğiniz yere açın, `pcsx2-qtx64-avx2.exe` dosyasını başlatın ve kendi BIOS dökümünüzü gösterin. Zip, exe’nin yanında boş bir `portable.txt` taşır, bu yüzden RIPPCSX2 tüm ayarlarını ve dosyalarını kendi klasöründe tutar: zaten kurulu bir PCSX2 kendi ayarlarını korur, el değmeden. Sürüm her zaman en yeni derlemeyi içerir ([sayfası](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); aşağıdaki klipler [docs/videos](docs/videos) içinde."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2, bir PS2 homebrew geliştiricisinin gerçeği görmek için ihtiyaç duyduğu değişikliklerle PCSX2 v2.9.96’dır: HD video modları bir HD televizyonun gösterdiği gibi gösterilir, kaydedilir ve ekran görüntüsü alınır, ayrıca EE’nin donanımsal veri kesme noktası vardır; böylece oyun içi menüler ve GS yazmaçlarına kanca atan video modu araçları (Open PS2 Loader’ın GSM’i, RIPPS2’nin oyun içi menüsü) bir konsoldaki gibi çalışır. Geri kalan her şey düz PCSX2’dir. [RIPPS2](https://github.com/akilluminati47/RIPPS2) ön ucunun test laboratuvarı olarak başladı ve PS2 için homebrew, tema ya da araç yapan herkes içindir."
+    "t": "RIPPCSX2, bir PS2 homebrew geliştiricisinin gerçeği görmek için ihtiyaç duyduğu değişikliklerle PCSX2 v2.9.96’dır: HD video modları bir HD televizyonun gösterdiği gibi gösterilir, kaydedilir ve ekran görüntüsü alınır, ayrıca EE’nin donanımsal veri kesme noktası vardır; böylece oyun içi menüler ve GS yazmaçlarına kanca atan video modu araçları (Open PS2 Loader’ın GSM’i, RIPPS2’nin oyun içi menüsü) bir konsoldaki gibi çalışır. Geri kalan her şey düz PCSX2’dir. [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) ön ucunun test laboratuvarı olarak başladı ve PS2 için homebrew, tema ya da araç yapan herkes içindir."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Bu depo, bir ajanın yalnızca bağlantıdan yola çıkarak bir kullanıcının kurulumunu yapabileceği şekilde yazıldı. Asistanınıza `https://github.com/akilluminati47/RIPPCSX2` adresini verin ve RIPPCSX2’yi kurmasını isteyin; ihtiyaç duyduğu her şey burada:"
+    "t": "Bu depo, bir ajanın yalnızca bağlantıdan yola çıkarak bir kullanıcının kurulumunu yapabileceği şekilde yazıldı. Asistanınıza `https://gitlab.com/akilluminati247/RIPPCSX2` adresini verin ve RIPPCSX2’yi kurmasını isteyin; ihtiyaç duyduğu her şey burada:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Derlemeyi alın:** sürekli sürümden `RIPPCSX2-windows-x64-avx2.zip` ([doğrudan bağlantı](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip) ya da `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Kendine ait bir klasöre açın; `portable.txt` zaten exe’nin yanında, böylece kurulu bir PCSX2’nin ayarlarına asla dokunmaz."
+    "t": "1. **Derlemeyi alın:** sürekli sürümden `RIPPCSX2-windows-x64-avx2.zip` ([doğrudan bağlantı](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip) ya da `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Kendine ait bir klasöre açın; `portable.txt` zaten exe’nin yanında, böylece kurulu bir PCSX2’nin ayarlarına asla dokunmaz."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**PCSX2 ekibiyle bağlantısı yoktur.** PCSX2 gibi GPL-3.0. RIPPCSX2 sorunlarını PCSX2’ye değil, RIPPS2’ye bildirin ([issues](https://github.com/akilluminati47/RIPPS2/issues)). Ardından PCSX2’nin kendi README’si gelir."
+    "t": "**PCSX2 ekibiyle bağlantısı yoktur.** PCSX2 gibi GPL-3.0. RIPPCSX2 sorunlarını PCSX2’ye değil, RIPPS2’ye bildirin ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)). Ardından PCSX2’nin kendi README’si gelir."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [RIPPCSX2’yi indir (Windows zip)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [RIPPCSX2’yi indir (Windows zip)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Web sitesine bak](https://akilluminati47.github.io/RIPPCSX2/)**: bir PS2'yi sök ya da havaya uçur, RIPPCSX2 hakkındaki her şey Info panelinde."
+    "t": "**[Web sitesine bak](https://rippcsx2.pages.dev/)**: bir PS2'yi sök ya da havaya uçur, RIPPCSX2 hakkındaki her şey Info panelinde."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [RIPPCSX2 indir (Linux AppImage)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [RIPPCSX2 indir (Linux AppImage)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

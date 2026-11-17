@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 或 11，x64，支持 AVX2 的 CPU。解压到任意位置，运行 `pcsx2-qtx64-avx2.exe`，并指向你自己转储的 BIOS。zip 在 exe 旁带有一个空的 `portable.txt`，因此 RIPPCSX2 把所有设置和文件都放在自己的文件夹里：你已安装的 PCSX2 会保留自己的设置，不受影响。发布页总是最新构建（[页面](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)）；下面的片段在 [docs/videos](docs/videos)。"
+    "t": "Windows 10 或 11，x64，支持 AVX2 的 CPU。解压到任意位置，运行 `pcsx2-qtx64-avx2.exe`，并指向你自己转储的 BIOS。zip 在 exe 旁带有一个空的 `portable.txt`，因此 RIPPCSX2 把所有设置和文件都放在自己的文件夹里：你已安装的 PCSX2 会保留自己的设置，不受影响。发布页总是最新构建（[页面](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)）；下面的片段在 [docs/videos](docs/videos)。"
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2 就是 PCSX2 v2.9.96，加上 PS2 homebrew 开发者看到真实效果所需的改动：HD 视频模式按 HD 电视的显示方式显示、录制和截图，并提供 EE 的硬件数据断点，让挂钩 GS 寄存器的游戏内菜单和视频模式工具（Open PS2 Loader 的 GSM、RIPPS2 的游戏内菜单）像在主机上一样工作。其余一切都是原版 PCSX2。它最初是前端 [RIPPS2](https://github.com/akilluminati47/RIPPS2) 的测试实验室，面向所有为 PS2 制作 homebrew、主题或工具的人。"
+    "t": "RIPPCSX2 就是 PCSX2 v2.9.96，加上 PS2 homebrew 开发者看到真实效果所需的改动：HD 视频模式按 HD 电视的显示方式显示、录制和截图，并提供 EE 的硬件数据断点，让挂钩 GS 寄存器的游戏内菜单和视频模式工具（Open PS2 Loader 的 GSM、RIPPS2 的游戏内菜单）像在主机上一样工作。其余一切都是原版 PCSX2。它最初是前端 [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) 的测试实验室，面向所有为 PS2 制作 homebrew、主题或工具的人。"
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "本仓库的写法让智能体只凭链接就能为用户完成配置。把 `https://github.com/akilluminati47/RIPPCSX2` 交给你的助手并让它安装 RIPPCSX2；它需要的一切都在这里："
+    "t": "本仓库的写法让智能体只凭链接就能为用户完成配置。把 `https://gitlab.com/akilluminati247/RIPPCSX2` 交给你的助手并让它安装 RIPPCSX2；它需要的一切都在这里："
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **获取构建：** 滚动发布中的 `RIPPCSX2-windows-x64-avx2.zip`（[直接链接](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)，或 `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`）。解压到它专用的文件夹；`portable.txt` 已在 exe 旁边，因此绝不会触碰已安装的 PCSX2 的设置。"
+    "t": "1. **获取构建：** 滚动发布中的 `RIPPCSX2-windows-x64-avx2.zip`（[直接链接](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)，或 `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`）。解压到它专用的文件夹；`portable.txt` 已在 exe 旁边，因此绝不会触碰已安装的 PCSX2 的设置。"
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**与 PCSX2 团队无关。** 与 PCSX2 一样采用 GPL-3.0。RIPPCSX2 的问题请报告给 RIPPS2（[issues](https://github.com/akilluminati47/RIPPS2/issues)），切勿报告给 PCSX2。以下是 PCSX2 自己的 README。"
+    "t": "**与 PCSX2 团队无关。** 与 PCSX2 一样采用 GPL-3.0。RIPPCSX2 的问题请报告给 RIPPS2（[issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)），切勿报告给 PCSX2。以下是 PCSX2 自己的 README。"
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [下载 RIPPCSX2（Windows zip）](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [下载 RIPPCSX2（Windows zip）](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[查看网站](https://akilluminati47.github.io/RIPPCSX2/)**:拆开一台 PS2,或者把它炸掉,关于 RIPPCSX2 的一切都在 Info 面板里。"
+    "t": "**[查看网站](https://rippcsx2.pages.dev/)**:拆开一台 PS2,或者把它炸掉,关于 RIPPCSX2 的一切都在 Info 面板里。"
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [下载 RIPPCSX2（Linux AppImage）](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [下载 RIPPCSX2（Linux AppImage）](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

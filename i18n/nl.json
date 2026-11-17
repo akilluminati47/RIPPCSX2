@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 of 11, x64, een CPU met AVX2. Pak het ergens uit, start `pcsx2-qtx64-avx2.exe` en wijs het je eigen BIOS-dump aan. De zip bevat een lege `portable.txt` naast de exe, dus RIPPCSX2 bewaart al zijn instellingen en bestanden in zijn eigen map: een PCSX2 dat je al hebt geïnstalleerd houdt zijn eigen instellingen, onaangeroerd. De release bevat altijd de nieuwste build ([de pagina ervan](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); de clips hieronder staan in [docs/videos](docs/videos)."
+    "t": "Windows 10 of 11, x64, een CPU met AVX2. Pak het ergens uit, start `pcsx2-qtx64-avx2.exe` en wijs het je eigen BIOS-dump aan. De zip bevat een lege `portable.txt` naast de exe, dus RIPPCSX2 bewaart al zijn instellingen en bestanden in zijn eigen map: een PCSX2 dat je al hebt geïnstalleerd houdt zijn eigen instellingen, onaangeroerd. De release bevat altijd de nieuwste build ([de pagina ervan](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); de clips hieronder staan in [docs/videos](docs/videos)."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2 is PCSX2 v2.9.96 met de wijzigingen die een PS2-homebrewontwikkelaar nodig heeft om het echte beeld te zien: HD-videomodi getoond, opgenomen en vastgelegd zoals een HD-tv ze toont, en het hardware-databreekpunt van de EE, zodat in-game menu’s en videomodushulpmiddelen die op de GS-registers inhaken (het GSM van Open PS2 Loader, het in-game menu van RIPPS2) werken zoals op een console. Al het andere is gewoon PCSX2. Het begon als testlab van de front end [RIPPS2](https://github.com/akilluminati47/RIPPS2) en is bedoeld voor iedereen die PS2-homebrew, thema’s of hulpmiddelen maakt."
+    "t": "RIPPCSX2 is PCSX2 v2.9.96 met de wijzigingen die een PS2-homebrewontwikkelaar nodig heeft om het echte beeld te zien: HD-videomodi getoond, opgenomen en vastgelegd zoals een HD-tv ze toont, en het hardware-databreekpunt van de EE, zodat in-game menu’s en videomodushulpmiddelen die op de GS-registers inhaken (het GSM van Open PS2 Loader, het in-game menu van RIPPS2) werken zoals op een console. Al het andere is gewoon PCSX2. Het begon als testlab van de front end [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) en is bedoeld voor iedereen die PS2-homebrew, thema’s of hulpmiddelen maakt."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Deze repo is zo geschreven dat een agent een gebruiker alleen met de link kan instellen. Geef je assistent `https://github.com/akilluminati47/RIPPCSX2` en vraag hem RIPPCSX2 te installeren; alles wat hij nodig heeft staat hier:"
+    "t": "Deze repo is zo geschreven dat een agent een gebruiker alleen met de link kan instellen. Geef je assistent `https://gitlab.com/akilluminati247/RIPPCSX2` en vraag hem RIPPCSX2 te installeren; alles wat hij nodig heeft staat hier:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Haal de build:** `RIPPCSX2-windows-x64-avx2.zip` uit de doorlopende release ([directe link](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip), of `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Pak hem uit in een eigen map; zijn `portable.txt` staat al naast de exe, dus hij raakt de instellingen van een geïnstalleerd PCSX2 nooit aan."
+    "t": "1. **Haal de build:** `RIPPCSX2-windows-x64-avx2.zip` uit de doorlopende release ([directe link](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip), of `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Pak hem uit in een eigen map; zijn `portable.txt` staat al naast de exe, dus hij raakt de instellingen van een geïnstalleerd PCSX2 nooit aan."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**Niet verbonden aan het PCSX2-team.** GPL-3.0 zoals PCSX2. Meld problemen met RIPPCSX2 bij RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), nooit bij PCSX2. Hierna volgt de eigen README van PCSX2."
+    "t": "**Niet verbonden aan het PCSX2-team.** GPL-3.0 zoals PCSX2. Meld problemen met RIPPCSX2 bij RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), nooit bij PCSX2. Hierna volgt de eigen README van PCSX2."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [RIPPCSX2 downloaden (Windows-zip)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [RIPPCSX2 downloaden (Windows-zip)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Bekijk de website](https://akilluminati47.github.io/RIPPCSX2/)**: haal een PS2 uit elkaar of blaas er een op, met alles over RIPPCSX2 in het Info-paneel."
+    "t": "**[Bekijk de website](https://rippcsx2.pages.dev/)**: haal een PS2 uit elkaar of blaas er een op, met alles over RIPPCSX2 in het Info-paneel."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [RIPPCSX2 downloaden (Linux-AppImage)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [RIPPCSX2 downloaden (Linux-AppImage)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

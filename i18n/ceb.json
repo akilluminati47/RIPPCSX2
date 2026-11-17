@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 o 11, x64, CPU nga adunay AVX2. I-unzip bisan asa, padagana ang `pcsx2-qtx64-avx2.exe`, ug itudlo kini sa imong kaugalingong BIOS dump. Ang zip adunay walay sulod nga `portable.txt` tupad sa exe, mao nga gitipigan sa RIPPCSX2 ang tanan niyang setting ug file sa kaugalingon niyang folder: ang PCSX2 nga na-install na nimo magpabilin sa kaugalingon niyang mga setting, wala matandog. Ang release kanunay ang pinakabag-o nga build ([ang page niini](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); ang mga clip sa ubos naa sa [docs/videos](docs/videos)."
+    "t": "Windows 10 o 11, x64, CPU nga adunay AVX2. I-unzip bisan asa, padagana ang `pcsx2-qtx64-avx2.exe`, ug itudlo kini sa imong kaugalingong BIOS dump. Ang zip adunay walay sulod nga `portable.txt` tupad sa exe, mao nga gitipigan sa RIPPCSX2 ang tanan niyang setting ug file sa kaugalingon niyang folder: ang PCSX2 nga na-install na nimo magpabilin sa kaugalingon niyang mga setting, wala matandog. Ang release kanunay ang pinakabag-o nga build ([ang page niini](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); ang mga clip sa ubos naa sa [docs/videos](docs/videos)."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "Ang RIPPCSX2 mao ang PCSX2 v2.9.96 nga adunay mga kausaban nga kinahanglan sa usa ka PS2 homebrew developer aron makita ang tinuod: ang mga HD video mode gipakita, gi-record ug gikuhaan og screenshot sama sa pagpakita sa HD TV, uban ang hardware data breakpoint sa EE, aron ang mga in-game menu ug video mode tool nga mokabit sa mga GS register (ang GSM sa Open PS2 Loader, ang in-game menu sa RIPPS2) molihok sama sa console. Ang tanan nga uban kay yanong PCSX2. Nagsugod kini isip test lab sa front end nga [RIPPS2](https://github.com/akilluminati47/RIPPS2) ug para kini sa bisan kinsa nga naghimo og homebrew, theme o tool para sa PS2."
+    "t": "Ang RIPPCSX2 mao ang PCSX2 v2.9.96 nga adunay mga kausaban nga kinahanglan sa usa ka PS2 homebrew developer aron makita ang tinuod: ang mga HD video mode gipakita, gi-record ug gikuhaan og screenshot sama sa pagpakita sa HD TV, uban ang hardware data breakpoint sa EE, aron ang mga in-game menu ug video mode tool nga mokabit sa mga GS register (ang GSM sa Open PS2 Loader, ang in-game menu sa RIPPS2) molihok sama sa console. Ang tanan nga uban kay yanong PCSX2. Nagsugod kini isip test lab sa front end nga [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) ug para kini sa bisan kinsa nga naghimo og homebrew, theme o tool para sa PS2."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Gisulat kini nga repo aron ang usa ka agent makapahimutang sa tanan para sa user gikan sa link ra. Ihatag sa imong assistant ang `https://github.com/akilluminati47/RIPPCSX2` ug hangyoa nga i-install ang RIPPCSX2; ania ang tanan nga kinahanglan niini:"
+    "t": "Gisulat kini nga repo aron ang usa ka agent makapahimutang sa tanan para sa user gikan sa link ra. Ihatag sa imong assistant ang `https://gitlab.com/akilluminati247/RIPPCSX2` ug hangyoa nga i-install ang RIPPCSX2; ania ang tanan nga kinahanglan niini:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Kuhaa ang build:** `RIPPCSX2-windows-x64-avx2.zip` gikan sa rolling release ([direktang link](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip), o `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). I-unzip kini sa kaugalingon niyang folder; ang `portable.txt` niini naa na tupad sa exe, mao nga dili gyud niini tandugon ang mga setting sa na-install nga PCSX2."
+    "t": "1. **Kuhaa ang build:** `RIPPCSX2-windows-x64-avx2.zip` gikan sa rolling release ([direktang link](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip), o `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). I-unzip kini sa kaugalingon niyang folder; ang `portable.txt` niini naa na tupad sa exe, mao nga dili gyud niini tandugon ang mga setting sa na-install nga PCSX2."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**Walay kalabotan sa PCSX2 team.** GPL-3.0 sama sa PCSX2. I-report ang mga isyu sa RIPPCSX2 ngadto sa RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), ayaw gyud ngadto sa PCSX2. Sunod ang kaugalingong README sa PCSX2."
+    "t": "**Walay kalabotan sa PCSX2 team.** GPL-3.0 sama sa PCSX2. I-report ang mga isyu sa RIPPCSX2 ngadto sa RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), ayaw gyud ngadto sa PCSX2. Sunod ang kaugalingong README sa PCSX2."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [I-download ang RIPPCSX2 (Windows zip)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [I-download ang RIPPCSX2 (Windows zip)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Tan-awa ang website](https://akilluminati47.github.io/RIPPCSX2/)**: buaga ang usa ka PS2 o pabuthon kini, ug naa sa Info panel ang tanan bahin sa RIPPCSX2."
+    "t": "**[Tan-awa ang website](https://rippcsx2.pages.dev/)**: buaga ang usa ka PS2 o pabuthon kini, ug naa sa Info panel ang tanan bahin sa RIPPCSX2."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [I-download ang RIPPCSX2 (Linux AppImage)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [I-download ang RIPPCSX2 (Linux AppImage)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

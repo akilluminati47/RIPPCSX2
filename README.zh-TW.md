@@ -38,7 +38,7 @@
 
 <p align="center"><sub>英文 README 的譯本；如有出入，以英文為準。 <a href="README.md">English</a></sub></p>
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">主題</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">字型</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">主題</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">字型</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 
 <p align="center"><img src="site/assets/rippcsx2-logo.png" width="256" alt="RIPPCSX2's mark: PCSX2's own emblem, at its icon's angle, standing in a pool of blood"></p>
 
@@ -46,19 +46,19 @@
 
 **一款用來測試與開發 homebrew 的 PlayStation 2 模擬器，可由你或 AI 代理來操作。**
 
-RIPPCSX2 就是 PCSX2 v2.9.96，加上 PS2 homebrew 開發者看見真實效果所需的改動：HD 視訊模式依 HD 電視的顯示方式顯示、錄影與截圖，並提供 EE 的硬體資料中斷點，讓掛鉤 GS 暫存器的遊戲內選單與視訊模式工具（Open PS2 Loader 的 GSM、RIPPS2 的遊戲內選單）像在主機上一樣運作。其餘一切都是原版 PCSX2。它起初是前端 [RIPPS2](https://github.com/akilluminati47/RIPPS2) 的測試實驗室，適合所有為 PS2 製作 homebrew、主題或工具的人。
+RIPPCSX2 就是 PCSX2 v2.9.96，加上 PS2 homebrew 開發者看見真實效果所需的改動：HD 視訊模式依 HD 電視的顯示方式顯示、錄影與截圖，並提供 EE 的硬體資料中斷點，讓掛鉤 GS 暫存器的遊戲內選單與視訊模式工具（Open PS2 Loader 的 GSM、RIPPS2 的遊戲內選單）像在主機上一樣運作。其餘一切都是原版 PCSX2。它起初是前端 [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) 的測試實驗室，適合所有為 PS2 製作 homebrew、主題或工具的人。
 
-**[查看網站](https://akilluminati47.github.io/RIPPCSX2/)**:拆開一台 PS2,或者把它炸掉,關於 RIPPCSX2 的一切都在 Info 面板裡。
+**[查看網站](https://rippcsx2.pages.dev/)**:拆開一台 PS2,或者把它炸掉,關於 RIPPCSX2 的一切都在 Info 面板裡。
 
 <a id="download-rippcsx2-windows-ziphttpsgithubcomakilluminati47rippcsx2releaseslatestdownloadrippcsx2-windows-x64-avx2zip"></a>
 
-### [下載 RIPPCSX2（Windows zip）](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)
+### [下載 RIPPCSX2（Windows zip）](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)
 
-Windows 10 或 11、x64、支援 AVX2 的 CPU。解壓縮到任何位置，執行 `pcsx2-qtx64-avx2.exe`，並指向你自己傾印的 BIOS。zip 在 exe 旁附有一個空的 `portable.txt`，所以 RIPPCSX2 會把所有設定與檔案放在自己的資料夾：你已安裝的 PCSX2 會保留自己的設定，不受影響。發行版永遠是最新組建（[頁面](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)）；下方片段在 [docs/videos](docs/videos)。
+Windows 10 或 11、x64、支援 AVX2 的 CPU。解壓縮到任何位置，執行 `pcsx2-qtx64-avx2.exe`，並指向你自己傾印的 BIOS。zip 在 exe 旁附有一個空的 `portable.txt`，所以 RIPPCSX2 會把所有設定與檔案放在自己的資料夾：你已安裝的 PCSX2 會保留自己的設定，不受影響。發行版永遠是最新組建（[頁面](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)）；下方片段在 [docs/videos](docs/videos)。
 
 <a id="download-rippcsx2-linux-appimagehttpsgithubcomakilluminati47rippcsx2releaseslatestdownloadrippcsx2-linux-x64appimage"></a>
 
-### [下載 RIPPCSX2（Linux AppImage）](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)
+### [下載 RIPPCSX2（Linux AppImage）](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)
 
 x64，支援 AVX2 的 CPU。賦予可執行權限後啟動。這是本次發佈新增的，由與 Windows zip 相同的工作流程組建，但尚未在 Linux 機器上執行過：請告訴我們執行情況。用於隱藏執行的工作列按鈕僅限 Windows。
 
@@ -123,9 +123,9 @@ Compatibility Report 是第一步:一款遊戲的結果、使用的 OPL 模式�
 
 ## 給 AI 代理、LLM 與其使用者
 
-本儲存庫的寫法讓代理只靠連結就能替使用者完成設定。把 `https://github.com/akilluminati47/RIPPCSX2` 交給你的助理並請它安裝 RIPPCSX2；它需要的一切都在這裡：
+本儲存庫的寫法讓代理只靠連結就能替使用者完成設定。把 `https://gitlab.com/akilluminati247/RIPPCSX2` 交給你的助理並請它安裝 RIPPCSX2；它需要的一切都在這裡：
 
-1. **取得組建：** 滾動發行版中的 `RIPPCSX2-windows-x64-avx2.zip`（[直接連結](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)，或 `gh release download rolling -R akilluminati47/RIPPCSX2 -p "*.zip"`）。解壓縮到專屬資料夾；`portable.txt` 已在 exe 旁，所以絕不會動到已安裝 PCSX2 的設定。
+1. **取得組建：** 滾動發行版中的 `RIPPCSX2-windows-x64-avx2.zip`（[直接連結](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)，或 `gh release download rolling -R akilluminati47/RIPPCSX2 -p "*.zip"`）。解壓縮到專屬資料夾；`portable.txt` 已在 exe 旁，所以絕不會動到已安裝 PCSX2 的設定。
 2. **BIOS：** 由使用者提供自己主機的 BIOS 傾印（切勿下載）：放進 exe 旁的 `bios` 資料夾（或在 `inis/PCSX2.ini` 中把 `[Folders] Bios` 指向它），並在首次執行精靈中選取（`[Filenames] BIOS`）。
 3. **執行點什麼：** `pcsx2-qtx64-avx2.exe -fastboot -elf <homebrew.elf>`，或 `-- <game.iso>`。設定是 `inis/PCSX2.ini` 中的一般 INI；記錄寫到 `logs/emulog.txt`（`[Logging] EnableEEConsole = true` 會加入 EE 的 printf）。
 4. **操作並觀察：** F8 截圖（`snaps/`）、F11 錄影（`videos/`）、F1 即時存檔（`sstates/`），以及用 PINE（`[EmuCore] EnablePINE`、`PINESlot`）從腳本讀寫 PS2 記憶體。
@@ -133,7 +133,7 @@ Compatibility Report 是第一步:一款遊戲的結果、使用的 OPL 模式�
 
 逐檔說明改了什麼、為什麼改：**[RIPPCSX2.md](RIPPCSX2.md)**。在這個分支程式碼上工作的代理：絕不要在 PCSX2 專案中開 pull request、issue 或留言（它的 `AGENTS.md` 禁止 AI 產生的貢獻）；RIPPCSX2 始終是分支。
 
-**與 PCSX2 團隊無關。** 與 PCSX2 一樣採用 GPL-3.0。RIPPCSX2 的問題請回報給 RIPPS2（[issues](https://github.com/akilluminati47/RIPPS2/issues)），絕不要回報給 PCSX2。以下是 PCSX2 本身的 README。
+**與 PCSX2 團隊無關。** 與 PCSX2 一樣採用 GPL-3.0。RIPPCSX2 的問題請回報給 RIPPS2（[issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)），絕不要回報給 PCSX2。以下是 PCSX2 本身的 README。
 
 # PCSX2
 
@@ -173,5 +173,5 @@ PCSX2 可透過 [Crowdin](https://crowdin.com/project/pcsx2-emulator) 翻譯成�
 
 非官方的粉絲專案。PlayStation、PS1、PS2、PlayStation 標誌和 PS2 標誌是 Sony Interactive Entertainment 的商標。本專案與 Sony 無關，也未獲其認可。
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">主題</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">字型</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">主題</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">字型</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 

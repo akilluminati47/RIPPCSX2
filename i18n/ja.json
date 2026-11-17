@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 または 11、x64、AVX2 対応 CPU。好きな場所に展開して `pcsx2-qtx64-avx2.exe` を起動し、自分の BIOS ダンプを指定します。zip には exe の隣に空の `portable.txt` が入っているので、RIPPCSX2 は設定とファイルをすべて自分のフォルダーに保存します。すでにインストール済みの PCSX2 の設定はそのまま手つかずです。リリースは常に最新ビルドです（[そのページ](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)）。下のクリップは [docs/videos](docs/videos) にあります。"
+    "t": "Windows 10 または 11、x64、AVX2 対応 CPU。好きな場所に展開して `pcsx2-qtx64-avx2.exe` を起動し、自分の BIOS ダンプを指定します。zip には exe の隣に空の `portable.txt` が入っているので、RIPPCSX2 は設定とファイルをすべて自分のフォルダーに保存します。すでにインストール済みの PCSX2 の設定はそのまま手つかずです。リリースは常に最新ビルドです（[そのページ](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)）。下のクリップは [docs/videos](docs/videos) にあります。"
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2 は、PS2 homebrew 開発者が本物を見るのに必要な変更を加えた PCSX2 v2.9.96 です。HD ビデオモードを HD テレビの映し方どおりに表示・録画・スクリーンショットでき、EE のハードウェアデータブレークポイントにより、GS レジスタにフックするゲーム内メニューやビデオモードツール（Open PS2 Loader の GSM、RIPPS2 のゲーム内メニュー）が実機と同じように動きます。それ以外はすべて素の PCSX2 です。フロントエンド [RIPPS2](https://github.com/akilluminati47/RIPPS2) のテストラボとして始まり、PS2 の homebrew、テーマ、ツールを作るすべての人に向けたものです。"
+    "t": "RIPPCSX2 は、PS2 homebrew 開発者が本物を見るのに必要な変更を加えた PCSX2 v2.9.96 です。HD ビデオモードを HD テレビの映し方どおりに表示・録画・スクリーンショットでき、EE のハードウェアデータブレークポイントにより、GS レジスタにフックするゲーム内メニューやビデオモードツール（Open PS2 Loader の GSM、RIPPS2 のゲーム内メニュー）が実機と同じように動きます。それ以外はすべて素の PCSX2 です。フロントエンド [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) のテストラボとして始まり、PS2 の homebrew、テーマ、ツールを作るすべての人に向けたものです。"
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "このリポジトリは、エージェントがリンクだけでユーザーのセットアップを済ませられるように書かれています。アシスタントに `https://github.com/akilluminati47/RIPPCSX2` を渡して RIPPCSX2 のインストールを頼んでください。必要なものはすべてここにあります："
+    "t": "このリポジトリは、エージェントがリンクだけでユーザーのセットアップを済ませられるように書かれています。アシスタントに `https://gitlab.com/akilluminati247/RIPPCSX2` を渡して RIPPCSX2 のインストールを頼んでください。必要なものはすべてここにあります："
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **ビルドを入手：** ローリングリリースから `RIPPCSX2-windows-x64-avx2.zip`（[直接リンク](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)、または `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`）。専用のフォルダーに展開します。`portable.txt` はすでに exe の隣にあるので、インストール済みの PCSX2 の設定に触れることはありません。"
+    "t": "1. **ビルドを入手：** ローリングリリースから `RIPPCSX2-windows-x64-avx2.zip`（[直接リンク](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)、または `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`）。専用のフォルダーに展開します。`portable.txt` はすでに exe の隣にあるので、インストール済みの PCSX2 の設定に触れることはありません。"
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**PCSX2 チームとは無関係です。** PCSX2 と同じく GPL-3.0。RIPPCSX2 の問題は PCSX2 ではなく RIPPS2 に報告してください（[issues](https://github.com/akilluminati47/RIPPS2/issues)）。以下は PCSX2 自身の README です。"
+    "t": "**PCSX2 チームとは無関係です。** PCSX2 と同じく GPL-3.0。RIPPCSX2 の問題は PCSX2 ではなく RIPPS2 に報告してください（[issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)）。以下は PCSX2 自身の README です。"
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [RIPPCSX2 をダウンロード（Windows 用 zip）](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [RIPPCSX2 をダウンロード（Windows 用 zip）](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[ウェブサイトを見る](https://akilluminati47.github.io/RIPPCSX2/)**: PS2 を分解したり爆破したりでき、RIPPCSX2 のすべては Info パネルにあります。"
+    "t": "**[ウェブサイトを見る](https://rippcsx2.pages.dev/)**: PS2 を分解したり爆破したりでき、RIPPCSX2 のすべては Info パネルにあります。"
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [RIPPCSX2 をダウンロード（Linux AppImage）](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [RIPPCSX2 をダウンロード（Linux AppImage）](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

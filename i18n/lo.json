@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 ຫຼື 11, x64, CPU ທີ່ຮອງຮັບ AVX2. ແຕກໄຟລ໌ໄວ້ບ່ອນໃດກໍໄດ້, ເປີດ `pcsx2-qtx64-avx2.exe` ແລະ ຊີ້ໄປຫາ BIOS ທີ່ທ່ານ dump ເອງ. ໄຟລ໌ zip ມີ `portable.txt` ຫວ່າງຢູ່ຂ້າງ exe, ສະນັ້ນ RIPPCSX2 ຈຶ່ງເກັບການຕັ້ງຄ່າ ແລະ ໄຟລ໌ທັງໝົດໄວ້ໃນໂຟນເດີຂອງມັນເອງ: PCSX2 ທີ່ທ່ານຕິດຕັ້ງໄວ້ແລ້ວຍັງຄົງການຕັ້ງຄ່າຂອງມັນ, ບໍ່ຖືກແຕະຕ້ອງ. ລຸ້ນເຜີຍແຜ່ແມ່ນລຸ້ນໃໝ່ລ່າສຸດສະເໝີ ([ໜ້າຂອງມັນ](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); ຄລິບຂ້າງລຸ່ມຢູ່ໃນ [docs/videos](docs/videos)."
+    "t": "Windows 10 ຫຼື 11, x64, CPU ທີ່ຮອງຮັບ AVX2. ແຕກໄຟລ໌ໄວ້ບ່ອນໃດກໍໄດ້, ເປີດ `pcsx2-qtx64-avx2.exe` ແລະ ຊີ້ໄປຫາ BIOS ທີ່ທ່ານ dump ເອງ. ໄຟລ໌ zip ມີ `portable.txt` ຫວ່າງຢູ່ຂ້າງ exe, ສະນັ້ນ RIPPCSX2 ຈຶ່ງເກັບການຕັ້ງຄ່າ ແລະ ໄຟລ໌ທັງໝົດໄວ້ໃນໂຟນເດີຂອງມັນເອງ: PCSX2 ທີ່ທ່ານຕິດຕັ້ງໄວ້ແລ້ວຍັງຄົງການຕັ້ງຄ່າຂອງມັນ, ບໍ່ຖືກແຕະຕ້ອງ. ລຸ້ນເຜີຍແຜ່ແມ່ນລຸ້ນໃໝ່ລ່າສຸດສະເໝີ ([ໜ້າຂອງມັນ](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); ຄລິບຂ້າງລຸ່ມຢູ່ໃນ [docs/videos](docs/videos)."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2 ແມ່ນ PCSX2 v2.9.96 ພ້ອມການປ່ຽນແປງທີ່ນັກພັດທະນາ homebrew ຂອງ PS2 ຕ້ອງການເພື່ອເຫັນຂອງແທ້: ໂໝດວິດີໂອ HD ຖືກສະແດງ, ບັນທຶກ ແລະ ຖ່າຍພາບໜ້າຈໍຄືກັບທີ່ໂທລະທັດ HD ສະແດງ, ແລະ ຈຸດຢຸດຂໍ້ມູນຮາດແວຂອງ EE, ເພື່ອໃຫ້ເມນູໃນເກມ ແລະ ເຄື່ອງມືໂໝດວິດີໂອທີ່ເກາະໃສ່ຣີຈິດສະເຕີ GS (GSM ຂອງ Open PS2 Loader, ເມນູໃນເກມຂອງ RIPPS2) ເຮັດວຽກຄືເທິງເຄື່ອງແທ້. ສ່ວນອື່ນທັງໝົດແມ່ນ PCSX2 ທຳມະດາ. ມັນເລີ່ມຕົ້ນເປັນຫ້ອງທົດລອງຂອງ front end [RIPPS2](https://github.com/akilluminati47/RIPPS2) ແລະ ແມ່ນສຳລັບທຸກຄົນທີ່ສ້າງ homebrew, ທີມ ຫຼື ເຄື່ອງມືສຳລັບ PS2."
+    "t": "RIPPCSX2 ແມ່ນ PCSX2 v2.9.96 ພ້ອມການປ່ຽນແປງທີ່ນັກພັດທະນາ homebrew ຂອງ PS2 ຕ້ອງການເພື່ອເຫັນຂອງແທ້: ໂໝດວິດີໂອ HD ຖືກສະແດງ, ບັນທຶກ ແລະ ຖ່າຍພາບໜ້າຈໍຄືກັບທີ່ໂທລະທັດ HD ສະແດງ, ແລະ ຈຸດຢຸດຂໍ້ມູນຮາດແວຂອງ EE, ເພື່ອໃຫ້ເມນູໃນເກມ ແລະ ເຄື່ອງມືໂໝດວິດີໂອທີ່ເກາະໃສ່ຣີຈິດສະເຕີ GS (GSM ຂອງ Open PS2 Loader, ເມນູໃນເກມຂອງ RIPPS2) ເຮັດວຽກຄືເທິງເຄື່ອງແທ້. ສ່ວນອື່ນທັງໝົດແມ່ນ PCSX2 ທຳມະດາ. ມັນເລີ່ມຕົ້ນເປັນຫ້ອງທົດລອງຂອງ front end [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) ແລະ ແມ່ນສຳລັບທຸກຄົນທີ່ສ້າງ homebrew, ທີມ ຫຼື ເຄື່ອງມືສຳລັບ PS2."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "ຄັງນີ້ຂຽນໄວ້ເພື່ອໃຫ້ຕົວແທນສາມາດຕັ້ງຄ່າໃຫ້ຜູ້ໃຊ້ໄດ້ຈາກລິ້ງຢ່າງດຽວ. ໃຫ້ `https://github.com/akilluminati47/RIPPCSX2` ແກ່ຜູ້ຊ່ວຍຂອງທ່ານ ແລະ ຂໍໃຫ້ມັນຕິດຕັ້ງ RIPPCSX2; ທຸກສິ່ງທີ່ມັນຕ້ອງການຢູ່ທີ່ນີ້:"
+    "t": "ຄັງນີ້ຂຽນໄວ້ເພື່ອໃຫ້ຕົວແທນສາມາດຕັ້ງຄ່າໃຫ້ຜູ້ໃຊ້ໄດ້ຈາກລິ້ງຢ່າງດຽວ. ໃຫ້ `https://gitlab.com/akilluminati247/RIPPCSX2` ແກ່ຜູ້ຊ່ວຍຂອງທ່ານ ແລະ ຂໍໃຫ້ມັນຕິດຕັ້ງ RIPPCSX2; ທຸກສິ່ງທີ່ມັນຕ້ອງການຢູ່ທີ່ນີ້:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **ເອົາລຸ້ນມາ:** `RIPPCSX2-windows-x64-avx2.zip` ຈາກລຸ້ນເຜີຍແຜ່ຕໍ່ເນື່ອງ ([ລິ້ງໂດຍກົງ](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip), ຫຼື `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). ແຕກໄຟລ໌ໃສ່ໂຟນເດີຂອງມັນເອງ; `portable.txt` ຢູ່ຂ້າງ exe ແລ້ວ, ສະນັ້ນມັນຈະບໍ່ແຕະການຕັ້ງຄ່າຂອງ PCSX2 ທີ່ຕິດຕັ້ງໄວ້ເລີຍ."
+    "t": "1. **ເອົາລຸ້ນມາ:** `RIPPCSX2-windows-x64-avx2.zip` ຈາກລຸ້ນເຜີຍແຜ່ຕໍ່ເນື່ອງ ([ລິ້ງໂດຍກົງ](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip), ຫຼື `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). ແຕກໄຟລ໌ໃສ່ໂຟນເດີຂອງມັນເອງ; `portable.txt` ຢູ່ຂ້າງ exe ແລ້ວ, ສະນັ້ນມັນຈະບໍ່ແຕະການຕັ້ງຄ່າຂອງ PCSX2 ທີ່ຕິດຕັ້ງໄວ້ເລີຍ."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**ບໍ່ກ່ຽວຂ້ອງກັບທີມ PCSX2.** GPL-3.0 ຄື PCSX2. ລາຍງານບັນຫາ RIPPCSX2 ໄປທີ່ RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), ຢ່າລາຍງານໄປທີ່ PCSX2. ຕໍ່ໄປນີ້ແມ່ນ README ຂອງ PCSX2 ເອງ."
+    "t": "**ບໍ່ກ່ຽວຂ້ອງກັບທີມ PCSX2.** GPL-3.0 ຄື PCSX2. ລາຍງານບັນຫາ RIPPCSX2 ໄປທີ່ RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), ຢ່າລາຍງານໄປທີ່ PCSX2. ຕໍ່ໄປນີ້ແມ່ນ README ຂອງ PCSX2 ເອງ."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [ດາວໂຫຼດ RIPPCSX2 (ໄຟລ໌ zip ສຳລັບ Windows)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [ດາວໂຫຼດ RIPPCSX2 (ໄຟລ໌ zip ສຳລັບ Windows)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[ເບິ່ງເວັບໄຊ](https://akilluminati47.github.io/RIPPCSX2/)**: ແກະ PS2 ອອກ ຫຼື ລະເບີດມັນ, ທຸກຢ່າງກ່ຽວກັບ RIPPCSX2 ຢູ່ໃນແຜງ Info."
+    "t": "**[ເບິ່ງເວັບໄຊ](https://rippcsx2.pages.dev/)**: ແກະ PS2 ອອກ ຫຼື ລະເບີດມັນ, ທຸກຢ່າງກ່ຽວກັບ RIPPCSX2 ຢູ່ໃນແຜງ Info."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [ດາວໂຫຼດ RIPPCSX2 (Linux AppImage)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [ດາວໂຫຼດ RIPPCSX2 (Linux AppImage)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

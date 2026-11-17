@@ -38,7 +38,7 @@
 
 <p align="center"><sub>ການແປ README ພາສາອັງກິດ; ຖ້າແຕກຕ່າງກັນ ໃຫ້ຖືພາສາອັງກິດ. <a href="README.md">English</a></sub></p>
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">ທີມ</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">ຟອນ</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">ທີມ</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">ຟອນ</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 
 <p align="center"><img src="site/assets/rippcsx2-logo.png" width="256" alt="RIPPCSX2's mark: PCSX2's own emblem, at its icon's angle, standing in a pool of blood"></p>
 
@@ -46,19 +46,19 @@
 
 **ໂປຣແກຣມຈຳລອງ PlayStation 2 ສຳລັບທົດສອບ ແລະ ພັດທະນາ homebrew, ສ້າງມາໃຫ້ທ່ານ ຫຼື ຕົວແທນ AI ເປັນຜູ້ຄວບຄຸມ.**
 
-RIPPCSX2 ແມ່ນ PCSX2 v2.9.96 ພ້ອມການປ່ຽນແປງທີ່ນັກພັດທະນາ homebrew ຂອງ PS2 ຕ້ອງການເພື່ອເຫັນຂອງແທ້: ໂໝດວິດີໂອ HD ຖືກສະແດງ, ບັນທຶກ ແລະ ຖ່າຍພາບໜ້າຈໍຄືກັບທີ່ໂທລະທັດ HD ສະແດງ, ແລະ ຈຸດຢຸດຂໍ້ມູນຮາດແວຂອງ EE, ເພື່ອໃຫ້ເມນູໃນເກມ ແລະ ເຄື່ອງມືໂໝດວິດີໂອທີ່ເກາະໃສ່ຣີຈິດສະເຕີ GS (GSM ຂອງ Open PS2 Loader, ເມນູໃນເກມຂອງ RIPPS2) ເຮັດວຽກຄືເທິງເຄື່ອງແທ້. ສ່ວນອື່ນທັງໝົດແມ່ນ PCSX2 ທຳມະດາ. ມັນເລີ່ມຕົ້ນເປັນຫ້ອງທົດລອງຂອງ front end [RIPPS2](https://github.com/akilluminati47/RIPPS2) ແລະ ແມ່ນສຳລັບທຸກຄົນທີ່ສ້າງ homebrew, ທີມ ຫຼື ເຄື່ອງມືສຳລັບ PS2.
+RIPPCSX2 ແມ່ນ PCSX2 v2.9.96 ພ້ອມການປ່ຽນແປງທີ່ນັກພັດທະນາ homebrew ຂອງ PS2 ຕ້ອງການເພື່ອເຫັນຂອງແທ້: ໂໝດວິດີໂອ HD ຖືກສະແດງ, ບັນທຶກ ແລະ ຖ່າຍພາບໜ້າຈໍຄືກັບທີ່ໂທລະທັດ HD ສະແດງ, ແລະ ຈຸດຢຸດຂໍ້ມູນຮາດແວຂອງ EE, ເພື່ອໃຫ້ເມນູໃນເກມ ແລະ ເຄື່ອງມືໂໝດວິດີໂອທີ່ເກາະໃສ່ຣີຈິດສະເຕີ GS (GSM ຂອງ Open PS2 Loader, ເມນູໃນເກມຂອງ RIPPS2) ເຮັດວຽກຄືເທິງເຄື່ອງແທ້. ສ່ວນອື່ນທັງໝົດແມ່ນ PCSX2 ທຳມະດາ. ມັນເລີ່ມຕົ້ນເປັນຫ້ອງທົດລອງຂອງ front end [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) ແລະ ແມ່ນສຳລັບທຸກຄົນທີ່ສ້າງ homebrew, ທີມ ຫຼື ເຄື່ອງມືສຳລັບ PS2.
 
-**[ເບິ່ງເວັບໄຊ](https://akilluminati47.github.io/RIPPCSX2/)**: ແກະ PS2 ອອກ ຫຼື ລະເບີດມັນ, ທຸກຢ່າງກ່ຽວກັບ RIPPCSX2 ຢູ່ໃນແຜງ Info.
+**[ເບິ່ງເວັບໄຊ](https://rippcsx2.pages.dev/)**: ແກະ PS2 ອອກ ຫຼື ລະເບີດມັນ, ທຸກຢ່າງກ່ຽວກັບ RIPPCSX2 ຢູ່ໃນແຜງ Info.
 
 <a id="download-rippcsx2-windows-ziphttpsgithubcomakilluminati47rippcsx2releaseslatestdownloadrippcsx2-windows-x64-avx2zip"></a>
 
-### [ດາວໂຫຼດ RIPPCSX2 (ໄຟລ໌ zip ສຳລັບ Windows)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)
+### [ດາວໂຫຼດ RIPPCSX2 (ໄຟລ໌ zip ສຳລັບ Windows)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)
 
-Windows 10 ຫຼື 11, x64, CPU ທີ່ຮອງຮັບ AVX2. ແຕກໄຟລ໌ໄວ້ບ່ອນໃດກໍໄດ້, ເປີດ `pcsx2-qtx64-avx2.exe` ແລະ ຊີ້ໄປຫາ BIOS ທີ່ທ່ານ dump ເອງ. ໄຟລ໌ zip ມີ `portable.txt` ຫວ່າງຢູ່ຂ້າງ exe, ສະນັ້ນ RIPPCSX2 ຈຶ່ງເກັບການຕັ້ງຄ່າ ແລະ ໄຟລ໌ທັງໝົດໄວ້ໃນໂຟນເດີຂອງມັນເອງ: PCSX2 ທີ່ທ່ານຕິດຕັ້ງໄວ້ແລ້ວຍັງຄົງການຕັ້ງຄ່າຂອງມັນ, ບໍ່ຖືກແຕະຕ້ອງ. ລຸ້ນເຜີຍແຜ່ແມ່ນລຸ້ນໃໝ່ລ່າສຸດສະເໝີ ([ໜ້າຂອງມັນ](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); ຄລິບຂ້າງລຸ່ມຢູ່ໃນ [docs/videos](docs/videos).
+Windows 10 ຫຼື 11, x64, CPU ທີ່ຮອງຮັບ AVX2. ແຕກໄຟລ໌ໄວ້ບ່ອນໃດກໍໄດ້, ເປີດ `pcsx2-qtx64-avx2.exe` ແລະ ຊີ້ໄປຫາ BIOS ທີ່ທ່ານ dump ເອງ. ໄຟລ໌ zip ມີ `portable.txt` ຫວ່າງຢູ່ຂ້າງ exe, ສະນັ້ນ RIPPCSX2 ຈຶ່ງເກັບການຕັ້ງຄ່າ ແລະ ໄຟລ໌ທັງໝົດໄວ້ໃນໂຟນເດີຂອງມັນເອງ: PCSX2 ທີ່ທ່ານຕິດຕັ້ງໄວ້ແລ້ວຍັງຄົງການຕັ້ງຄ່າຂອງມັນ, ບໍ່ຖືກແຕະຕ້ອງ. ລຸ້ນເຜີຍແຜ່ແມ່ນລຸ້ນໃໝ່ລ່າສຸດສະເໝີ ([ໜ້າຂອງມັນ](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); ຄລິບຂ້າງລຸ່ມຢູ່ໃນ [docs/videos](docs/videos).
 
 <a id="download-rippcsx2-linux-appimagehttpsgithubcomakilluminati47rippcsx2releaseslatestdownloadrippcsx2-linux-x64appimage"></a>
 
-### [ດາວໂຫຼດ RIPPCSX2 (Linux AppImage)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)
+### [ດາວໂຫຼດ RIPPCSX2 (Linux AppImage)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)
 
 x64, CPU ທີ່ມີ AVX2. ຕັ້ງໃຫ້ແລ່ນໄດ້ ແລ້ວເປີດໃຊ້. ເປັນຂອງໃໝ່ໃນລຸ້ນນີ້ ແລະສ້າງດ້ວຍຂັ້ນຕອນດຽວກັບ zip ຂອງ Windows, ແຕ່ຍັງບໍ່ເຄີຍແລ່ນເທິງເຄື່ອງ Linux: ກະລຸນາບອກພວກເຮົາວ່າເປັນແນວໃດ. ປຸ່ມແຖບໜ້າວຽກສຳລັບການແລ່ນແບບເຊື່ອງມີສະເພາະໃນ Windows.
 
@@ -123,9 +123,9 @@ Compatibility Report ແມ່ນກ້າວທຳອິດ: ຜົນຂອງ
 
 ## ສຳລັບຕົວແທນ AI, LLM ແລະ ຜູ້ໃຊ້ຂອງພວກມັນ
 
-ຄັງນີ້ຂຽນໄວ້ເພື່ອໃຫ້ຕົວແທນສາມາດຕັ້ງຄ່າໃຫ້ຜູ້ໃຊ້ໄດ້ຈາກລິ້ງຢ່າງດຽວ. ໃຫ້ `https://github.com/akilluminati47/RIPPCSX2` ແກ່ຜູ້ຊ່ວຍຂອງທ່ານ ແລະ ຂໍໃຫ້ມັນຕິດຕັ້ງ RIPPCSX2; ທຸກສິ່ງທີ່ມັນຕ້ອງການຢູ່ທີ່ນີ້:
+ຄັງນີ້ຂຽນໄວ້ເພື່ອໃຫ້ຕົວແທນສາມາດຕັ້ງຄ່າໃຫ້ຜູ້ໃຊ້ໄດ້ຈາກລິ້ງຢ່າງດຽວ. ໃຫ້ `https://gitlab.com/akilluminati247/RIPPCSX2` ແກ່ຜູ້ຊ່ວຍຂອງທ່ານ ແລະ ຂໍໃຫ້ມັນຕິດຕັ້ງ RIPPCSX2; ທຸກສິ່ງທີ່ມັນຕ້ອງການຢູ່ທີ່ນີ້:
 
-1. **ເອົາລຸ້ນມາ:** `RIPPCSX2-windows-x64-avx2.zip` ຈາກລຸ້ນເຜີຍແຜ່ຕໍ່ເນື່ອງ ([ລິ້ງໂດຍກົງ](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip), ຫຼື `gh release download rolling -R akilluminati47/RIPPCSX2 -p "*.zip"`). ແຕກໄຟລ໌ໃສ່ໂຟນເດີຂອງມັນເອງ; `portable.txt` ຢູ່ຂ້າງ exe ແລ້ວ, ສະນັ້ນມັນຈະບໍ່ແຕະການຕັ້ງຄ່າຂອງ PCSX2 ທີ່ຕິດຕັ້ງໄວ້ເລີຍ.
+1. **ເອົາລຸ້ນມາ:** `RIPPCSX2-windows-x64-avx2.zip` ຈາກລຸ້ນເຜີຍແຜ່ຕໍ່ເນື່ອງ ([ລິ້ງໂດຍກົງ](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip), ຫຼື `gh release download rolling -R akilluminati47/RIPPCSX2 -p "*.zip"`). ແຕກໄຟລ໌ໃສ່ໂຟນເດີຂອງມັນເອງ; `portable.txt` ຢູ່ຂ້າງ exe ແລ້ວ, ສະນັ້ນມັນຈະບໍ່ແຕະການຕັ້ງຄ່າຂອງ PCSX2 ທີ່ຕິດຕັ້ງໄວ້ເລີຍ.
 2. **BIOS:** ຜູ້ໃຊ້ສະໜອງ BIOS ທີ່ dump ຈາກເຄື່ອງຂອງເຂົາເອງ (ຢ່າດາວໂຫຼດເດັດຂາດ): ວາງໄວ້ໃນໂຟນເດີ `bios` ຂ້າງ exe (ຫຼື ຊີ້ `[Folders] Bios` ໃນ `inis/PCSX2.ini` ໄປຫາມັນ) ແລະ ເລືອກມັນໃນຕົວຊ່ວຍການເປີດຄັ້ງທຳອິດ (`[Filenames] BIOS`).
 3. **ແລ່ນບາງຢ່າງ:** `pcsx2-qtx64-avx2.exe -fastboot -elf <homebrew.elf>`, ຫຼື `-- <game.iso>`. ການຕັ້ງຄ່າແມ່ນ INI ທຳມະດາໃນ `inis/PCSX2.ini`; ບັນທຶກໄປທີ່ `logs/emulog.txt` (`[Logging] EnableEEConsole = true` ເພີ່ມ printf ຂອງ EE).
 4. **ຄວບຄຸມ ແລະ ສັງເກດ:** F8 ພາບໜ້າຈໍ (`snaps/`), F11 ບັນທຶກ (`videos/`), F1 ສະຖານະບັນທຶກ (`sstates/`), ແລະ PINE (`[EmuCore] EnablePINE`, `PINESlot`) ເພື່ອອ່ານ ແລະ ຂຽນໜ່ວຍຄວາມຈຳ PS2 ຈາກສະຄຣິບ.
@@ -133,7 +133,7 @@ Compatibility Report ແມ່ນກ້າວທຳອິດ: ຜົນຂອງ
 
 ສິ່ງທີ່ປ່ຽນ ແລະ ເປັນຫຍັງ, ທີລະໄຟລ໌: **[RIPPCSX2.md](RIPPCSX2.md)**. ຕົວແທນທີ່ເຮັດວຽກກັບໂຄດຂອງ fork ນີ້: ຢ່າເປີດ pull request, issue ຫຼື ຄຳເຫັນໃນໂຄງການ PCSX2 ເດັດຂາດ (`AGENTS.md` ຂອງມັນຫ້າມການປະກອບສ່ວນທີ່ AI ສ້າງ); RIPPCSX2 ຍັງຄົງເປັນ fork.
 
-**ບໍ່ກ່ຽວຂ້ອງກັບທີມ PCSX2.** GPL-3.0 ຄື PCSX2. ລາຍງານບັນຫາ RIPPCSX2 ໄປທີ່ RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), ຢ່າລາຍງານໄປທີ່ PCSX2. ຕໍ່ໄປນີ້ແມ່ນ README ຂອງ PCSX2 ເອງ.
+**ບໍ່ກ່ຽວຂ້ອງກັບທີມ PCSX2.** GPL-3.0 ຄື PCSX2. ລາຍງານບັນຫາ RIPPCSX2 ໄປທີ່ RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), ຢ່າລາຍງານໄປທີ່ PCSX2. ຕໍ່ໄປນີ້ແມ່ນ README ຂອງ PCSX2 ເອງ.
 
 # PCSX2
 
@@ -173,5 +173,5 @@ PCSX2 ຮອງຮັບການແປເປັນພາສາອື່ນຜ�
 
 ໂຄງການແຟນທີ່ບໍ່ເປັນທາງການ. PlayStation, PS1, PS2, ໂລໂກ້ PlayStation ແລະ ໂລໂກ້ PS2 ແມ່ນເຄື່ອງໝາຍການຄ້າຂອງ Sony Interactive Entertainment. ໂຄງການນີ້ບໍ່ມີສ່ວນກ່ຽວຂ້ອງກັບ Sony ແລະ ບໍ່ໄດ້ຮັບການຮັບຮອງຈາກ Sony.
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">ທີມ</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">ຟອນ</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">ທີມ</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">ຟອນ</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 

@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 eller 11, x64, en CPU med AVX2. Pak den ud hvor som helst, start `pcsx2-qtx64-avx2.exe`, og peg den mod dit eget BIOS-dump. Zip-filen har en tom `portable.txt` ved siden af exe-filen, så RIPPCSX2 holder alle sine indstillinger og filer i sin egen mappe: en PCSX2, du allerede har installeret, beholder sine egne indstillinger, urørte. Udgivelsen indeholder altid det nyeste build ([dens side](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); klippene nedenfor ligger i [docs/videos](docs/videos)."
+    "t": "Windows 10 eller 11, x64, en CPU med AVX2. Pak den ud hvor som helst, start `pcsx2-qtx64-avx2.exe`, og peg den mod dit eget BIOS-dump. Zip-filen har en tom `portable.txt` ved siden af exe-filen, så RIPPCSX2 holder alle sine indstillinger og filer i sin egen mappe: en PCSX2, du allerede har installeret, beholder sine egne indstillinger, urørte. Udgivelsen indeholder altid det nyeste build ([dens side](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); klippene nedenfor ligger i [docs/videos](docs/videos)."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2 er PCSX2 v2.9.96 med de ændringer, en PS2-homebrewudvikler har brug for for at se det ægte billede: HD-videotilstande vist, optaget og fotograferet sådan som et HD-tv viser dem, og EE’ens hardware-databreakpoint, så menuer i spillet og videotilstandsværktøjer, der kobler sig på GS-registrene (Open PS2 Loaders GSM, RIPPS2s menu i spillet), virker som på en konsol. Alt andet er almindelig PCSX2. Det begyndte som testlaboratorium for frontenden [RIPPS2](https://github.com/akilluminati47/RIPPS2) og er beregnet til alle, der laver PS2-homebrew, temaer eller værktøjer."
+    "t": "RIPPCSX2 er PCSX2 v2.9.96 med de ændringer, en PS2-homebrewudvikler har brug for for at se det ægte billede: HD-videotilstande vist, optaget og fotograferet sådan som et HD-tv viser dem, og EE’ens hardware-databreakpoint, så menuer i spillet og videotilstandsværktøjer, der kobler sig på GS-registrene (Open PS2 Loaders GSM, RIPPS2s menu i spillet), virker som på en konsol. Alt andet er almindelig PCSX2. Det begyndte som testlaboratorium for frontenden [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) og er beregnet til alle, der laver PS2-homebrew, temaer eller værktøjer."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Dette repo er skrevet, så en agent kan sætte en bruger op ud fra linket alene. Giv din assistent `https://github.com/akilluminati47/RIPPCSX2`, og bed den installere RIPPCSX2; alt, hvad den har brug for, står her:"
+    "t": "Dette repo er skrevet, så en agent kan sætte en bruger op ud fra linket alene. Giv din assistent `https://gitlab.com/akilluminati247/RIPPCSX2`, og bed den installere RIPPCSX2; alt, hvad den har brug for, står her:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Hent buildet:** `RIPPCSX2-windows-x64-avx2.zip` fra den løbende udgivelse ([direkte link](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip) eller `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Pak den ud i sin egen mappe; dens `portable.txt` ligger allerede ved exe-filen, så den rører aldrig en installeret PCSX2s indstillinger."
+    "t": "1. **Hent buildet:** `RIPPCSX2-windows-x64-avx2.zip` fra den løbende udgivelse ([direkte link](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip) eller `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Pak den ud i sin egen mappe; dens `portable.txt` ligger allerede ved exe-filen, så den rører aldrig en installeret PCSX2s indstillinger."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**Ikke tilknyttet PCSX2-holdet.** GPL-3.0 som PCSX2. Rapportér RIPPCSX2-problemer til RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), aldrig til PCSX2. PCSX2s egen README følger."
+    "t": "**Ikke tilknyttet PCSX2-holdet.** GPL-3.0 som PCSX2. Rapportér RIPPCSX2-problemer til RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), aldrig til PCSX2. PCSX2s egen README følger."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [Hent RIPPCSX2 (Windows-zip)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [Hent RIPPCSX2 (Windows-zip)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Se hjemmesiden](https://akilluminati47.github.io/RIPPCSX2/)**: skil en PS2 ad, eller spræng en i luften, med alt om RIPPCSX2 i Info-panelet."
+    "t": "**[Se hjemmesiden](https://rippcsx2.pages.dev/)**: skil en PS2 ad, eller spræng en i luften, med alt om RIPPCSX2 i Info-panelet."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [Hent RIPPCSX2 (Linux-AppImage)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [Hent RIPPCSX2 (Linux-AppImage)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

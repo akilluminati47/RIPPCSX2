@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 sau 11, x64, un procesor cu AVX2. Dezarhivează-l oriunde, pornește `pcsx2-qtx64-avx2.exe` și indică-i propriul dump de BIOS. Zip-ul are un `portable.txt` gol lângă exe, așa că RIPPCSX2 își ține toate setările și fișierele în propriul folder: un PCSX2 pe care îl ai deja instalat își păstrează setările, neatinse. Versiunea conține mereu cel mai nou build ([pagina ei](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); clipurile de mai jos sunt în [docs/videos](docs/videos)."
+    "t": "Windows 10 sau 11, x64, un procesor cu AVX2. Dezarhivează-l oriunde, pornește `pcsx2-qtx64-avx2.exe` și indică-i propriul dump de BIOS. Zip-ul are un `portable.txt` gol lângă exe, așa că RIPPCSX2 își ține toate setările și fișierele în propriul folder: un PCSX2 pe care îl ai deja instalat își păstrează setările, neatinse. Versiunea conține mereu cel mai nou build ([pagina ei](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); clipurile de mai jos sunt în [docs/videos](docs/videos)."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2 este PCSX2 v2.9.96 cu schimbările de care un dezvoltator de homebrew pentru PS2 are nevoie ca să vadă realitatea: modurile video HD afișate, înregistrate și capturate așa cum le arată un televizor HD, și punctul de întrerupere hardware pentru date al EE, ca meniurile din joc și uneltele de mod video care se agață de regiștrii GS (GSM din Open PS2 Loader, meniul din joc al RIPPS2) să funcționeze ca pe o consolă. Restul e PCSX2 simplu. A pornit ca laborator de test al front end-ului [RIPPS2](https://github.com/akilluminati47/RIPPS2) și e gândit pentru oricine face homebrew, teme sau unelte pentru PS2."
+    "t": "RIPPCSX2 este PCSX2 v2.9.96 cu schimbările de care un dezvoltator de homebrew pentru PS2 are nevoie ca să vadă realitatea: modurile video HD afișate, înregistrate și capturate așa cum le arată un televizor HD, și punctul de întrerupere hardware pentru date al EE, ca meniurile din joc și uneltele de mod video care se agață de regiștrii GS (GSM din Open PS2 Loader, meniul din joc al RIPPS2) să funcționeze ca pe o consolă. Restul e PCSX2 simplu. A pornit ca laborator de test al front end-ului [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) și e gândit pentru oricine face homebrew, teme sau unelte pentru PS2."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Acest depozit e scris ca un agent să poată configura totul pentru un utilizator doar din link. Dă-i asistentului tău `https://github.com/akilluminati47/RIPPCSX2` și cere-i să instaleze RIPPCSX2; tot ce îi trebuie e aici:"
+    "t": "Acest depozit e scris ca un agent să poată configura totul pentru un utilizator doar din link. Dă-i asistentului tău `https://gitlab.com/akilluminati247/RIPPCSX2` și cere-i să instaleze RIPPCSX2; tot ce îi trebuie e aici:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Ia build-ul:** `RIPPCSX2-windows-x64-avx2.zip` din versiunea continuă ([link direct](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip), sau `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Dezarhivează-l într-un folder propriu; `portable.txt` e deja lângă exe, așa că nu atinge niciodată setările unui PCSX2 instalat."
+    "t": "1. **Ia build-ul:** `RIPPCSX2-windows-x64-avx2.zip` din versiunea continuă ([link direct](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip), sau `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Dezarhivează-l într-un folder propriu; `portable.txt` e deja lângă exe, așa că nu atinge niciodată setările unui PCSX2 instalat."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**Nu este afiliat echipei PCSX2.** GPL-3.0 ca PCSX2. Raportează problemele RIPPCSX2 la RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), niciodată la PCSX2. Urmează README-ul propriu al PCSX2."
+    "t": "**Nu este afiliat echipei PCSX2.** GPL-3.0 ca PCSX2. Raportează problemele RIPPCSX2 la RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), niciodată la PCSX2. Urmează README-ul propriu al PCSX2."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [Descarcă RIPPCSX2 (zip pentru Windows)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [Descarcă RIPPCSX2 (zip pentru Windows)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Vezi site-ul](https://akilluminati47.github.io/RIPPCSX2/)**: demontează un PS2 sau aruncă-l în aer, iar totul despre RIPPCSX2 se află în panoul Info."
+    "t": "**[Vezi site-ul](https://rippcsx2.pages.dev/)**: demontează un PS2 sau aruncă-l în aer, iar totul despre RIPPCSX2 se află în panoul Info."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [Descarcă RIPPCSX2 (AppImage pentru Linux)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [Descarcă RIPPCSX2 (AppImage pentru Linux)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

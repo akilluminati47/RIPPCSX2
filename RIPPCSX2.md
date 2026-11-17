@@ -1,6 +1,6 @@
 # RIPPCSX2
 
-The [RIPPS2](https://github.com/akilluminati47/RIPPS2) lab's PCSX2: **PCSX2 v2.9.96** (the build the lab ran) with one
+The [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) lab's PCSX2: **PCSX2 v2.9.96** (the build the lab ran) with one
 change, **HDTV output**, so a test shows RIPPS2's 720p and 1080i the way an HDTV shows them. It lives on the
 `rippcsx2` branch. An unofficial fork, not affiliated with the PCSX2 team; GPL-3.0 like PCSX2 (see `COPYING.GPLv3`).
 

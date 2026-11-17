@@ -40,7 +40,7 @@
 
 <div dir="rtl">
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">پوسته‌ها</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">فونت‌ها</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">پوسته‌ها</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">فونت‌ها</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 
 <p align="center"><img src="site/assets/rippcsx2-logo.png" width="256" alt="RIPPCSX2's mark: PCSX2's own emblem, at its icon's angle, standing in a pool of blood"></p>
 
@@ -48,19 +48,19 @@
 
 **یک شبیه‌ساز PlayStation 2 برای آزمودن و ساختن homebrew، ساخته شده تا شما یا یک عامل هوش مصنوعی آن را بگردانید.**
 
-RIPPCSX2 همان PCSX2 v2.9.96 است با تغییراتی که یک توسعه‌دهندهٔ homebrew برای PS2 لازم دارد تا چیز واقعی را ببیند: حالت‌های ویدئوی HD همان‌طور نمایش، ضبط و عکس‌برداری می‌شوند که یک تلویزیون HD نشانشان می‌دهد، و نقطهٔ توقف سخت‌افزاری داده در EE، تا منوهای درون بازی و ابزارهای حالت ویدئو که به ثبات‌های GS قلاب می‌شوند (GSM در Open PS2 Loader، منوی درون بازی RIPPS2) مثل روی کنسول کار کنند. بقیه‌اش همان PCSX2 ساده است. به‌عنوان آزمایشگاه آزمون فرانت‌اند [RIPPS2](https://github.com/akilluminati47/RIPPS2) شروع شد و برای هر کسی است که homebrew، پوسته یا ابزار برای PS2 می‌سازد.
+RIPPCSX2 همان PCSX2 v2.9.96 است با تغییراتی که یک توسعه‌دهندهٔ homebrew برای PS2 لازم دارد تا چیز واقعی را ببیند: حالت‌های ویدئوی HD همان‌طور نمایش، ضبط و عکس‌برداری می‌شوند که یک تلویزیون HD نشانشان می‌دهد، و نقطهٔ توقف سخت‌افزاری داده در EE، تا منوهای درون بازی و ابزارهای حالت ویدئو که به ثبات‌های GS قلاب می‌شوند (GSM در Open PS2 Loader، منوی درون بازی RIPPS2) مثل روی کنسول کار کنند. بقیه‌اش همان PCSX2 ساده است. به‌عنوان آزمایشگاه آزمون فرانت‌اند [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) شروع شد و برای هر کسی است که homebrew، پوسته یا ابزار برای PS2 می‌سازد.
 
-**[وب‌سایت را ببینید](https://akilluminati47.github.io/RIPPCSX2/)**: یک PS2 را باز کنید یا منفجرش کنید، و همه چیز دربارهٔ RIPPCSX2 در پنل Info است.
+**[وب‌سایت را ببینید](https://rippcsx2.pages.dev/)**: یک PS2 را باز کنید یا منفجرش کنید، و همه چیز دربارهٔ RIPPCSX2 در پنل Info است.
 
 <a id="download-rippcsx2-windows-ziphttpsgithubcomakilluminati47rippcsx2releaseslatestdownloadrippcsx2-windows-x64-avx2zip"></a>
 
-### [دانلود RIPPCSX2 (فایل zip ویندوز)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)
+### [دانلود RIPPCSX2 (فایل zip ویندوز)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)
 
-ویندوز ۱۰ یا ۱۱، x64، پردازنده‌ای با AVX2. هر جا خواستید از حالت فشرده خارجش کنید، `pcsx2-qtx64-avx2.exe` را اجرا کنید و آن را به دامپ BIOS خودتان راهنمایی کنید. فایل zip یک `portable.txt` خالی کنار exe دارد، پس RIPPCSX2 همهٔ تنظیمات و فایل‌هایش را در پوشهٔ خودش نگه می‌دارد: PCSX2ای که از قبل نصب کرده‌اید تنظیماتش را دست‌نخورده نگه می‌دارد. انتشار همیشه تازه‌ترین بیلد را دارد ([صفحه‌اش](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling))؛ کلیپ‌های زیر در [docs/videos](docs/videos) هستند.
+ویندوز ۱۰ یا ۱۱، x64، پردازنده‌ای با AVX2. هر جا خواستید از حالت فشرده خارجش کنید، `pcsx2-qtx64-avx2.exe` را اجرا کنید و آن را به دامپ BIOS خودتان راهنمایی کنید. فایل zip یک `portable.txt` خالی کنار exe دارد، پس RIPPCSX2 همهٔ تنظیمات و فایل‌هایش را در پوشهٔ خودش نگه می‌دارد: PCSX2ای که از قبل نصب کرده‌اید تنظیماتش را دست‌نخورده نگه می‌دارد. انتشار همیشه تازه‌ترین بیلد را دارد ([صفحه‌اش](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling))؛ کلیپ‌های زیر در [docs/videos](docs/videos) هستند.
 
 <a id="download-rippcsx2-linux-appimagehttpsgithubcomakilluminati47rippcsx2releaseslatestdownloadrippcsx2-linux-x64appimage"></a>
 
-### [دانلود RIPPCSX2 (AppImage لینوکس)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)
+### [دانلود RIPPCSX2 (AppImage لینوکس)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)
 
 x64، پردازنده‌ای با AVX2. فایل را اجرایی کنید و آن را اجرا کنید. این در همین نسخه تازه است و با همان گردش کار zip ویندوز ساخته می‌شود، اما هنوز روی دستگاه لینوکسی اجرا نشده است: لطفا بگویید چطور پیش رفت. دکمه نوار وظیفه برای اجراهای پنهان فقط در ویندوز هست.
 
@@ -125,9 +125,9 @@ Compatibility Report نخستین گام است: نتیجهٔ یک بازی، ح
 
 ## برای عامل‌های هوش مصنوعی، LLMها و کاربرانشان
 
-این مخزن طوری نوشته شده که یک عامل بتواند فقط با پیوند، همه‌چیز را برای کاربر راه بیندازد. به دستیارتان `https://github.com/akilluminati47/RIPPCSX2` را بدهید و بخواهید RIPPCSX2 را نصب کند؛ هرچه لازم دارد این‌جاست:
+این مخزن طوری نوشته شده که یک عامل بتواند فقط با پیوند، همه‌چیز را برای کاربر راه بیندازد. به دستیارتان `https://gitlab.com/akilluminati247/RIPPCSX2` را بدهید و بخواهید RIPPCSX2 را نصب کند؛ هرچه لازم دارد این‌جاست:
 
-1. **بیلد را بگیرید:** `RIPPCSX2-windows-x64-avx2.zip` از انتشار پیوسته ([پیوند مستقیم](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)، یا `gh release download rolling -R akilluminati47/RIPPCSX2 -p "*.zip"`). آن را در پوشه‌ای مخصوص خودش از حالت فشرده خارج کنید؛ `portable.txt` آن از پیش کنار exe است، پس هرگز به تنظیمات یک PCSX2 نصب‌شده دست نمی‌زند.
+1. **بیلد را بگیرید:** `RIPPCSX2-windows-x64-avx2.zip` از انتشار پیوسته ([پیوند مستقیم](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)، یا `gh release download rolling -R akilluminati47/RIPPCSX2 -p "*.zip"`). آن را در پوشه‌ای مخصوص خودش از حالت فشرده خارج کنید؛ `portable.txt` آن از پیش کنار exe است، پس هرگز به تنظیمات یک PCSX2 نصب‌شده دست نمی‌زند.
 2. **BIOS:** کاربر دامپ BIOS کنسول خودش را می‌دهد (هرگز یکی دانلود نکنید): آن را در پوشهٔ `bios` کنار exe بگذارید (یا `[Folders] Bios` در `inis/PCSX2.ini` را به آن نشانه بروید) و در راهنمای اجرای نخست انتخابش کنید (`[Filenames] BIOS`).
 3. **چیزی اجرا کنید:** `pcsx2-qtx64-avx2.exe -fastboot -elf <homebrew.elf>`، یا `-- <game.iso>`. تنظیمات INI ساده در `inis/PCSX2.ini` هستند؛ گزارش‌ها به `logs/emulog.txt` می‌روند (`[Logging] EnableEEConsole = true` خروجی printf از EE را اضافه می‌کند).
 4. **بگردانید و نگاهش کنید:** F8 عکس صفحه (`snaps/`)، F11 ضبط (`videos/`)، F1 وضعیت ذخیره (`sstates/`)، و PINE (`[EmuCore] EnablePINE`، `PINESlot`) برای خواندن و نوشتن حافظهٔ PS2 از یک اسکریپت.
@@ -135,7 +135,7 @@ Compatibility Report نخستین گام است: نتیجهٔ یک بازی، ح
 
 چه تغییر کرد و چرا، فایل به فایل: **[RIPPCSX2.md](RIPPCSX2.md)**. عامل‌هایی که روی کد این فورک کار می‌کنید: هرگز در پروژهٔ PCSX2 درخواست ادغام، issue یا نظر باز نکنید (`AGENTS.md` آن مشارکت‌های ساختهٔ هوش مصنوعی را ممنوع کرده است)؛ RIPPCSX2 یک فورک می‌ماند.
 
-**وابسته به تیم PCSX2 نیست.** با مجوز GPL-3.0 مانند PCSX2. مشکلات RIPPCSX2 را به RIPPS2 گزارش کنید ([issues](https://github.com/akilluminati47/RIPPS2/issues))، هرگز به PCSX2. در ادامه README خود PCSX2 آمده است.
+**وابسته به تیم PCSX2 نیست.** با مجوز GPL-3.0 مانند PCSX2. مشکلات RIPPCSX2 را به RIPPS2 گزارش کنید ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues))، هرگز به PCSX2. در ادامه README خود PCSX2 آمده است.
 
 # PCSX2
 
@@ -175,7 +175,7 @@ PCSX2 از طریق [Crowdin](https://crowdin.com/project/pcsx2-emulator) به �
 
 پروژه‌ای غیررسمی از سوی طرفداران. PlayStation، PS1، PS2، لوگوی PlayStation و لوگوی PS2 نشان‌های تجاری Sony Interactive Entertainment هستند. این پروژه وابسته به Sony نیست و مورد تأیید آن نیست.
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">پوسته‌ها</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">فونت‌ها</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">پوسته‌ها</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">فونت‌ها</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 
 
 </div>

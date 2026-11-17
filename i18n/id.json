@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 atau 11, x64, CPU dengan AVX2. Ekstrak di mana saja, jalankan `pcsx2-qtx64-avx2.exe`, dan arahkan ke dump BIOS milik Anda sendiri. Zip ini membawa `portable.txt` kosong di samping exe, jadi RIPPCSX2 menyimpan semua pengaturan dan file di foldernya sendiri: PCSX2 yang sudah Anda pasang tetap memakai pengaturannya, tidak tersentuh. Rilisnya selalu build terbaru ([halamannya](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); klip di bawah ada di [docs/videos](docs/videos)."
+    "t": "Windows 10 atau 11, x64, CPU dengan AVX2. Ekstrak di mana saja, jalankan `pcsx2-qtx64-avx2.exe`, dan arahkan ke dump BIOS milik Anda sendiri. Zip ini membawa `portable.txt` kosong di samping exe, jadi RIPPCSX2 menyimpan semua pengaturan dan file di foldernya sendiri: PCSX2 yang sudah Anda pasang tetap memakai pengaturannya, tidak tersentuh. Rilisnya selalu build terbaru ([halamannya](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); klip di bawah ada di [docs/videos](docs/videos)."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2 adalah PCSX2 v2.9.96 dengan perubahan yang dibutuhkan pengembang homebrew PS2 untuk melihat yang sebenarnya: mode video HD ditampilkan, direkam, dan di-screenshot seperti yang ditampilkan TV HD, plus breakpoint data perangkat keras milik EE, sehingga menu dalam game dan alat mode video yang mengait ke register GS (GSM milik Open PS2 Loader, menu dalam game RIPPS2) bekerja seperti di konsol. Selebihnya PCSX2 biasa. Awalnya ini lab uji untuk front end [RIPPS2](https://github.com/akilluminati47/RIPPS2) dan ditujukan bagi siapa pun yang membuat homebrew, tema, atau alat untuk PS2."
+    "t": "RIPPCSX2 adalah PCSX2 v2.9.96 dengan perubahan yang dibutuhkan pengembang homebrew PS2 untuk melihat yang sebenarnya: mode video HD ditampilkan, direkam, dan di-screenshot seperti yang ditampilkan TV HD, plus breakpoint data perangkat keras milik EE, sehingga menu dalam game dan alat mode video yang mengait ke register GS (GSM milik Open PS2 Loader, menu dalam game RIPPS2) bekerja seperti di konsol. Selebihnya PCSX2 biasa. Awalnya ini lab uji untuk front end [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) dan ditujukan bagi siapa pun yang membuat homebrew, tema, atau alat untuk PS2."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Repo ini ditulis agar sebuah agen bisa menyiapkan semuanya untuk pengguna hanya dari tautannya. Berikan `https://github.com/akilluminati47/RIPPCSX2` kepada asisten Anda dan minta ia memasang RIPPCSX2; semua yang ia perlukan ada di sini:"
+    "t": "Repo ini ditulis agar sebuah agen bisa menyiapkan semuanya untuk pengguna hanya dari tautannya. Berikan `https://gitlab.com/akilluminati247/RIPPCSX2` kepada asisten Anda dan minta ia memasang RIPPCSX2; semua yang ia perlukan ada di sini:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Ambil build-nya:** `RIPPCSX2-windows-x64-avx2.zip` dari rilis bergulir ([tautan langsung](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip), atau `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Ekstrak ke folder khusus untuknya; `portable.txt` sudah ada di samping exe, jadi ia tidak pernah menyentuh pengaturan PCSX2 yang terpasang."
+    "t": "1. **Ambil build-nya:** `RIPPCSX2-windows-x64-avx2.zip` dari rilis bergulir ([tautan langsung](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip), atau `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Ekstrak ke folder khusus untuknya; `portable.txt` sudah ada di samping exe, jadi ia tidak pernah menyentuh pengaturan PCSX2 yang terpasang."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**Tidak berafiliasi dengan tim PCSX2.** GPL-3.0 seperti PCSX2. Laporkan masalah RIPPCSX2 ke RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), jangan pernah ke PCSX2. Berikutnya adalah README milik PCSX2 sendiri."
+    "t": "**Tidak berafiliasi dengan tim PCSX2.** GPL-3.0 seperti PCSX2. Laporkan masalah RIPPCSX2 ke RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), jangan pernah ke PCSX2. Berikutnya adalah README milik PCSX2 sendiri."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [Unduh RIPPCSX2 (zip Windows)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [Unduh RIPPCSX2 (zip Windows)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Lihat situsnya](https://akilluminati47.github.io/RIPPCSX2/)**: bongkar PS2 atau ledakkan, dengan semua hal tentang RIPPCSX2 di panel Info."
+    "t": "**[Lihat situsnya](https://rippcsx2.pages.dev/)**: bongkar PS2 atau ledakkan, dengan semua hal tentang RIPPCSX2 di panel Info."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [Unduh RIPPCSX2 (AppImage Linux)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [Unduh RIPPCSX2 (AppImage Linux)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

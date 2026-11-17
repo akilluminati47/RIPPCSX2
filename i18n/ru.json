@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 или 11, x64, процессор с AVX2. Распакуйте куда угодно, запустите `pcsx2-qtx64-avx2.exe` и укажите собственный дамп BIOS. В zip лежит пустой `portable.txt` рядом с exe, поэтому RIPPCSX2 хранит все настройки и файлы в своей папке: уже установленный PCSX2 сохраняет свои настройки нетронутыми. Релиз всегда содержит самую новую сборку ([его страница](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); ролики ниже лежат в [docs/videos](docs/videos)."
+    "t": "Windows 10 или 11, x64, процессор с AVX2. Распакуйте куда угодно, запустите `pcsx2-qtx64-avx2.exe` и укажите собственный дамп BIOS. В zip лежит пустой `portable.txt` рядом с exe, поэтому RIPPCSX2 хранит все настройки и файлы в своей папке: уже установленный PCSX2 сохраняет свои настройки нетронутыми. Релиз всегда содержит самую новую сборку ([его страница](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); ролики ниже лежат в [docs/videos](docs/videos)."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "RIPPCSX2 представляет собой PCSX2 v2.9.96 с изменениями, которые нужны разработчику homebrew для PS2, чтобы видеть настоящую картину: видеорежимы HD показываются, записываются и снимаются так, как их показывает HD-телевизор, а аппаратная точка останова по данным EE позволяет внутриигровым меню и инструментам видеорежимов, которые цепляются за регистры GS (GSM из Open PS2 Loader, внутриигровое меню RIPPS2), работать как на консоли. Всё остальное остаётся обычным PCSX2. Он начинался как тестовая лаборатория фронтенда [RIPPS2](https://github.com/akilluminati47/RIPPS2) и предназначен для всех, кто делает homebrew, темы или инструменты для PS2."
+    "t": "RIPPCSX2 представляет собой PCSX2 v2.9.96 с изменениями, которые нужны разработчику homebrew для PS2, чтобы видеть настоящую картину: видеорежимы HD показываются, записываются и снимаются так, как их показывает HD-телевизор, а аппаратная точка останова по данным EE позволяет внутриигровым меню и инструментам видеорежимов, которые цепляются за регистры GS (GSM из Open PS2 Loader, внутриигровое меню RIPPS2), работать как на консоли. Всё остальное остаётся обычным PCSX2. Он начинался как тестовая лаборатория фронтенда [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) и предназначен для всех, кто делает homebrew, темы или инструменты для PS2."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Этот репозиторий написан так, чтобы агент мог всё настроить пользователю по одной лишь ссылке. Дайте своему ассистенту `https://github.com/akilluminati47/RIPPCSX2` и попросите установить RIPPCSX2; всё необходимое есть здесь:"
+    "t": "Этот репозиторий написан так, чтобы агент мог всё настроить пользователю по одной лишь ссылке. Дайте своему ассистенту `https://gitlab.com/akilluminati247/RIPPCSX2` и попросите установить RIPPCSX2; всё необходимое есть здесь:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Получите сборку:** `RIPPCSX2-windows-x64-avx2.zip` из непрерывного релиза ([прямая ссылка](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip) или `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Распакуйте в отдельную папку; её `portable.txt` уже лежит рядом с exe, так что она никогда не трогает настройки установленного PCSX2."
+    "t": "1. **Получите сборку:** `RIPPCSX2-windows-x64-avx2.zip` из непрерывного релиза ([прямая ссылка](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip) или `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Распакуйте в отдельную папку; её `portable.txt` уже лежит рядом с exe, так что она никогда не трогает настройки установленного PCSX2."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**Не связан с командой PCSX2.** GPL-3.0, как и PCSX2. Сообщайте о проблемах RIPPCSX2 в RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), никогда в PCSX2. Далее следует собственный README PCSX2."
+    "t": "**Не связан с командой PCSX2.** GPL-3.0, как и PCSX2. Сообщайте о проблемах RIPPCSX2 в RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), никогда в PCSX2. Далее следует собственный README PCSX2."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [Скачать RIPPCSX2 (zip для Windows)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [Скачать RIPPCSX2 (zip для Windows)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Посмотреть сайт](https://akilluminati47.github.io/RIPPCSX2/)**: разберите PS2 или взорвите её, а всё о RIPPCSX2 есть в панели Info."
+    "t": "**[Посмотреть сайт](https://rippcsx2.pages.dev/)**: разберите PS2 или взорвите её, а всё о RIPPCSX2 есть в панели Info."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [Скачать RIPPCSX2 (AppImage для Linux)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [Скачать RIPPCSX2 (AppImage для Linux)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

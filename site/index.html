@@ -9,7 +9,7 @@
 <meta property="og:title" content="RIPPCSX2: the PS2 test lab">
 <meta property="og:description" content="A PS2 emulator for testing ELFs, homebrew, themes and OPL. Its end goal: the whole PS2 library, working and written down.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://akilluminati47.github.io/RIPPCSX2/assets/og.jpg">
+<meta property="og:image" content="https://rippcsx2.pages.dev/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/rippcsx2-icon.png">
@@ -48,7 +48,7 @@
       <button id="swap" type="button" class="ghost">Slim</button>
     </div>
     <div class="actions">
-      <a id="get" class="ghost" href="https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip">Download</a>
+      <a id="get" class="ghost" href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip">Download</a>
       <button id="open" type="button" class="primary" aria-haspopup="dialog" aria-controls="panel">Info</button>
     </div>
   </div>
@@ -67,11 +67,11 @@
 
     <section class="sect" id="what">
       <p class="lead">RIPPCSX2 is a PlayStation 2 emulator built for testing. It is PCSX2 v2.9.96 with what a PS2 homebrew developer needs to see the real thing, made to be driven by you or by an AI agent.</p>
-      <p class="note">It began as the test lab of the <a href="https://akilluminati47.github.io/RIPPS2/">RIPPS2</a> front end. It is for anyone building PS2 homebrew, themes, tools or game fixes.</p>
+      <p class="note">It began as the test lab of the <a href="https://ripps2.pages.dev/">RIPPS2</a> front end. It is for anyone building PS2 homebrew, themes, tools or game fixes.</p>
       <div class="btns">
-        <a class="primary" href="https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip">Download for Windows</a>
-        <a class="primary" href="https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage">Download for Linux</a>
-        <a class="ghost" href="https://github.com/akilluminati47/RIPPCSX2">GitHub</a>
+        <a class="primary" href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip">Download for Windows</a>
+        <a class="primary" href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage">Download for Linux</a>
+        <a class="ghost" href="https://gitlab.com/akilluminati247/RIPPCSX2">GitHub</a>
       </div>
       <p class="note fine">Windows 10 or 11, or Linux as an AppImage: x64, a CPU with AVX2. Unzip it anywhere and point it at your own BIOS dump. It keeps its settings in its own folder, so a PCSX2 you already have is not touched.</p>
     </section>
@@ -80,19 +80,19 @@
       <h3>It behaves like a real PS2</h3>
       <p class="note">Every clip here is a real run in the lab, cut to a few seconds and linked to its video.</p>
       <figure>
-        <a href="https://github.com/akilluminati47/RIPPCSX2/blob/rippcsx2/docs/videos/rippcsx2-elf-launch.mp4"><img loading="lazy" src="assets/rippcsx2-elf-launch.gif" width="560" height="420" alt="RIPPS2's Memory Files running another RIPPS2.elf from the memory card, which takes over and boots to its game list"></a>
+        <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/blob/rippcsx2/docs/videos/rippcsx2-elf-launch.mp4"><img loading="lazy" src="assets/rippcsx2-elf-launch.gif" width="560" height="420" alt="RIPPS2's Memory Files running another RIPPS2.elf from the memory card, which takes over and boots to its game list"></a>
         <figcaption><b>One ELF launching another.</b> It runs <code>.elf</code> programs for testing, and when one starts another it hands the machine over and is gone, as on a console. This is the newest RIPPS2 started from a memory card by the old one.</figcaption>
       </figure>
       <figure>
-        <a href="https://github.com/akilluminati47/RIPPCSX2/blob/rippcsx2/docs/videos/rippcsx2-igr-menu.mp4"><img loading="lazy" src="assets/rippcsx2-igr-menu.gif" width="640" height="480" alt="RIPPS2's in-game menu drawn over a running game: achievements, resume, the menu again over a later frame, and power off"></a>
+        <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/blob/rippcsx2/docs/videos/rippcsx2-igr-menu.mp4"><img loading="lazy" src="assets/rippcsx2-igr-menu.gif" width="640" height="480" alt="RIPPS2's in-game menu drawn over a running game: achievements, resume, the menu again over a later frame, and power off"></a>
         <figcaption><b>An in-game menu over a real game.</b> The menu hooks the GS registers through the EE's hardware breakpoint to learn which frame the game is showing. Stock PCSX2 has no such breakpoint, so the menu has nothing to draw over.</figcaption>
       </figure>
       <figure>
-        <a href="https://github.com/akilluminati47/RIPPCSX2/blob/rippcsx2/docs/videos/rippcsx2-1080i.mp4"><img loading="lazy" src="assets/rippcsx2-1080i-v2.gif" width="640" height="484" alt="RIPPS2 set to 1080i: the menu drops from a 4:3 frame to a 16:9 picture, with its countdown and hold to keep"></a>
+        <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/blob/rippcsx2/docs/videos/rippcsx2-1080i.mp4"><img loading="lazy" src="assets/rippcsx2-1080i-v2.gif" width="640" height="484" alt="RIPPS2 set to 1080i: the menu drops from a 4:3 frame to a 16:9 picture, with its countdown and hold to keep"></a>
         <figcaption><b>Setting 1080i in RIPPS2.</b> A real run at real speed: Video Mode walked down to HDTV 1920x1080i, OK, and the picture drops from a full 4:3 frame to 16:9 as the mode lands, the way an HDTV shows it, then the countdown and the hold to keep it. Stock PCSX2 keeps it 4:3.</figcaption>
       </figure>
       <figure>
-        <a href="https://github.com/akilluminati47/RIPPCSX2/blob/rippcsx2/docs/videos/rippcsx2-ai-test.mp4"><img loading="lazy" src="assets/rippcsx2-ai-test.gif" width="640" height="480" alt="An AI agent running a test with only a small panel showing"></a>
+        <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/blob/rippcsx2/docs/videos/rippcsx2-ai-test.mp4"><img loading="lazy" src="assets/rippcsx2-ai-test.gif" width="640" height="480" alt="An AI agent running a test with only a small panel showing"></a>
         <figcaption><b>An AI agent running a test.</b> The emulator is on a hidden desktop. The small panel is all that shows, and you keep your keyboard and mouse.</figcaption>
       </figure>
     </section>
@@ -201,19 +201,19 @@
     <section class="sect" id="agents">
       <h3>Hand it to your AI assistant</h3>
       <p class="note">The repo is written for agents as much as people. Give yours the link and ask it to set RIPPCSX2 up: the README tells it where to get the build, where your BIOS goes (your own dump, never a download), how to run an ELF or an image from the command line, where the logs and captures land, and how to read PS2 memory over PINE.</p>
-      <pre id="agentlink" tabindex="0">https://github.com/akilluminati47/RIPPCSX2</pre>
+      <pre id="agentlink" tabindex="0">https://gitlab.com/akilluminati247/RIPPCSX2</pre>
       <div class="btns"><button id="copy" type="button" class="ghost">Copy the link</button></div>
     </section>
 
     <section class="sect" id="links">
       <h3>Links</h3>
       <ul class="links">
-        <li><a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip">Download RIPPCSX2 (Windows zip)</a></li>
-        <li><a href="https://github.com/akilluminati47/RIPPCSX2">RIPPCSX2 on GitHub</a></li>
-        <li><a href="https://github.com/akilluminati47/RIPPCSX2/blob/rippcsx2/RIPPCSX2.md">Every change, file by file</a></li>
-        <li><a href="https://akilluminati47.github.io/RIPPS2/">RIPPS2, the PS2 front end</a></li>
-        <li><a href="https://akilluminati47.github.io/BIBLE/">BIBLE, the boot loader</a></li>
-        <li><a href="https://github.com/akilluminati47/RIPPS2-themes">RIPPS2 themes</a></li>
+        <li><a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip">Download RIPPCSX2 (Windows zip)</a></li>
+        <li><a href="https://gitlab.com/akilluminati247/RIPPCSX2">RIPPCSX2 on GitHub</a></li>
+        <li><a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/blob/rippcsx2/RIPPCSX2.md">Every change, file by file</a></li>
+        <li><a href="https://ripps2.pages.dev/">RIPPS2, the PS2 front end</a></li>
+        <li><a href="https://bible-ps2.pages.dev/">BIBLE, the boot loader</a></li>
+        <li><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">RIPPS2 themes</a></li>
         <li><a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">The RIPPS2 thread on psx-place</a></li>
         <li><a href="https://discord.gg/Z7m9u5kby">Discord (#ripps2 on PS2BUG)</a></li>
       </ul>
@@ -223,7 +223,7 @@
       <h3>This page</h3>
       <div class="set"><div class="name" id="n-sound">Sound</div><div class="opts" role="radiogroup" aria-labelledby="n-sound" data-group="sound"><button type="button" class="opt" role="radio" data-v="1">On</button><button type="button" class="opt" role="radio" data-v="0">Off</button></div></div>
       <div class="set"><div class="name" id="n-flash">Flashes</div><div class="opts" role="radiogroup" aria-labelledby="n-flash" data-group="flash"><button type="button" class="opt" role="radio" data-v="full">Full</button><button type="button" class="opt" role="radio" data-v="soft">Reduced</button></div></div>
-      <p class="note">Both consoles are modelled in Blender from published sizes and from photographs, every position measured through a solved camera. The parts inside follow real teardowns. Blow one up and you get the other. There is no Sony audio here: the explosions are synthesised, and nothing loads from any other server. The scripts that build the models are in <a href="https://github.com/akilluminati47/RIPPCSX2/tree/rippcsx2/tools/site/blender">tools/site/blender</a>.</p>
+      <p class="note">Both consoles are modelled in Blender from published sizes and from photographs, every position measured through a solved camera. The parts inside follow real teardowns. Blow one up and you get the other. There is no Sony audio here: the explosions are synthesised, and nothing loads from any other server. The scripts that build the models are in <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/tree/rippcsx2/tools/site/blender">tools/site/blender</a>.</p>
       <p class="note fine">Unofficial. RIPPCSX2 is a GPL-3.0 fork of <a href="https://pcsx2.net">PCSX2</a> by the PCSX2 team, not affiliated with them or with Sony. Please report problems to RIPPS2, never to the PCSX2 project. Sony, PlayStation, PS2, DVD and MagicGate are trademarks of their owners. Made by akilluminati47, built with Claude.</p>
     </section>
   </div>
@@ -233,9 +233,9 @@
   <h2>This page needs WebGL</h2>
   <p>Your browser could not start it, so here is the console as a picture instead.</p>
   <img src="assets/og.jpg" width="600" alt="A PlayStation 2 coming apart">
-  <p><a href="https://github.com/akilluminati47/RIPPCSX2">RIPPCSX2 on GitHub</a></p>
+  <p><a href="https://gitlab.com/akilluminati247/RIPPCSX2">RIPPCSX2 on GitHub</a></p>
 </div>
-<noscript><p style="padding:24px;color:#dfe6fb">This page needs JavaScript. <a style="color:#8fc4ff" href="https://github.com/akilluminati47/RIPPCSX2">RIPPCSX2 on GitHub</a></p></noscript>
+<noscript><p style="padding:24px;color:#dfe6fb">This page needs JavaScript. <a style="color:#8fc4ff" href="https://gitlab.com/akilluminati247/RIPPCSX2">RIPPCSX2 on GitHub</a></p></noscript>
 <script type="module" src="js/main.js"></script>
 </body>
 </html>

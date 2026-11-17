@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 ή 11, x64, επεξεργαστής με AVX2. Αποσυμπιέστε το οπουδήποτε, ανοίξτε το `pcsx2-qtx64-avx2.exe` και δείξτε του το δικό σας dump BIOS. Το zip περιέχει ένα κενό `portable.txt` δίπλα στο exe, οπότε το RIPPCSX2 κρατά όλες τις ρυθμίσεις και τα αρχεία του στον δικό του φάκελο: ένα PCSX2 που έχετε ήδη εγκατεστημένο κρατά τις ρυθμίσεις του ανέγγιχτες. Η κυκλοφορία περιέχει πάντα το νεότερο build ([η σελίδα της](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); τα κλιπ παρακάτω βρίσκονται στο [docs/videos](docs/videos)."
+    "t": "Windows 10 ή 11, x64, επεξεργαστής με AVX2. Αποσυμπιέστε το οπουδήποτε, ανοίξτε το `pcsx2-qtx64-avx2.exe` και δείξτε του το δικό σας dump BIOS. Το zip περιέχει ένα κενό `portable.txt` δίπλα στο exe, οπότε το RIPPCSX2 κρατά όλες τις ρυθμίσεις και τα αρχεία του στον δικό του φάκελο: ένα PCSX2 που έχετε ήδη εγκατεστημένο κρατά τις ρυθμίσεις του ανέγγιχτες. Η κυκλοφορία περιέχει πάντα το νεότερο build ([η σελίδα της](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); τα κλιπ παρακάτω βρίσκονται στο [docs/videos](docs/videos)."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "Το RIPPCSX2 είναι το PCSX2 v2.9.96 με τις αλλαγές που χρειάζεται ένας προγραμματιστής homebrew για PS2 για να βλέπει την πραγματική εικόνα: λειτουργίες βίντεο HD που εμφανίζονται, καταγράφονται και φωτογραφίζονται όπως τις δείχνει μια τηλεόραση HD, και το υλικό σημείο διακοπής δεδομένων του EE, ώστε τα μενού μέσα στο παιχνίδι και τα εργαλεία λειτουργιών βίντεο που «γαντζώνονται» στους καταχωρητές του GS (το GSM του Open PS2 Loader, το μενού μέσα στο παιχνίδι του RIPPS2) να δουλεύουν όπως σε κονσόλα. Όλα τα άλλα είναι σκέτο PCSX2. Ξεκίνησε ως εργαστήριο δοκιμών του front end [RIPPS2](https://github.com/akilluminati47/RIPPS2) και απευθύνεται σε όποιον φτιάχνει homebrew, θέματα ή εργαλεία για PS2."
+    "t": "Το RIPPCSX2 είναι το PCSX2 v2.9.96 με τις αλλαγές που χρειάζεται ένας προγραμματιστής homebrew για PS2 για να βλέπει την πραγματική εικόνα: λειτουργίες βίντεο HD που εμφανίζονται, καταγράφονται και φωτογραφίζονται όπως τις δείχνει μια τηλεόραση HD, και το υλικό σημείο διακοπής δεδομένων του EE, ώστε τα μενού μέσα στο παιχνίδι και τα εργαλεία λειτουργιών βίντεο που «γαντζώνονται» στους καταχωρητές του GS (το GSM του Open PS2 Loader, το μενού μέσα στο παιχνίδι του RIPPS2) να δουλεύουν όπως σε κονσόλα. Όλα τα άλλα είναι σκέτο PCSX2. Ξεκίνησε ως εργαστήριο δοκιμών του front end [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) και απευθύνεται σε όποιον φτιάχνει homebrew, θέματα ή εργαλεία για PS2."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Αυτό το αποθετήριο είναι γραμμένο ώστε ένας πράκτορας να μπορεί να στήσει τα πάντα για έναν χρήστη μόνο από τον σύνδεσμο. Δώστε στον βοηθό σας το `https://github.com/akilluminati47/RIPPCSX2` και ζητήστε του να εγκαταστήσει το RIPPCSX2· όλα όσα χρειάζεται είναι εδώ:"
+    "t": "Αυτό το αποθετήριο είναι γραμμένο ώστε ένας πράκτορας να μπορεί να στήσει τα πάντα για έναν χρήστη μόνο από τον σύνδεσμο. Δώστε στον βοηθό σας το `https://gitlab.com/akilluminati247/RIPPCSX2` και ζητήστε του να εγκαταστήσει το RIPPCSX2· όλα όσα χρειάζεται είναι εδώ:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Πάρτε το build:** `RIPPCSX2-windows-x64-avx2.zip` από τη συνεχή κυκλοφορία ([άμεσος σύνδεσμος](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip) ή `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Αποσυμπιέστε το σε δικό του φάκελο· το `portable.txt` του βρίσκεται ήδη δίπλα στο exe, οπότε δεν αγγίζει ποτέ τις ρυθμίσεις ενός εγκατεστημένου PCSX2."
+    "t": "1. **Πάρτε το build:** `RIPPCSX2-windows-x64-avx2.zip` από τη συνεχή κυκλοφορία ([άμεσος σύνδεσμος](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip) ή `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Αποσυμπιέστε το σε δικό του φάκελο· το `portable.txt` του βρίσκεται ήδη δίπλα στο exe, οπότε δεν αγγίζει ποτέ τις ρυθμίσεις ενός εγκατεστημένου PCSX2."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**Χωρίς σχέση με την ομάδα του PCSX2.** GPL-3.0 όπως το PCSX2. Αναφέρετε προβλήματα του RIPPCSX2 στο RIPPS2 ([issues](https://github.com/akilluminati47/RIPPS2/issues)), ποτέ στο PCSX2. Ακολουθεί το README του ίδιου του PCSX2."
+    "t": "**Χωρίς σχέση με την ομάδα του PCSX2.** GPL-3.0 όπως το PCSX2. Αναφέρετε προβλήματα του RIPPCSX2 στο RIPPS2 ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), ποτέ στο PCSX2. Ακολουθεί το README του ίδιου του PCSX2."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [Λήψη RIPPCSX2 (zip για Windows)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [Λήψη RIPPCSX2 (zip για Windows)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Δείτε τον ιστότοπο](https://akilluminati47.github.io/RIPPCSX2/)**: αποσυναρμολογήστε ένα PS2 ή ανατινάξτε το, με όλα για το RIPPCSX2 στον πίνακα Info."
+    "t": "**[Δείτε τον ιστότοπο](https://rippcsx2.pages.dev/)**: αποσυναρμολογήστε ένα PS2 ή ανατινάξτε το, με όλα για το RIPPCSX2 στον πίνακα Info."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [Λήψη RIPPCSX2 (Linux AppImage)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [Λήψη RIPPCSX2 (Linux AppImage)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

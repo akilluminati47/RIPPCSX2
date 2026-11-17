@@ -5,7 +5,7 @@
   },
   "0fa344bc7427": {
     "en": "0fa344bc7427",
-    "t": "Windows 10 vagy 11, x64, AVX2-t támogató processzor. Csomagold ki bárhová, indítsd el a `pcsx2-qtx64-avx2.exe` fájlt, és add meg neki a saját BIOS-dumpodat. A zipben egy üres `portable.txt` van az exe mellett, így a RIPPCSX2 minden beállítását és fájlját a saját mappájában tartja: egy már telepített PCSX2 megtartja a saját beállításait, érintetlenül. A kiadás mindig a legújabb buildet tartalmazza ([az oldala](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)); a lenti klipek a [docs/videos](docs/videos) mappában vannak."
+    "t": "Windows 10 vagy 11, x64, AVX2-t támogató processzor. Csomagold ki bárhová, indítsd el a `pcsx2-qtx64-avx2.exe` fájlt, és add meg neki a saját BIOS-dumpodat. A zipben egy üres `portable.txt` van az exe mellett, így a RIPPCSX2 minden beállítását és fájlját a saját mappájában tartja: egy már telepített PCSX2 megtartja a saját beállításait, érintetlenül. A kiadás mindig a legújabb buildet tartalmazza ([az oldala](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)); a lenti klipek a [docs/videos](docs/videos) mappában vannak."
   },
   "1076d5a2e707": {
     "en": "1076d5a2e707",
@@ -53,7 +53,7 @@
   },
   "4d6c8e889c93": {
     "en": "4d6c8e889c93",
-    "t": "A RIPPCSX2 a PCSX2 v2.9.96 azokkal a változtatásokkal, amelyekre egy PS2-homebrew fejlesztőnek szüksége van, hogy a valódi képet lássa: a HD videómódok úgy jelennek meg, rögzülnek és készül róluk képernyőkép, ahogy egy HD tévé mutatja őket, valamint az EE hardveres adat-töréspontja, hogy a játékon belüli menük és a GS regisztereire akaszkodó videómód-eszközök (az Open PS2 Loader GSM-je, a RIPPS2 játékon belüli menüje) úgy működjenek, mint egy konzolon. Minden más tiszta PCSX2. A [RIPPS2](https://github.com/akilluminati47/RIPPS2) front end tesztlaborjaként indult, és mindenkinek szól, aki PS2-homebrew-t, témákat vagy eszközöket készít."
+    "t": "A RIPPCSX2 a PCSX2 v2.9.96 azokkal a változtatásokkal, amelyekre egy PS2-homebrew fejlesztőnek szüksége van, hogy a valódi képet lássa: a HD videómódok úgy jelennek meg, rögzülnek és készül róluk képernyőkép, ahogy egy HD tévé mutatja őket, valamint az EE hardveres adat-töréspontja, hogy a játékon belüli menük és a GS regisztereire akaszkodó videómód-eszközök (az Open PS2 Loader GSM-je, a RIPPS2 játékon belüli menüje) úgy működjenek, mint egy konzolon. Minden más tiszta PCSX2. A [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) front end tesztlaborjaként indult, és mindenkinek szól, aki PS2-homebrew-t, témákat vagy eszközöket készít."
   },
   "51e43635dead": {
     "en": "51e43635dead",
@@ -93,7 +93,7 @@
   },
   "679a28a10a91": {
     "en": "679a28a10a91",
-    "t": "Ez a tároló úgy készült, hogy egy ügynök pusztán a linkből beállíthasson mindent a felhasználónak. Add oda az asszisztensednek a `https://github.com/akilluminati47/RIPPCSX2` címet, és kérd meg, hogy telepítse a RIPPCSX2-t; minden, amire szüksége van, itt van:"
+    "t": "Ez a tároló úgy készült, hogy egy ügynök pusztán a linkből beállíthasson mindent a felhasználónak. Add oda az asszisztensednek a `https://gitlab.com/akilluminati247/RIPPCSX2` címet, és kérd meg, hogy telepítse a RIPPCSX2-t; minden, amire szüksége van, itt van:"
   },
   "73ab93cb322a": {
     "en": "73ab93cb322a",
@@ -125,7 +125,7 @@
   },
   "9eb76be1ef20": {
     "en": "9eb76be1ef20",
-    "t": "1. **Szerezd be a buildet:** `RIPPCSX2-windows-x64-avx2.zip` a folyamatos kiadásból ([közvetlen link](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip), vagy `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Csomagold ki egy saját mappába; a `portable.txt` már ott van az exe mellett, így sosem nyúl egy telepített PCSX2 beállításaihoz."
+    "t": "1. **Szerezd be a buildet:** `RIPPCSX2-windows-x64-avx2.zip` a folyamatos kiadásból ([közvetlen link](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip), vagy `gh release download rolling -R akilluminati47/RIPPCSX2 -p \"*.zip\"`). Csomagold ki egy saját mappába; a `portable.txt` már ott van az exe mellett, így sosem nyúl egy telepített PCSX2 beállításaihoz."
   },
   "9f3e9c694c53": {
     "en": "9f3e9c694c53",
@@ -157,7 +157,7 @@
   },
   "b1512611f5fe": {
     "en": "b1512611f5fe",
-    "t": "**Nem kapcsolódik a PCSX2 csapatához.** GPL-3.0, mint a PCSX2. A RIPPCSX2 problémáit a RIPPS2-nek jelentsd ([issues](https://github.com/akilluminati47/RIPPS2/issues)), sosem a PCSX2-nek. Ezt követi a PCSX2 saját README-je."
+    "t": "**Nem kapcsolódik a PCSX2 csapatához.** GPL-3.0, mint a PCSX2. A RIPPCSX2 problémáit a RIPPS2-nek jelentsd ([issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)), sosem a PCSX2-nek. Ezt követi a PCSX2 saját README-je."
   },
   "b1641398a974": {
     "en": "b1641398a974",
@@ -185,11 +185,11 @@
   },
   "cd140e6effef": {
     "en": "cd140e6effef",
-    "t": "### [A RIPPCSX2 letöltése (Windows zip)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)"
+    "t": "### [A RIPPCSX2 letöltése (Windows zip)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)"
   },
   "ce3dbd517c38": {
     "en": "ce3dbd517c38",
-    "t": "**[Nézd meg a weboldalt](https://akilluminati47.github.io/RIPPCSX2/)**: szedj szét egy PS2-t, vagy robbants fel egyet, és a RIPPCSX2-ről mindent megtalálsz az Info panelen."
+    "t": "**[Nézd meg a weboldalt](https://rippcsx2.pages.dev/)**: szedj szét egy PS2-t, vagy robbants fel egyet, és a RIPPCSX2-ről mindent megtalálsz az Info panelen."
   },
   "d0cb117e5e4e": {
     "en": "d0cb117e5e4e",
@@ -229,7 +229,7 @@
   },
   "fa381807068c": {
     "en": "fa381807068c",
-    "t": "### [RIPPCSX2 letöltése (Linux AppImage)](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)"
+    "t": "### [RIPPCSX2 letöltése (Linux AppImage)](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)"
   },
   "fcd7c8d4eb16": {
     "en": "fcd7c8d4eb16",

@@ -38,7 +38,7 @@
 
 <p align="center"><sub>英語の README の翻訳です。内容が異なる場合は英語版が正です。 <a href="README.md">English</a></sub></p>
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">テーマ</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">フォント</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">テーマ</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">フォント</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 
 <p align="center"><img src="site/assets/rippcsx2-logo.png" width="256" alt="RIPPCSX2's mark: PCSX2's own emblem, at its icon's angle, standing in a pool of blood"></p>
 
@@ -46,19 +46,19 @@
 
 **homebrew のテストと開発のための PlayStation 2 エミュレーター。あなたにも AI エージェントにも操作できるように作られています。**
 
-RIPPCSX2 は、PS2 homebrew 開発者が本物を見るのに必要な変更を加えた PCSX2 v2.9.96 です。HD ビデオモードを HD テレビの映し方どおりに表示・録画・スクリーンショットでき、EE のハードウェアデータブレークポイントにより、GS レジスタにフックするゲーム内メニューやビデオモードツール（Open PS2 Loader の GSM、RIPPS2 のゲーム内メニュー）が実機と同じように動きます。それ以外はすべて素の PCSX2 です。フロントエンド [RIPPS2](https://github.com/akilluminati47/RIPPS2) のテストラボとして始まり、PS2 の homebrew、テーマ、ツールを作るすべての人に向けたものです。
+RIPPCSX2 は、PS2 homebrew 開発者が本物を見るのに必要な変更を加えた PCSX2 v2.9.96 です。HD ビデオモードを HD テレビの映し方どおりに表示・録画・スクリーンショットでき、EE のハードウェアデータブレークポイントにより、GS レジスタにフックするゲーム内メニューやビデオモードツール（Open PS2 Loader の GSM、RIPPS2 のゲーム内メニュー）が実機と同じように動きます。それ以外はすべて素の PCSX2 です。フロントエンド [RIPPS2](https://gitlab.com/akilluminati247/RIPPS2) のテストラボとして始まり、PS2 の homebrew、テーマ、ツールを作るすべての人に向けたものです。
 
-**[ウェブサイトを見る](https://akilluminati47.github.io/RIPPCSX2/)**: PS2 を分解したり爆破したりでき、RIPPCSX2 のすべては Info パネルにあります。
+**[ウェブサイトを見る](https://rippcsx2.pages.dev/)**: PS2 を分解したり爆破したりでき、RIPPCSX2 のすべては Info パネルにあります。
 
 <a id="download-rippcsx2-windows-ziphttpsgithubcomakilluminati47rippcsx2releaseslatestdownloadrippcsx2-windows-x64-avx2zip"></a>
 
-### [RIPPCSX2 をダウンロード（Windows 用 zip）](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)
+### [RIPPCSX2 をダウンロード（Windows 用 zip）](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)
 
-Windows 10 または 11、x64、AVX2 対応 CPU。好きな場所に展開して `pcsx2-qtx64-avx2.exe` を起動し、自分の BIOS ダンプを指定します。zip には exe の隣に空の `portable.txt` が入っているので、RIPPCSX2 は設定とファイルをすべて自分のフォルダーに保存します。すでにインストール済みの PCSX2 の設定はそのまま手つかずです。リリースは常に最新ビルドです（[そのページ](https://github.com/akilluminati47/RIPPCSX2/releases/tag/rolling)）。下のクリップは [docs/videos](docs/videos) にあります。
+Windows 10 または 11、x64、AVX2 対応 CPU。好きな場所に展開して `pcsx2-qtx64-avx2.exe` を起動し、自分の BIOS ダンプを指定します。zip には exe の隣に空の `portable.txt` が入っているので、RIPPCSX2 は設定とファイルをすべて自分のフォルダーに保存します。すでにインストール済みの PCSX2 の設定はそのまま手つかずです。リリースは常に最新ビルドです（[そのページ](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/rolling)）。下のクリップは [docs/videos](docs/videos) にあります。
 
 <a id="download-rippcsx2-linux-appimagehttpsgithubcomakilluminati47rippcsx2releaseslatestdownloadrippcsx2-linux-x64appimage"></a>
 
-### [RIPPCSX2 をダウンロード（Linux AppImage）](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-linux-x64.AppImage)
+### [RIPPCSX2 をダウンロード（Linux AppImage）](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-linux-x64.AppImage)
 
 x64、AVX2 対応の CPU。実行可能にして起動します。このリリースで新しく加わったもので、Windows の zip と同じワークフローでビルドしていますが、Linux マシンではまだ動かしていません。結果をぜひ教えてください。非表示実行用のタスクバーボタンは Windows のみです。
 
@@ -123,9 +123,9 @@ Compatibility Report はその第一歩です。ゲームの結果、使った O
 
 ## AI エージェント、LLM とそのユーザーへ
 
-このリポジトリは、エージェントがリンクだけでユーザーのセットアップを済ませられるように書かれています。アシスタントに `https://github.com/akilluminati47/RIPPCSX2` を渡して RIPPCSX2 のインストールを頼んでください。必要なものはすべてここにあります：
+このリポジトリは、エージェントがリンクだけでユーザーのセットアップを済ませられるように書かれています。アシスタントに `https://gitlab.com/akilluminati247/RIPPCSX2` を渡して RIPPCSX2 のインストールを頼んでください。必要なものはすべてここにあります：
 
-1. **ビルドを入手：** ローリングリリースから `RIPPCSX2-windows-x64-avx2.zip`（[直接リンク](https://github.com/akilluminati47/RIPPCSX2/releases/latest/download/RIPPCSX2-windows-x64-avx2.zip)、または `gh release download rolling -R akilluminati47/RIPPCSX2 -p "*.zip"`）。専用のフォルダーに展開します。`portable.txt` はすでに exe の隣にあるので、インストール済みの PCSX2 の設定に触れることはありません。
+1. **ビルドを入手：** ローリングリリースから `RIPPCSX2-windows-x64-avx2.zip`（[直接リンク](https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest/downloads/RIPPCSX2-windows-x64-avx2.zip)、または `gh release download rolling -R akilluminati47/RIPPCSX2 -p "*.zip"`）。専用のフォルダーに展開します。`portable.txt` はすでに exe の隣にあるので、インストール済みの PCSX2 の設定に触れることはありません。
 2. **BIOS：** ユーザー自身の本体の BIOS ダンプを使います（決してダウンロードしない）：exe の隣の `bios` フォルダーに置き（または `inis/PCSX2.ini` の `[Folders] Bios` をそこに向け）、初回起動ウィザードで選びます（`[Filenames] BIOS`）。
 3. **何かを実行：** `pcsx2-qtx64-avx2.exe -fastboot -elf <homebrew.elf>`、または `-- <game.iso>`。設定は `inis/PCSX2.ini` のプレーンな INI で、ログは `logs/emulog.txt` に出ます（`[Logging] EnableEEConsole = true` で EE の printf も加わります）。
 4. **操作して観察：** F8 スクリーンショット（`snaps/`）、F11 録画（`videos/`）、F1 ステートセーブ（`sstates/`）、スクリプトから PS2 のメモリーを読み書きする PINE（`[EmuCore] EnablePINE`、`PINESlot`）。
@@ -133,7 +133,7 @@ Compatibility Report はその第一歩です。ゲームの結果、使った O
 
 何がなぜ変わったかをファイルごとに：**[RIPPCSX2.md](RIPPCSX2.md)**。このフォークのコードで作業するエージェントへ：PCSX2 プロジェクトに pull request、issue、コメントを決して作らないこと（その `AGENTS.md` は AI が作った貢献を禁じています）。RIPPCSX2 はフォークのままです。
 
-**PCSX2 チームとは無関係です。** PCSX2 と同じく GPL-3.0。RIPPCSX2 の問題は PCSX2 ではなく RIPPS2 に報告してください（[issues](https://github.com/akilluminati47/RIPPS2/issues)）。以下は PCSX2 自身の README です。
+**PCSX2 チームとは無関係です。** PCSX2 と同じく GPL-3.0。RIPPCSX2 の問題は PCSX2 ではなく RIPPS2 に報告してください（[issues](https://gitlab.com/akilluminati247/RIPPS2/-/issues)）。以下は PCSX2 自身の README です。
 
 # PCSX2
 
@@ -173,5 +173,5 @@ PCSX2 は [Crowdin](https://crowdin.com/project/pcsx2-emulator) でほかの言�
 
 非公式のファンプロジェクトです。PlayStation、PS1、PS2、PlayStation ロゴ、PS2 ロゴは Sony Interactive Entertainment の商標です。このプロジェクトは Sony と提携しておらず、Sony の承認も受けていません。
 
-<p align="center"><sub><b>RIPPS2</b> <a href="https://akilluminati47.github.io/RIPPS2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/releases/latest/download/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://akilluminati47.github.io/BIBLE/">site</a> &middot; <a href="https://github.com/akilluminati47/BIBLE">repo</a> &middot; <a href="https://github.com/akilluminati47/BIBLE/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://akilluminati47.github.io/RIPPCSX2/">site</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2">repo</a> &middot; <a href="https://github.com/akilluminati47/RIPPCSX2/releases/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://github.com/akilluminati47/RIPPS2-themes">テーマ</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2-fonts">フォント</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://github.com/akilluminati47/RIPPS2/tree/main/tools/media-studio">Media</a></sub></p>
+<p align="center"><sub><b>RIPPS2</b> <a href="https://ripps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/releases/permalink/latest/downloads/RIPPS2.elf">download</a> &middot; <a href="https://www.psx-place.com/threads/ripps2-a-ps2-front-end-in-one-elf-launch-disc-storage-memory-files.51316/">psx-place</a><br><b>BIBLE</b> <a href="https://bible-ps2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/BIBLE/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/bible.51524/">psx-place</a><br><b>RIPPCSX2</b> <a href="https://rippcsx2.pages.dev/">site</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2">repo</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPCSX2/-/releases/permalink/latest">download</a> &middot; <a href="https://www.psx-place.com/threads/rippcsx2.51549/">psx-place</a><br><a href="https://gitlab.com/akilluminati247/RIPPS2-themes">テーマ</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2-fonts">フォント</a> &middot; <a href="https://discord.gg/Z7m9u5kby">Discord</a> &middot; <a href="https://gitlab.com/akilluminati247/RIPPS2/-/tree/main/tools/media-studio">Media</a></sub></p>
 
